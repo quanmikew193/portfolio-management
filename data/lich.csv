@@ -2,8 +2,8 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2026-12-25,20:00,Tất cả,"Họp khởi động, chốt 8 điều",hop/2026-12-25-bien-ban.md,/hop,0. Chuẩn bị
 2026-12-25,23:00,Tất cả,"Vào repo, mở Claude, gõ /bat-dau, chấm điểm khẩu vị rủi ro lần đầu",data/khau-vi.csv|5,/bat-dau,0. Chuẩn bị
 2026-12-25,23:00,Quân,Gửi bốn câu hỏi cho thầy,data/hoi-thay.md,/pm,0. Chuẩn bị
-2026-12-25,23:00,Huy,"Vào phòng game Vietstock, chụp số dư 500 triệu",bang-chung/san-ao/*,/analyst2,0. Chuẩn bị
-2026-12-26,12:00,Huy,Phiếu luật sàn ảo: trả lời đủ 9 câu,data/luat-san-ao.md,/analyst2,0. Chuẩn bị
+2026-12-25,23:00,Huy,"Vào phòng game Vietstock, chụp số dư 500 triệu",bang-chung/san-ao/*,/broker,0. Chuẩn bị
+2026-12-26,12:00,Huy,Phiếu luật sàn ảo: trả lời đủ 9 câu,data/luat-san-ao.md,/broker,0. Chuẩn bị
 2026-12-26,12:00,Hưng,"So giá 12 mã trong repo với bảng giá, ghi chỗ lệch",ket-qua/kiem-tra-gia.md,/data1,0. Chuẩn bị
 2026-12-26,15:00,Phương,"Tự tính lại VaR của một rổ thử bằng Excel, so với máy",ket-qua/kiem-tra-var.md,/data2,0. Chuẩn bị
 2026-12-26,21:00,Linh,"7 hồ sơ mã cố định: 5 mã chính, 2 mã dự bị",ho-so/co-dinh/*.md#A|7,/ho-so,0. Chuẩn bị
@@ -67,7 +67,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-03-24,20:00,Tất cả,"Đọc to cả bài, chấm và ký phiếu đánh giá chéo",,/cham-thu,5. Báo cáo
 2027-03-29,20:00,Quân,"Nộp Word, Excel và phiếu đánh giá chéo, chụp xác nhận",bang-chung/nop-bai/*,/pm,5. Báo cáo
 2027-03-31,23:59,Quân,Hạn cuối của thầy: trễ mỗi giờ mất 1 điểm,,/pm,5. Báo cáo
-hang-ngay,08:45,Huy,"Tin sáng: tin của mã đang giữ, sự kiện hôm nay, một dòng mỗi mã",,/analyst2,
+hang-ngay,08:45,Huy,"Tin sáng: tin của mã đang giữ, sự kiện hôm nay, một dòng mỗi mã",,/broker,
 hang-ngay,14:15,Phương,"Kiểm tra rủi ro, dán tin RỦI RO vào nhóm; có chữ CẮT thì gọi Huy",,/rui-ro,
-hang-ngay,15:00,Huy,Chụp màn hình danh mục và lệnh trong ngày,bang-chung/gia-tri/*,/analyst2,
+hang-ngay,15:00,Huy,Chụp màn hình danh mục và lệnh trong ngày,bang-chung/gia-tri/*,/broker,
 hang-ngay,15:30,Hưng,"Chốt ngày, dán tin KẾT QUẢ vào nhóm",data/gia-tri.csv,/chot-ngay,

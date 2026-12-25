@@ -6,7 +6,7 @@
 [nhom]                             # ai giữ vai nào. Lịch, hồ sơ và bảng điều khiển lấy tên từ đây
 pm                 = "Quân"
 analyst            = "Linh"
-analyst2           = "Huy"
+broker             = "Huy"
 data1              = "Hưng"        # kết quả
 data2              = "Phương"      # rủi ro
 

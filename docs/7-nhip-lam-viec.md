@@ -8,7 +8,7 @@ Nhóm không giao việc kiểu "bạn làm phần này, tôi làm phần kia". 
 |---|---|---|---|
 | **Quân** · PM | Đúng luật và đáng mua không? Mua hay bỏ? | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản | Hỏi, nghe, quyết, giữ luật |
 | **Linh** · Analyst | Rẻ thật không, và vì sao sẽ hồi? | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
-| **Huy** · Analyst 2 | Ai đang bán, bao giờ bán xong? | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
+| **Huy** · Analyst & Broker | Ai đang bán, bao giờ bán xong? | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
 | **Hưng** · Data 1, kết quả | Mua xong thì danh mục đổi ra sao? | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
 | **Phương** · Data 2, rủi ro | Sai thì mất bao nhiêu, cắt ở đâu? | VaR, tương quan, kiểm tra điểm cắt | Kéo phanh, tính lại độc lập, bắt lỗi AI |
 
@@ -134,4 +134,4 @@ KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (�
 | 4. Bán và đóng sổ | 18/1–2/2 | Bán hết active 28/1, khóa Excel 31/1, mỗi người một trang ghi nhớ |
 | 5. Báo cáo | 17/2–31/3 | Nộp ngày 29/3, sớm 2 ngày |
 
-Lịch chi tiết từng giờ nằm trong [data/lich.csv](../data/lich.csv). Gõ lệnh của mình, ví dụ Huy gõ `/analyst2`, Claude đọc lịch và nói việc hôm nay.
+Lịch chi tiết từng giờ nằm trong [data/lich.csv](../data/lich.csv). Gõ lệnh của mình, ví dụ Huy gõ `/broker`, Claude đọc lịch và nói việc hôm nay.

@@ -16,7 +16,7 @@ VN30 = ["FPT", "VNM", "SAB", "MWG", "HPG", "VJC", "MSN", "GAS", "BSR", "GVR", "V
 
 def lenh(ngay, phan, nhip, ma, chieu, sl, gia, ly_do="có lý do"):
     phi = 0 if chieu == "CO-TUC" else round(sl * gia * 0.003)
-    return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi=LUAT["nhom"]["analyst2"], ly_do=ly_do, bang_chung="")
+    return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi=LUAT["nhom"]["broker"], ly_do=ly_do, bang_chung="")
 
 
 CO_DINH = [lenh(D(2026, 12, 28), "co-dinh", 0, m, "MUA", s, g) for m, s, g in (("FPT", 800, 47000), ("VNM", 600, 60000), ("SAB", 800, 48000), ("MWG", 500, 75000), ("GAS", 500, 67000))]
