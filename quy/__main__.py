@@ -9,7 +9,7 @@ DANH_SACH = """Cách gọi: python -m quy <lệnh> [tham số]
 
   Hằng ngày
     lich [tên hoặc vai]                 việc của mình, ví dụ: lich huy, lich broker
-    rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt và cầu dao; thêm giá tự đọc nếu máy báo giá cũ
+    rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt và mốc dừng; thêm giá tự đọc nếu máy báo giá cũ
     chot [2026-12-28]                   15:30, ghi giá trị quỹ cuối ngày
     bang                                cập nhật bảng điều khiển của nhóm
 

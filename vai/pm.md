@@ -1,8 +1,6 @@
 # Quân · PM
 
-**Câu hỏi bạn giữ:** đúng luật và đáng mua không? Mua hay bỏ?
-
-Bạn không cần là người phân tích giỏi nhất. Bạn cần làm tốt bốn việc: **đặt câu hỏi, quyết, giữ luật, ghi lại**. Việc tính toán đã có người và máy lo.
+**Việc chính:** theo dõi mọi người làm tới đâu, vướng gì thì cùng gỡ, và cùng cả nhóm nghĩ chiến lược. Chốt mua hay không sau khi nghe cả nhóm.
 
 ## Một tuần của bạn: khoảng 3 giờ
 

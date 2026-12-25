@@ -1,8 +1,6 @@
 # Huy · Analyst & Broker
 
-**Câu hỏi bạn giữ:** ai đang bán, và bao giờ họ bán xong?
-
-Bạn là người hiểu đám đông nhất nhóm, nên bạn được quyền bắt bẻ mọi mã, và bạn dẫn nhịp 1.
+**Việc chính:** cùng Linh chọn cổ phiếu theo chiến lược, và đặt lệnh trên sàn ảo. Bạn kiểm tra lại mã Linh tìm. Riêng nhịp Tết thì bạn tìm, Linh kiểm tra.
 
 ## Việc của bạn
 

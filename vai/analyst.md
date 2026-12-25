@@ -1,8 +1,6 @@
 # Linh · Analyst
 
-**Câu hỏi bạn giữ:** rẻ thật không, và vì sao sẽ hồi?
-
-Không có trang của bạn thì cả nhóm không có gì để quyết.
+**Việc chính:** cùng Huy chọn cổ phiếu theo chiến lược. Bạn tìm mã và viết lý do, Huy kiểm tra lại. Riêng nhịp Tết thì Huy tìm, bạn kiểm tra.
 
 ## Việc của bạn
 

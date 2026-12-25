@@ -1,8 +1,8 @@
 # Hưng · Data 1: kết quả
 
-**Câu hỏi bạn giữ:** mua xong thì danh mục đổi ra sao?
+**Việc chính:** làm **model danh mục**: quỹ đang lãi hay lỗ bao nhiêu, vì mã nào, hơn hay thua VN-Index. File Excel nộp thầy là của bạn.
 
-Số của bạn là số chính thức của nhóm. File Excel nộp thầy là của bạn.
+**Bạn và Phương giúp nhau:** bạn đưa số tiền từng mã cho Phương tính rủi ro. Phương tính lại một lần để bắt lỗi giúp bạn. Ai bận thì người kia chạy thay.
 
 ## Việc của bạn
 

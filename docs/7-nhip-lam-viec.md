@@ -1,18 +1,18 @@
 # 7. Nhịp làm việc
 
-Nhóm không giao việc kiểu "bạn làm phần này, tôi làm phần kia". Mỗi người **giữ một câu hỏi**, Claude làm phần nặng, con người phán đoán và chịu trách nhiệm.
+Linh và Huy chọn cổ phiếu, đặt lệnh. Hưng và Phương làm hai model. Quân theo dõi chung. Claude làm phần nặng, mỗi người tự quyết và tự chịu trách nhiệm phần của mình.
 
-## 7.1 Năm câu hỏi
+## 7.1 Ai làm gì
 
-| Ai | Câu hỏi bạn giữ | Claude làm | Bạn làm |
+| Ai | Việc chính | Claude làm | Bạn làm |
 |---|---|---|---|
-| **Quân** · PM | Đúng luật và đáng mua không? Mua hay bỏ? | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản | Hỏi, nghe, quyết, giữ luật |
-| **Linh** · Analyst | Rẻ thật không, và vì sao sẽ hồi? | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
-| **Huy** · Analyst & Broker | Ai đang bán, bao giờ bán xong? | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
-| **Hưng** · Data 1, kết quả | Mua xong thì danh mục đổi ra sao? | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
-| **Phương** · Data 2, rủi ro | Sai thì mất bao nhiêu, cắt ở đâu? | VaR, tương quan, kiểm tra điểm cắt | Kéo phanh, tính lại độc lập, bắt lỗi AI |
+| **Quân** · PM | Theo dõi mọi người, hỗ trợ chiến lược, chốt mua hay không | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản | Hỏi, nghe, quyết, giữ luật |
+| **Linh** · Analyst | Tìm cổ phiếu theo chiến lược, viết lý do | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
+| **Huy** · Analyst & Broker | Kiểm tra lại mã Linh tìm, tìm mã nhịp Tết, đặt lệnh | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
+| **Hưng** · Data 1, kết quả | Model danh mục: quỹ đang lãi hay lỗ, vì mã nào | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
+| **Phương** · Data 2, rủi ro | Model rủi ro: nếu sai thì mất bao nhiêu, mã nào phải cắt | VaR, tương quan, kiểm tra điểm cắt | Báo mã phải cắt, tính lại số của Hưng, bắt lỗi AI |
 
-**Hưng và Phương kiểm chéo nhau**: một người tính thì người kia tính lại, nên đừng gộp hai vai này vào một người. Trang riêng của từng người nằm trong thư mục [vai](../vai/).
+**Hưng và Phương giúp nhau:** Hưng đưa số cho Phương tính rủi ro, Phương tính lại để bắt lỗi giúp Hưng. Ai bận thì người kia chạy thay, nhưng số nào cũng phải có hai người xem. Trang riêng của từng người nằm trong thư mục [vai](../vai/).
 
 **Ai viết, ai phản biện**
 
@@ -105,7 +105,7 @@ Viết đúng mẫu để tìm lại được khi làm báo cáo. `/rui-ro` và 
 TIN 8:45 7/1 | FPT: không có tin mới | VJC: báo sản lượng bay tháng 12, +8% (tên báo, link) | Hôm nay: mua nhịp 2
 MUA nhịp 2 | ABC 1.200 cp, tối đa 40.000 | cắt 37.200 | bán 43.800 | trước 14:30
 KHỚP 10:12 | MUA ABC 1.200 cp giá 39.900 | phí 143.640đ | ảnh: bang-chung/lenh/2027-01-07-ABC.png
-RỦI RO 14:15 12/1 | Quỹ 487,0tr (−13,0tr) | Còn 17,0tr tới cầu dao | Việc cần làm: CẮT ABC
+RỦI RO 14:15 12/1 | Quỹ 487,0tr (−13,0tr) | Còn 17,0tr tới mốc dừng | Việc cần làm: CẮT ABC
 CẮT ABC | bán hết 1.200 cp trước 14:45 | Huy xác nhận trong 5 phút
 DỪNG | quỹ lỗ 30,4tr | bán hết active | Quân xác nhận
 KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (−2,6%) | VN-Index −3,4%

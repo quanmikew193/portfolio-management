@@ -334,7 +334,7 @@ def tao(tep=None):
     o(ws, "A13", "VN-Index giảm tới đâu thì chạm trần 50 triệu", dam=True)
     o(ws, "D13", "=-(Lo_toi_da-Von_active*Lo_cat_thuc)/('4 Cố định'!G13*'4 Cố định'!D13)", PT1, dam=True)
     dau_bang(ws, 16, 1, ["Ngân sách lỗ", "Đồng", "Cách tính"], 22)
-    ns = [("Trần lỗ", "=Lo_toi_da", "10% vốn"), ("6 mã active cùng bị cắt", "=Von_active*Lo_cat_thuc", "300 triệu × 9%"), ("Còn lại cho phần cố định", "=B17-B18", ""), ("Tương đương cố định giảm", "=B19/'4 Cố định'!D13", "Phần này không cắt được nên phải chọn mã ít biến động"), ("Sau cầu dao −30 triệu, cố định được giảm thêm", "=(Lo_toi_da-Cau_dao)/'4 Cố định'!D13", "Vì active đã bán hết")]
+    ns = [("Trần lỗ", "=Lo_toi_da", "10% vốn"), ("6 mã active cùng bị cắt", "=Von_active*Lo_cat_thuc", "300 triệu × 9%"), ("Còn lại cho phần cố định", "=B17-B18", ""), ("Tương đương cố định giảm", "=B19/'4 Cố định'!D13", "Phần này không cắt được nên phải chọn mã ít biến động"), ("Sau mốc dừng −30 triệu, cố định được giảm thêm", "=(Lo_toi_da-Cau_dao)/'4 Cố định'!D13", "Vì active đã bán hết")]
     for i, (a, f, gc) in enumerate(ns):
         o(ws, (17 + i, 1), a)
         o(ws, (17 + i, 2), f, PT1 if i >= 3 else SO0, dam=True)

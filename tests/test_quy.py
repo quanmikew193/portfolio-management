@@ -189,7 +189,7 @@ class GiaCu(unittest.TestCase):
         with mock.patch.object(nguon, "gia_song", lambda mas: {m: dict(gia=song[m], ngay="2027-01-11", luc="14:45", nguon="VNDirect") for m in mas}):
             x = d.rui_ro(self.DS, luc=self.LUC)[0]
             self.assertNotIn("DỪNG", x)
-            self.assertIn("quá cầu dao", x)
+            self.assertIn("quá mốc dừng", x)
             self.assertIn("DỪNG", d.rui_ro(self.DS, luc=self.LUC, tay=song)[0])
 
     def test_het_han_nhip_van_phai_ban_du_gia_cu(self):

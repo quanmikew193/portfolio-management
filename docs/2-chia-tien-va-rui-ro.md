@@ -12,7 +12,7 @@ Mọi con số ở đây nằm trong [luat.toml](../luat.toml). Code, Excel và 
 | Active nhịp 3 | 100 triệu | 2 | 50 triệu | 20% |
 
 **Vì sao 200/300 mà không phải 300/200?**
-1. Phần cố định không cắt lỗ được. Bỏ nhiều tiền vào chỗ không có phanh thì trần lỗ 50 triệu chỉ còn trên giấy.
+1. Phần cố định không cắt lỗ được. Bỏ nhiều tiền vào đó thì trần lỗ 50 triệu chỉ còn trên giấy.
 2. Mục tiêu lãi nằm ở phần active, và khẩu vị rủi ro cao của nhóm phải thể hiện ở đó.
 3. Nhưng không thể nhỏ hơn nữa: phần lớn 40 điểm lý thuyết của đề (chọn mã, kỳ vọng CAPM, beta, VaR) xoay quanh phần cố định. Năm mã, mỗi mã khoảng 40 triệu là đủ để nói chuyện tỷ trọng.
 
@@ -52,7 +52,7 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 ## 2.4 Vì sao cắt ở −7%
 
 - **Chặt hơn (−5%)** thì bị nhiễu hất ra. Một mã biến động 2% mỗi ngày, sau 10 phiên lệch khoảng 6% là chuyện bình thường.
-- **Lỏng hơn (−10%)** thì 6 mã cùng cắt mất khoảng 36 triệu tính cả trượt giá, vượt cầu dao 30 triệu.
+- **Lỏng hơn (−10%)** thì 6 mã cùng cắt mất khoảng 36 triệu tính cả trượt giá, vượt mốc dừng 30 triệu.
 - **Có cắt so với không cắt:** 5% kịch bản xấu nhất của một mã bị bán quá tay nhẹ đi từ −19,5% còn −11,2%. Trong các giai đoạn thị trường yếu, số lần cả quỹ có lúc lỗ quá 10% giảm từ 7,9% còn 1,6%.
 - **Cái giá:** khoảng 38% số mã chạm −7% trong một tháng, có mã bị cắt rồi mới hồi. Đó là phí bảo hiểm, không phải sai lầm. Trong báo cáo, liệt kê đủ các lần này.
 
@@ -85,7 +85,7 @@ Khi cả quỹ (cố định + active + tiền mặt) còn từ 470 triệu tr�
 3. Các nhịp chưa mua bị hủy. Chỉ mở lại khi cả nhóm họp và Quân ghi lý do bằng văn bản.
 4. Họp 30 phút trong 24 giờ. Chỉ bàn ba câu: sai ở chọn mã, ở thời điểm, hay ở thị trường? Còn nhịp nào đáng đánh? Ghi gì vào phần khẩu vị rủi ro?
 
-Sau cầu dao, phần cố định phải rơi thêm khoảng 10% nữa thì quỹ mới chạm trần 50 triệu.
+Sau khi chạm mốc dừng, phần cố định phải rơi thêm khoảng 10% nữa thì quỹ mới chạm trần 50 triệu.
 
 ## 2.7 Bốn điều cấm
 
@@ -114,7 +114,7 @@ Nếu tháng tệ nhất của rổ vượt 11,5% (gần như chắc chắn, vì
 |---|---|---|
 | Là gì | Cả thị trường cùng chịu: lãi suất, tỷ giá, thuế quan, dòng vốn ngoại, tiền vay ký quỹ | Riêng công ty hoặc ngành: thuế bia, giá khí, mất khách hàng, kiện tụng |
 | Đo bằng | Beta; phần rủi ro còn lại sau đa dạng hóa | Tương quan, tỷ trọng ngành; phần VaR giảm được nhờ ghép rổ |
-| Giảm bằng | Bớt tiền trong thị trường, chọn beta thấp, chia nhịp, cầu dao | Thêm mã khác ngành, giới hạn 2 mã mỗi ngành, điểm cắt |
+| Giảm bằng | Bớt tiền trong thị trường, chọn beta thấp, chia nhịp, mốc dừng | Thêm mã khác ngành, giới hạn 2 mã mỗi ngành, điểm cắt |
 | Hiện nay đáng lo nhất | [Dư nợ ký quỹ kỷ lục 457.500 tỷ](https://tapchikinhtetaichinh.vn/du-no-margin-lap-dinh-457-500-ty-dong-du-thanh-khoan-sut-64-170710.html): giá giảm thì bị ép bán hàng loạt | Tùy mã, nằm ở mục B4 của từng hồ sơ |
 
 ## 2.10 Muốn đổi một con số trong luật

@@ -26,16 +26,18 @@ Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp v
 |---|---|
 | Rổ gần 40 mã hưởng lợi Tết, không ngân hàng, đúng khung 28/12–28/1 (quy theo ngày Tết) | Thua VN-Index 8/10 mùa, trung bình −1,4 điểm % |
 | Đoạn 13–28/12 | Hơn VN-Index 8/10 mùa: sóng chạy trước ngày nhóm bắt đầu |
+| 29 mã chia bốn ngành (đi lại, đồ uống, thực phẩm, bán lẻ), 9 mùa Tết 2018–2026 | 13–28/12: hơn VN-Index 8/9 mùa, trung bình +1,8 điểm %. 28/12–28/1: thua 8/9 mùa, trung bình −1,5. Hai mùa thị trường yếu, 2019 và 2023: −2,1 và −1,2 |
+| Năm nay, từ 11/12 tới 25/12/2026 | Bốn ngành trên hơn VN-Index 2,8 tới 4,8 điểm %: sóng đang chạy trước ngày nhóm được mua |
 | Nhóm đi lại và ăn uống | Giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần |
 | Nghiên cứu độc lập trên VN30, 2012–2024 | [Lợi suất cao hơn tập trung ở vài phiên sát Tết](https://www.mdpi.com/1911-8074/18/8/448). Tết này là 6/2, ngoài khung của nhóm |
 
-## 10.4 Cắt lỗ và cầu dao
+## 10.4 Cắt lỗ và mốc dừng
 
 | Phép thử | Kết quả |
 |---|---|
 | 33.467 lần mua ở điều kiện của nhóm, cắt khi đóng cửa dưới −7% | 38% bị chạm trong 21 phiên; giá bán trung bình −9,0%; 5% tệ nhất −12,5% |
 | 5% kịch bản xấu nhất của một mã bị bán quá tay | Không cắt: −19,5%. Có cắt: −11,2% |
-| Cả kế hoạch, mã bốc thăm, thị trường yếu từ 2018: có lúc lỗ quá 50 triệu | Không cắt lỗ: 7,9% số lần. Có cắt và cầu dao: 1,6% tới 3%, tùy cách thử. Tệ nhất −86 triệu |
+| Cả kế hoạch, mã bốc thăm, thị trường yếu từ 2018: có lúc lỗ quá 50 triệu | Không cắt lỗ: 7,9% số lần. Có cắt và có mốc dừng: 1,6% tới 3%, tùy cách thử. Tệ nhất −86 triệu |
 | Tháng 3/2020 | Một rổ VN30 kiểu của nhóm mất khoảng 27% trong một tháng |
 
 ## 10.5 Chạm giá bán trước hay chạm điểm cắt trước
@@ -61,10 +63,15 @@ Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên tron
 
 | Phép thử | Kết quả |
 |---|---|
-| P/E thấp so với P/E cao, 2026 tới 24/12, không ngân hàng (trung vị) | −21% so với −37%. Theo quý: value hơn 5/11 lần |
+| P/E thấp so với P/E cao, 2026 tới 24/12, không ngân hàng (trung vị) | −21% so với −37% (99 mã, chia ba nhóm). Theo quý: value hơn 5/11 lần |
+| Như trên, bỏ thêm bất động sản (75 mã) | −21% so với −28%: một nửa khoảng cách là do bất động sản |
+| Như trên, chỉ nhóm mã lớn | 30 mã lớn nhất ngoài bất động sản: −20% so với −27%. 30 mã lớn nhất rồi mới bỏ bất động sản, còn 20: −31% so với −25%. Kết quả đảo chiều, mỗi bên 6 tới 10 mã: không đủ để dựa vào |
 | Mua 10 mã các quỹ gom nhiều nhất tháng trước | Thua VN-Index 1,1 điểm % sau 20 phiên (20 tháng) |
 | Mua ba ngành mạnh nhất tháng trước | Khoảng +1 điểm % tháng sau; khi thị trường giảm sâu thì hết lợi thế |
 | Beta cao so với beta thấp khi thị trường yếu | Khi hồi: +10,6 so với +3,6. Khi rơi tiếp: −9,5 so với −4,8 |
+| Tỷ trọng vốn hóa HOSE, 412 mã, 24/12/2026 | Bất động sản 33,8% (VIC 24,0%, VHM 5,4%), ngân hàng 28,9% |
+| Đáy tháng 12 so với đáy tháng 7/2026, giá đóng cửa | CTG −3,3%, BID −16,5%, VCB −18,6%, VN-Index −5,8% |
+| Khối ngoại mua ròng, 60 phiên tới 25/12/2026 | CTG +496 tỷ, BID −895 tỷ, VCB −1.917 tỷ. Cả HOSE từ 5/1: −136.500 tỷ |
 | CTG, khoảng 14–28/1 | Hơn VN-Index 8/10 năm, trung bình +4,9 điểm %; tệ nhất −11% |
 
 ## 10.8 Nguồn dữ liệu

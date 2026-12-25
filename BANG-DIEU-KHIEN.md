@@ -2,7 +2,7 @@
 
 Cập nhật 18:24 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
-| Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới cầu dao |
+| Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
 | **500,0 triệu** | 0,0 triệu (0,0%) | – | 500,0 triệu | 0% | 30,0 triệu |
 

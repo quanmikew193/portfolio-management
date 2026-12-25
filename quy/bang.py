@@ -15,7 +15,7 @@ text{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:13px
 
 
 def ve(gt, goc):
-    """Hai đường: quỹ và VN-Index, tính % từ 28/12. Hai vạch: cầu dao và trần lỗ."""
+    """Hai đường: quỹ và VN-Index, tính % từ 28/12. Hai vạch: mốc dừng và trần lỗ."""
     ngay = cac_phien(LUAT["lich"]["bat_dau"], LUAT["lich"]["ket_thuc"])
     W, H, T, P, D, L = 880, 380, 56, 118, 44, 52
     q = {x["ngay"]: x["tong"] / V["tong"] - 1 for x in gt}
@@ -67,7 +67,7 @@ def tao():
     moi = gt[-1] if gt else None
     hon = f"{pt(moi['tong'] / V['tong'] - moi['vnindex'] / goc)}" if moi and goc else "–"
     ra = ["# Bảng điều khiển", f"\nCập nhật {luc:%H:%M} {THU[luc.weekday()]} {ng(luc.date())}/{luc.year}. File này do máy viết, đừng sửa tay: `python -m quy bang`.\n",
-          bang(["Quỹ", "Lãi lỗ", "So với VN-Index", "Tiền mặt", "Đã dùng ngân sách lỗ", "Còn tới cầu dao"], [[f"**{tr(t['tong'])} triệu**", f"{tr(t['lai'], 1, True)} triệu ({pt(t['lai'] / V['tong'])})", hon, f"{tr(t['tien'])} triệu", pt(max(0, -t["lai"]) / R["lo_toi_da"], 0, False), f"{tr(R['cau_dao'] + min(0, t['lai']))} triệu"]]),
+          bang(["Quỹ", "Lãi lỗ", "So với VN-Index", "Tiền mặt", "Đã dùng ngân sách lỗ", "Còn tới mốc dừng"], [[f"**{tr(t['tong'])} triệu**", f"{tr(t['lai'], 1, True)} triệu ({pt(t['lai'] / V['tong'])})", hon, f"{tr(t['tien'])} triệu", pt(max(0, -t["lai"]) / R["lo_toi_da"], 0, False), f"{tr(R['cau_dao'] + min(0, t['lai']))} triệu"]]),
           "\n![Quỹ và VN-Index](assets/quy.svg)\n"]
     loi = kiem_tra(lenh)
     if loi:

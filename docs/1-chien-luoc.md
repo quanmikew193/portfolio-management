@@ -1,10 +1,18 @@
 # 1. Chiến lược
 
-> **Một câu:** mua công ty lớn đang bị bán quá tay khi thị trường yếu, vào tiền từng nhịp, cắt lỗ sớm, và bán khi tin đẹp ra dồn dập.
+> **Một câu:** mua công ty lớn đang bị bán rẻ vì cả thị trường sợ, chia ba nhịp, sai thì cắt ở 7%, có tin tốt và giá đã tăng thì bán.
 
-Đọc trang này xong, bạn phải trả lời được bốn câu: nhóm mua gì, vì sao lúc này, sai thì mất bao nhiêu, và điều gì làm cả chiến lược sai.
+Bản 30 phút: [lời nói](../hop/2026-12-25-khoi-dong.md) và [14 slide](../hop/2026-12-25-slide.pdf). Tên trong báo cáo: **contrarian value**, chọn cổ phiếu giá rẻ (value) và mua lúc số đông đang bán.
 
-## 1.1 Đề bài ép chiến lược thành hình như thế nào
+## 1.1 Chiến lược là gì
+
+| | Làm gì | Vì sao |
+|---|---|---|
+| **Mua gì** | Công ty lớn, đang có lãi, giá rẻ so với chính nó trong 3 năm qua. Không ngân hàng, bất động sản | Lãi suất cao thì cổ phiếu đắt (growth) giảm mạnh hơn: mục 1.4. Ngân hàng, bất động sản: mục 1.6 |
+| **Mua lúc nào** | Khi VN-Index thấp hơn đỉnh từ 15%, chia ba nhịp | Lúc sợ người ta bán cả mã tốt, mà không ai biết đáy ở đâu: mục 1.5 |
+| **Bán lúc nào** | Có tin tốt và giá tới mức đã định; giảm 7%; hoặc hết ngày 28/1 | Chỉ có một tháng, sai thì phải dừng sớm: mục 1.7 và [trang 2](2-chia-tien-va-rui-ro.md) |
+
+**Đề của thầy ảnh hưởng tới chiến lược thế nào**
 
 | Đề cho | Hệ quả với nhóm |
 |---|---|
@@ -25,7 +33,7 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Lúc bình thường chỉ 45% | **Nhịp 2 và 3**: chỉ mã lớn, chỉ khi thị trường yếu, và phải có lý do riêng để hồi |
 | Bất động sản đóng băng thì nợ xấu ngân hàng tăng; chủ đầu tư ngừng vay; tài sản bảo đảm cũng là nhà đất, phải hạ giá sâu mới bán được | Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm). Từ 20/11 tới 24/12: VCB −12,3%, BID −9,5%, CTG −7,6%, VN-Index −7,0% | **Không ngân hàng, không bất động sản** |
 | CTG thì sao | Trong 10 năm, khoảng 14–28/1 CTG hơn VN-Index 8 lần, tốt nhất nhóm ngân hàng; nhưng lần tệ nhất mất 11% | Ngoại lệ duy nhất, **chỉ ở nhịp 3**, khi đủ hai điều kiện ở mục 1.6 |
-| Lỗ tối đa 10% | 6 mã active cùng bị cắt mất khoảng 27 triệu | **Trần lỗ 50 triệu**, cầu dao ở −30 triệu, cắt mỗi mã ở −7% |
+| Lỗ tối đa 10% | 6 mã active cùng bị cắt mất khoảng 27 triệu | **Trần lỗ 50 triệu**, mốc dừng ở −30 triệu, cắt mỗi mã ở −7% |
 | Phải áp dụng kỹ thuật thực chiến, danh mục phải chất lượng và phải có lãi | Chạy lịch này với mã bốc thăm qua 9 mùa: trung bình −0,6% sau phí | Kế hoạch không tự sinh lãi. Lãi đến từ **chọn mã và bán đúng lúc**, nên mỗi mã phải qua đủ hồ sơ, phản biện, số liệu |
 | Dùng AI để lọc cổ phiếu và hỗ trợ đầu tư | AI đọc nhanh và nhớ nhiều, nhưng có thể sai số liệu và rất dễ đồng ý với mình | Máy lọc, Claude phản biện, **người quyết** |
 | Xem quỹ lớn mua gì, mã nào chạy mạnh | Mua theo 10 mã quỹ gom nhiều nhất thua VN-Index trung bình 1,1 điểm % sau 20 phiên | Quỹ, khối ngoại, đồ thị chỉ để **tham khảo và phản biện** |
@@ -54,19 +62,28 @@ Sách giáo khoa giả định giá phản ánh thông tin và nhà đầu tư l
 - **Tin đồn.** Không dùng tin nội bộ, tin nhóm kín. Không có nguồn công khai thì không viết vào hồ sơ.
 - **"VN-Index tính theo giá".** Sai. Chỉ số tính theo vốn hóa, nên [nhóm Vingroup chiếm khoảng 23,6%](https://nguoiquansat.vn/vn-index-ngay-cang-bi-bop-meo-quy-ty-usd-cua-dragon-capital-tuyen-bo-thay-doi-chien-luoc-334638.html). Nhóm mình né bất động sản nên sẽ có lúc thua chỉ số dù chọn đúng mã.
 
-## 1.4 Vì sao value, và vì sao không trộn
+## 1.4 Vì sao value, không growth
 
-**Lập luận.** Giá trị một cổ phiếu là tiền tương lai quy về hôm nay. Lãi suất càng cao, tiền ở xa càng mất giá. Công ty growth có phần lớn giá trị nằm ở xa nên bị ép mạnh hơn; công ty value có lãi và cổ tức ngay bây giờ nên bị ép ít hơn. Trộn hai kiểu trong một tháng, với 11 mã, chỉ làm nhóm không biết mình thắng hay thua nhờ cái gì.
+**P/E là gì.** Giá chia cho lãi một năm. P/E bằng 8 nghĩa là trả 8 đồng để có 1 đồng lãi mỗi năm.
 
-**Bằng chứng ủng hộ.** 2026 tới nay, nhóm P/E thấp giảm ít hơn nhóm P/E cao 16 điểm %.
+**P/E cao thường là growth:** người mua trả trước cho phần lãi của nhiều năm sau. **P/E thấp là value:** trả tiền cho phần lãi đang có.
 
-**Bằng chứng ngược, phải nói ra trong báo cáo.** Theo từng quý thì value chỉ hơn 5 trên 11 lần. Vậy value giúp *đỡ mất*, chưa chắc giúp *ăn nhanh* trong một tháng. Mục tiêu của đề là tăng trưởng ngắn hạn, nên nhóm lấy phần tăng tốc từ **thời điểm và sự kiện**, không phải từ cổ phiếu growth.
+**Lãi suất cao thì growth giảm mạnh hơn.** Lãi tiền gửi 12 tháng bình quân cuối tháng 6/2026 là [8,4%, hơn đầu năm 2,59 điểm](https://vneconomy.vn/lai-suat-huy-dong-ky-han-12-thang-binh-quan-84nam.htm). Gửi tiết kiệm đã được vậy thì ít ai muốn trả trước cho lãi của nhiều năm sau. Còn trộn hai kiểu trong một tháng, với 11 mã, thì nhóm sẽ không biết mình thắng hay thua nhờ cái gì.
+
+**Bằng chứng ủng hộ.** 2026 tới nay, nhóm P/E thấp giảm ít hơn nhóm P/E cao 15 điểm % (99 mã, không tính ngân hàng).
+
+**Bằng chứng ngược, phải nói ra trong báo cáo.** Theo từng quý thì value chỉ hơn 5 trên 11 lần. Bỏ bất động sản ra thì khoảng cách 15 điểm còn 8 điểm. Riêng nhóm mã lớn thì chưa rõ: 30 mã lớn nhất ngoài bất động sản, rẻ hơn đắt 7 điểm; lấy 30 mã lớn nhất rồi mới bỏ bất động sản, rẻ lại kém đắt 5 điểm. Mỗi bên chỉ 6 tới 10 mã nên không đủ để dựa vào. Vậy value giúp *đỡ mất*, chưa chắc giúp *ăn nhanh* trong một tháng. Mục tiêu của đề là tăng trưởng ngắn hạn, nên nhóm lấy phần tăng tốc từ **thời điểm và sự kiện**, không phải từ cổ phiếu growth.
 
 **Câu tự nhận trong báo cáo:** *value theo hướng ngược số đông (contrarian value)*. Chọn mã bằng định giá; đồ thị và dòng tiền chỉ để chọn lúc mua và lúc bán.
 
 **Rẻ là rẻ so với cái gì?** So với **chính nó trong 3 năm**, không so với mã khác ngành. Hàng chu kỳ (dầu khí, thép, hóa chất) thì xem P/B, vì P/E thấp nhất thường đúng lúc lãi đang ở đỉnh. Chi tiết ở [3. Lọc cổ phiếu](3-loc-co-phieu.md).
 
-## 1.5 Bốn khối tiền
+## 1.5 Bốn khối tiền, và vì sao chia ba nhịp
+
+**Không ai biết đáy ở đâu.** VN-Index đang thấp hơn đỉnh 18,4%, nhưng năm 2022 giảm 40% mới tới đáy. Mỗi nhịp là một lần kiểm tra mình đúng hay sai trước khi mua tiếp.
+
+- **Sai thì còn dừng kịp.** Nhịp đầu sai cả hai mã thì mất khoảng 9 triệu. Dồn 300 triệu vào một ngày mà sai thì mất khoảng 27 triệu.
+- **Không lãi hơn, nhưng lỗ ít hơn.** Thử 12 lần thị trường ở đáy: lãi trung bình gần bằng nhau. Lần tệ nhất, chia nhịp lỗ 6,0%, mua một lần lỗ 10,2%.
 
 | | Cố định | Nhịp 1: Sóng Tết | Nhịp 2: Ngược số đông | Nhịp 3: Ngược số đông |
 |---|---|---|---|---|
@@ -75,15 +92,31 @@ Sách giáo khoa giả định giá phản ánh thông tin và nhà đầu tư l
 | Mua gì | 5 mã VN30: rẻ, lãi không giảm, nợ thấp, ít biến động; 2–3 mã có chuyện Tết | 2 mã đi lại hoặc ăn uống **đang khỏe hơn VN-Index** | 2 mã lớn bị bán quá tay, quý 4 dự báo tốt | 2 mã tương tự, hoặc CTG nếu đủ điều kiện |
 | Bán | Không được bán | Muộn nhất thứ Sáu 15/1 | Khi tin ra, chạm giá bán, hoặc chạm điểm cắt; muộn nhất 28/1 | Như nhịp 2 |
 | Vì sao lúc đó | Đề bắt buộc | Phiên cuối năm; nhóm đi lại và ăn uống giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần | Đủ thời gian viết hồ sơ sau kỳ nghỉ, còn 15 phiên để giá phản ứng | Ước lãi cả năm bắt đầu ra nhiều; vẫn còn 10 phiên |
-| Bỏ nhịp này khi | Không bỏ được | Không có mã nào vừa khỏe hơn VN-Index vừa có lý do riêng | VN-Index hồi lên, còn cách đỉnh dưới 15%; hoặc không hồ sơ nào đủ 8 mục | Đã chạm cầu dao; hoặc không hồ sơ nào đạt |
+| Bỏ nhịp này khi | Không bỏ được | Không có mã nào vừa khỏe hơn VN-Index vừa có lý do riêng | VN-Index hồi lên, còn cách đỉnh dưới 15%; hoặc không hồ sơ nào đủ 8 mục | Đã chạm mốc dừng; hoặc không hồ sơ nào đạt |
 
-**Tiền mặt là một vị thế.** Không có mã đạt thì giữ tiền. Không ai phải xin lỗi vì một nhịp không mua gì.
+**Không có mã đạt thì giữ tiền**, bỏ nhịp đó.
 
 > ⚠️ **Hai luật chạm nhau:** mỗi ngành tối đa 2 mã, tính cả cố định lẫn active. Nếu phần cố định đã có 2 mã thực phẩm và đồ uống (ví dụ hai trong số SAB, VNM, MSN, MCH) thì nhịp 1 chỉ còn được mua mã đi lại. Chọn 5 mã cố định là đã chọn một phần của nhịp 1.
 
-## 1.6 CTG: ngoại lệ có điều kiện
+## 1.6 Không mua ngân hàng, bất động sản. CTG là ngoại lệ có điều kiện
 
-Ngân hàng bị cấm vì rủi ro nợ xấu từ bất động sản. CTG chỉ được xét ở nhịp 3, khi **đủ cả hai**:
+Hai nhóm này chiếm khoảng 63% vốn hóa HOSE ngày 24/12/2026: bất động sản 33,8% (riêng VIC 24,0%), ngân hàng 28,9%. Bỏ hai nhóm lớn nhất thì phải có lý do rõ:
+
+1. **Nhà khó bán.** Căn hộ bán được ở Hà Nội quý 3 [giảm 66% so với năm trước](https://nguoiquansat.vn/thi-truong-bat-dong-san-doi-mat-voi-phep-thu-lon-trong-nam-2027-332257.html), lãi vay mua nhà lên 13–15% khi hết ưu đãi.
+2. **Chủ đầu tư thiếu tiền trả nợ.** Riêng trái phiếu bất động sản đến hạn năm 2027 là [khoảng 156.000 tỷ](https://www.vietnamplus.vn/ap-luc-trai-phieu-156000-ty-dong-thi-truong-ma-bat-dong-san-don-co-hoi-moi-post1156369.vnp).
+3. **Ngân hàng khó đòi nợ.** Ngân hàng cho cả chủ đầu tư và người mua nhà vay. Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm).
+4. **Thu nợ cũng khó.** Tài sản thế chấp cũng là nhà đất. Bán gấp để thu nợ thì giá nhà giảm thêm, nợ xấu lại tăng.
+
+VCB và BID đang rẻ nhất 3 năm tính theo P/B mà giá vẫn giảm, vì chưa ai biết nợ xấu còn tăng tới đâu. Rẻ mà không biết còn mất bao nhiêu thì chưa mua. Đổi lại, tuần nào VIC hoặc ngân hàng tăng mạnh thì nhóm sẽ thua VN-Index.
+
+**Vì sao giữ lại CTG**
+
+| | CTG | BID | VCB |
+|---|---|---|---|
+| Đáy tháng 12 so với đáy tháng 7/2026 | −3,3% | −16,5% | −18,6% |
+| Khối ngoại mua ròng 60 phiên tới 25/12 | +496 tỷ | −895 tỷ | −1.917 tỷ |
+
+Nhóm hiểu là người muốn bán CTG phần lớn đã bán, và đang có người mua vào. Nhưng đáy chưa chắc đã xong: ngày 24/12 CTG vừa xuống 27.800, thấp hơn đáy tháng 7. Vì vậy CTG chỉ được xét ở nhịp 3, khi **đủ cả hai**:
 
 1. Lợi nhuận sơ bộ 2026 tăng từ khoảng 20% trở lên (năm ngoái công bố ngày 9/1).
 2. Giá không yếu hơn VN-Index trong 20 phiên trước 14/1.
@@ -105,7 +138,7 @@ Ba việc phải làm khác đi:
 
 | Rủi ro | Dấu hiệu nhìn thấy được | Phản ứng đã thống nhất |
 |---|---|---|
-| Thị trường rơi tiếp, "bị bán quá tay" thành "còn rơi nữa" | VN-Index thủng đáy gần nhất, thanh khoản tăng, thêm nhiều mã chạm sàn | Điểm cắt và cầu dao tự làm việc. Quân có quyền bỏ nhịp kế tiếp |
+| Thị trường rơi tiếp, "bị bán quá tay" thành "còn rơi nữa" | VN-Index thủng đáy gần nhất, thanh khoản tăng, thêm nhiều mã chạm sàn | Cứ theo điểm cắt và mốc dừng. Quân có quyền bỏ nhịp kế tiếp |
 | Sóng Tết đã chạy xong | Mã nhịp 1 yếu hơn VN-Index 3 phiên liền sau khi mua | Bán sớm, không đợi 15/1 |
 | Lãi quý 4 xấu hơn dự báo | Tin ra, giá giảm kèm khối lượng lớn | Bán ngay trong phiên, không đợi chạm −7% |
 | Phần cố định kéo cả quỹ xuống | Cố định lỗ quá 15 triệu | Không cứu được phần này; họp xem nhịp sau có nên mua không |
@@ -119,5 +152,33 @@ Lịch sự kiện vĩ mô cần nhớ: [số liệu kinh tế quý 4 ra ngày 3
 - Mục tiêu là **hơn VN-Index** và giữ lỗ dưới 50 triệu. Không ai được hứa chắc có lãi.
 - Lịch này với mã bốc thăm qua 9 mùa Tết: trung bình −0,6%. Đó là vạch xuất phát; nhóm phải tự tạo phần hơn.
 - Khoảng 3% số lần chạy thử vẫn có lúc lỗ quá 50 triệu, vì phần cố định không bán được. Trần lỗ là ngưỡng kiểm soát, không phải bảo đảm.
+
+## 1.10 Có nên mua theo quỹ lớn và khối ngoại
+
+Không mua theo, chỉ xem để kiểm tra lại. Thử mỗi tháng mua 10 mã các quỹ gom nhiều nhất tháng trước thì sau 20 phiên thua VN-Index trung bình 1,1 điểm %. Khối ngoại đã bán ròng khoảng 136.500 tỷ trên HOSE từ đầu năm 2026 tới 25/12.
+
+- **Mình biết trễ.** Quỹ công bố danh mục theo tháng, lúc mình đọc được thì họ đã mua xong.
+- **Thời gian khác nhau.** Họ giữ vài năm, chờ được khi giá giảm thêm. Mình chỉ có một tháng.
+- **Lý do khác nhau.** Nhiều khi họ mua bán vì nhà đầu tư nộp hoặc rút tiền, không phải vì mã đó tốt hay xấu.
+
+Dùng để làm gì: trước khi mua một mã, xem quỹ và khối ngoại còn bán mạnh không. Còn bán mạnh thì chờ. Bán ít dần hoặc quay lại mua thì yên tâm hơn.
+
+## 1.11 Sóng Tết
+
+Trước Tết người dân mua sắm và đi lại nhiều, công ty bán được nhiều hơn. Ai cũng biết trước điều đó nên mua cổ phiếu từ sớm, và giá thường tăng trước Tết khá lâu.
+
+| Ngành | Mã chính | 13 tới 28/12, chưa được mua | 28/12 tới 28/1, được mua |
+|---|---|---|---|
+| Đi lại | VJC, HVN | +1,1 | −0,7 |
+| Đồ uống | SAB, VNM | +0,5 | −1,8 |
+| Thực phẩm | MSN, MCH | +2,5 | −1,6 |
+| Bán lẻ | MWG, FRT, PNJ | +3,0 | −2,4 |
+| **Cả bốn ngành, 29 mã** | | **+1,8**, hơn 8 trên 9 mùa | **−1,5**, thua 8 trên 9 mùa |
+
+Điểm % so với VN-Index, trung bình 9 mùa Tết 2018 tới 2026, ngày tính lùi từ mùng 1 Tết.
+
+**Vậy có nên chạy theo không? Không**, và lý do chính là dữ liệu: lúc nhóm được mua thì đã muộn, kể cả năm thị trường yếu như 2019 và 2023. Thị trường khó chỉ làm rủi ro lớn hơn. Cũng không phải vì dân ít mua sắm: bán lẻ và dịch vụ 11 tháng [tăng 13,9%](https://thoibaotaichinhvietnam.vn/infographics-ban-le-hang-hoa-va-doanh-thu-dich-vu-tieu-dung-11-thang-tang-13-9-207922.html), nhưng tin ai cũng biết thì giá đã tăng trước rồi.
+
+Nhóm chỉ để 100 triệu ở nhịp 1, nhiều nhất 2 mã đi lại hoặc ăn uống đang khỏe hơn VN-Index và có lý do riêng, bán trước 15/1. Không có mã ổn thì bỏ.
 
 Cách đo từng con số và giới hạn của chúng: [10. Bằng chứng](10-bang-chung.md).

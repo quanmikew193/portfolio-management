@@ -14,9 +14,22 @@ Claude mở ra với repo và lệnh có sẵn. Bấm gửi, nó nói hôm nay b
 
 **Lần đầu vào?** Làm [bốn bước cài đặt](docs/8-dung-claude.md#81-bắt-đầu-trong-10-phút) (khoảng 10 phút, không cần biết lập trình), rồi [gõ `/bat-dau`](https://claude.ai/code?prompt=%2Fbat-dau&repositories=quanmikew193/quy-500-trieu).
 
-**Tối nay 25/12:** [kế hoạch họp khởi động](hop/2026-12-25-khoi-dong.md) · [biên bản](hop/2026-12-25-bien-ban.md)
+**Tối nay 25/12:** [lời nói 30 phút](hop/2026-12-25-khoi-dong.md) · [biên bản](hop/2026-12-25-bien-ban.md) · [14 slide](hop/2026-12-25-slide.pdf)
+
+## Ai làm gì
+
+| Ai | Việc chính |
+|---|---|
+| **Linh, Huy** | Chọn cổ phiếu theo chiến lược và đặt lệnh. Linh tìm mã, Huy kiểm tra lại, nhịp Tết thì đổi vai. Huy đặt lệnh |
+| **Hưng** | Model danh mục: quỹ đang lãi hay lỗ, vì mã nào |
+| **Phương** | Model rủi ro: nếu sai thì mất bao nhiêu, mã nào phải cắt |
+| **Quân** | Theo dõi mọi người, vướng gì thì cùng gỡ, hỗ trợ chiến lược |
+
+Số của Hưng là đầu vào của Phương. Phương tính lại một lần để bắt lỗi giúp Hưng.
 
 ## Chiến lược trong một phút
+
+Mua công ty lớn đang bị bán rẻ vì cả thị trường sợ. Chia ba nhịp vì không ai biết đáy ở đâu. Giảm 7% thì cắt.
 
 | | Cố định | Nhịp 1 | Nhịp 2 | Nhịp 3 |
 |---|---|---|---|---|
@@ -26,7 +39,7 @@ Claude mở ra với repo và lệnh có sẵn. Bấm gửi, nó nói hôm nay b
 | **Bán** | Không được bán | Muộn nhất 15/1 | Muộn nhất 28/1 | Muộn nhất 28/1 |
 
 - **Không** ngân hàng, bất động sản. Không mua thêm để hạ giá vốn. Tối đa 2 mã một ngành.
-- **Không có mã đạt thì giữ tiền mặt.** Mã nào cũng phải qua hồ sơ, phản biện, số liệu và cuộc họp.
+- **Không có mã đạt thì giữ tiền mặt.** Mã nào cũng phải có lý do, có người kiểm tra lại và được cả nhóm chốt.
 - Mọi con số nằm trong [luat.toml](luat.toml). Chỉ đổi ở cuộc họp thứ Tư.
 
 Vì sao như vậy: [1. Chiến lược](docs/1-chien-luoc.md) · [2. Chia tiền và rủi ro](docs/2-chia-tien-va-rui-ro.md)

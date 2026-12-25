@@ -1,8 +1,8 @@
 # Phương · Data 2: rủi ro
 
-**Câu hỏi bạn giữ:** sai thì mất bao nhiêu, và cắt ở đâu?
+**Việc chính:** làm **model rủi ro**: nếu sai thì mất bao nhiêu, mã nào phải cắt, quỹ còn cách mốc lỗ 30 triệu bao xa. Model báo cắt thì nhắn Huy bán.
 
-Bạn là phanh của nhóm. Bạn báo CẮT thì Quân cũng không cãi.
+**Bạn và Hưng giúp nhau:** Hưng đưa số tiền từng mã cho bạn. Bạn tính lại một lần để bắt lỗi giúp Hưng. Ai bận thì người kia chạy thay.
 
 ## Việc của bạn
 
@@ -45,7 +45,7 @@ Mẫu có sẵn: `/ghi-ai` tạo file và đi từng bước. Điều kiện đ�
 
 - Báo muộn vì "để xem thêm chút nữa". Luật xét lúc 14:15, không xét lúc 14:40.
 - Dùng VaR của cả quỹ khi đề hỏi VaR của danh mục ban đầu.
-- Chỉ báo số, không nói hậu quả. "Còn 17 triệu tới cầu dao, tức là thêm bốn mã bị cắt" dễ hiểu hơn "đã dùng 26%".
+- Chỉ báo số, không nói hậu quả. "Còn 17 triệu tới mốc dừng, tức là thêm bốn mã bị cắt" dễ hiểu hơn "đã dùng 26%".
 
 ## Báo cáo của bạn
 

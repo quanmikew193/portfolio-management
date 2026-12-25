@@ -285,12 +285,12 @@ def rui_ro(lenh=None, gia=None, luc=None, tay=None):
             tt += f" ⏰ hạn bán {ng(han)}"
         dong.append([ma, f"nhịp {nhip}", so(v["sl"]), so(v["gia_mua"]), so(g), pt(lai), f"{so(v['cat'])} ({'còn ' + pt(cach, 1, False) if cach > 0 else 'đã thủng'})", tt or "🟢"])
     if t["lai"] <= -R["cau_dao"] and not cu:
-        hd.insert(0, f"DỪNG: cả quỹ lỗ {tr(-t['lai'])} triệu, chạm cầu dao {tr(R['cau_dao'], 0)} triệu. Bán hết active, hủy các nhịp sau, họp trong 24 giờ")
+        hd.insert(0, f"DỪNG: cả quỹ lỗ {tr(-t['lai'])} triệu, chạm mốc dừng {tr(R['cau_dao'], 0)} triệu. Bán hết active, hủy các nhịp sau, họp trong 24 giờ")
     dung = max(0, -t["lai"]) / R["lo_toi_da"]
     vach = "█" * round(dung * 20) + "░" * (20 - round(min(dung, 1) * 20))
     if cu:
         them = f", đọc {', '.join(doc_truoc)} trước vì giá cũ đã sát hoặc dưới điểm cắt" if doc_truoc else ""
-        them += f". Theo giá cũ thì quỹ đang lỗ {tr(-t['lai'])} triệu, quá cầu dao" if t["lai"] <= -R["cau_dao"] else ""
+        them += f". Theo giá cũ thì quỹ đang lỗ {tr(-t['lai'])} triệu, quá mốc dừng" if t["lai"] <= -R["cau_dao"] else ""
         hd.insert(0, f"CHƯA BIẾT: giá của {', '.join(cu)} đang cũ, phải nhìn bảng điện{them}")
     lenh_dan = " · ".join(hd) if hd else "không phải làm gì"
     canh = f"""
@@ -301,14 +301,14 @@ def rui_ro(lenh=None, gia=None, luc=None, tay=None):
 {canh}
 **Cả quỹ {tr(t['tong'])} triệu ({tr(t['lai'], 1, True)} triệu, {pt(t['lai'] / V['tong'])}).** Cố định {tr(t['co_dinh'])}, active {tr(t['active'])}, tiền mặt {tr(t['tien'])} triệu.
 
-Ngân sách lỗ 50 triệu: `{vach}` đã dùng {pt(dung, 0, False)}. Còn {tr(R['cau_dao'] + min(0, t['lai']))} triệu tới cầu dao. Nếu mọi mã active cùng bị cắt: {tr(t['xau'], 1, True)} triệu.
+Ngân sách lỗ 50 triệu: `{vach}` đã dùng {pt(dung, 0, False)}. Còn {tr(R['cau_dao'] + min(0, t['lai']))} triệu tới mốc dừng. Nếu mọi mã active cùng bị cắt: {tr(t['xau'], 1, True)} triệu.
 
 {bang(['Mã', 'Phần', 'Số lượng', 'Giá mua', 'Giá nay', 'Lãi lỗ', 'Điểm cắt', 'Tình trạng'], dong)}
 
 Tin dán vào nhóm:
 
 ```
-RỦI RO {luc:%H:%M} {ng(luc.date())} | Quỹ {tr(t['tong'])}tr ({tr(t['lai'], 1, True)}tr) | Còn {tr(R['cau_dao'] + min(0, t['lai']))}tr tới cầu dao | Việc cần làm: {lenh_dan}
+RỦI RO {luc:%H:%M} {ng(luc.date())} | Quỹ {tr(t['tong'])}tr ({tr(t['lai'], 1, True)}tr) | Còn {tr(R['cau_dao'] + min(0, t['lai']))}tr tới mốc dừng | Việc cần làm: {lenh_dan}
 ```
 
 Giá: {nguon}."""
