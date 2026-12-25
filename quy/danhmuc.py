@@ -255,7 +255,7 @@ def rui_ro(lenh=None, gia=None, luc=None, tay=None):
                 kq[m] = dict(gia=g, ngay=str(luc.date()), luc=f"{luc:%H:%M}", nguon="đọc từ bảng điện")
         gia, nguon, cu = {m: x["gia"] for m, x in kq.items()}, mo_ta_gia(kq), gia_cu(kq, luc)
     t = tinh_trang(lenh, gia)
-    hd, dong = [], []
+    hd, dong, doc_truoc = [], [], []
     for (phan, nhip, ma), v in sorted(t["mo"].items(), key=lambda kv: (kv[0][0] != "active", kv[0][1], kv[0][2])):
         g = gia[ma]
         lai = g / v["gia_mua"] - 1
@@ -265,7 +265,11 @@ def rui_ro(lenh=None, gia=None, luc=None, tay=None):
         cach, han = g / v["cat"] - 1, LUAT["nhip"][str(nhip)]["ban_muon_nhat"]
         duoc_ban = cong_phien(v["ngay"], P["cho_ban_phien"])
         tt = ""
-        if g <= v["cat"]:
+        if ma in cu:  # giá cũ thì không ra lệnh cắt, chỉ nhắc đọc mã nguy hiểm trước
+            tt = "⚪ GIÁ CŨ, chưa kết luận được"
+            if cach <= R["gan_cat"]:
+                doc_truoc.append(ma)
+        elif g <= v["cat"]:
             if luc.date() < duoc_ban:
                 tt = f"🔴 CẮT, nhưng tới {ng(duoc_ban)} mới bán được"
                 hd.append(f"CẮT {ma} ngay khi bán được ({ng(duoc_ban)})")
@@ -279,15 +283,15 @@ def rui_ro(lenh=None, gia=None, luc=None, tay=None):
             hd.append(f"BÁN HẾT {ma}: hạn cuối của nhịp {nhip} là {ng(han)}")
         elif (han - luc.date()).days <= 3:
             tt += f" ⏰ hạn bán {ng(han)}"
-        if ma in cu:
-            tt = "⚪ GIÁ CŨ, chưa kết luận được"
         dong.append([ma, f"nhịp {nhip}", so(v["sl"]), so(v["gia_mua"]), so(g), pt(lai), f"{so(v['cat'])} ({'còn ' + pt(cach, 1, False) if cach > 0 else 'đã thủng'})", tt or "🟢"])
-    if t["lai"] <= -R["cau_dao"]:
+    if t["lai"] <= -R["cau_dao"] and not cu:
         hd.insert(0, f"DỪNG: cả quỹ lỗ {tr(-t['lai'])} triệu, chạm cầu dao {tr(R['cau_dao'], 0)} triệu. Bán hết active, hủy các nhịp sau, họp trong 24 giờ")
     dung = max(0, -t["lai"]) / R["lo_toi_da"]
     vach = "█" * round(dung * 20) + "░" * (20 - round(min(dung, 1) * 20))
     if cu:
-        hd.insert(0, f"CHƯA BIẾT: giá của {', '.join(cu)} đang cũ, phải nhìn bảng điện")
+        them = f", đọc {', '.join(doc_truoc)} trước vì giá cũ đã sát hoặc dưới điểm cắt" if doc_truoc else ""
+        them += f". Theo giá cũ thì quỹ đang lỗ {tr(-t['lai'])} triệu, quá cầu dao" if t["lai"] <= -R["cau_dao"] else ""
+        hd.insert(0, f"CHƯA BIẾT: giá của {', '.join(cu)} đang cũ, phải nhìn bảng điện{them}")
     lenh_dan = " · ".join(hd) if hd else "không phải làm gì"
     canh = f"""
 > ⚠️ **Giá của {', '.join(cu)} không phải giá lúc này. CHƯA ĐƯỢC KẾT LUẬN.**

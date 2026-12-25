@@ -171,6 +171,24 @@ class GiaCu(unittest.TestCase):
         self.assertIn("CHƯA BIẾT", x)
         self.assertNotIn("không phải làm gì", x)
 
+    def test_gia_cu_thi_khong_ra_lenh_cat(self):
+        x = self.chay("2027-01-11", "14:45", gia_pvt=18000)
+        self.assertNotIn("CẮT PVT", x)
+        self.assertIn("đọc PVT trước", x)
+
+    def test_gia_cu_thi_khong_keo_cau_dao(self):
+        song = dict(FPT=30000, VNM=40000, SAB=35000, MWG=50000, GAS=45000, PVT=18000)
+        with mock.patch.object(nguon, "gia_song", lambda mas: {m: dict(gia=song[m], ngay="2027-01-11", luc="14:45", nguon="VNDirect") for m in mas}):
+            x = d.rui_ro(self.DS, luc=self.LUC)[0]
+            self.assertNotIn("DỪNG", x)
+            self.assertIn("quá cầu dao", x)
+            self.assertIn("DỪNG", d.rui_ro(self.DS, luc=self.LUC, tay=song)[0])
+
+    def test_het_han_nhip_van_phai_ban_du_gia_cu(self):
+        ds = [dict(x, nhip=1) if x["phan"] == "active" else x for x in self.DS]
+        with mock.patch.object(nguon, "gia_song", lambda mas: {m: dict(gia=50000, ngay="2027-01-14", luc="14:45", nguon="VNDirect") for m in mas}):
+            self.assertIn("BÁN HẾT PVT", d.rui_ro(ds, luc=dt.datetime(2027, 1, 15, 14, 15))[0])
+
     def test_gia_cham_30_phut(self):
         self.assertIn("CHƯA BIẾT", self.chay("2027-01-12", "13:40"))
 
