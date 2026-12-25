@@ -7,7 +7,7 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 loi_nhan=$(git log -1 --format=%s "origin/$nhanh")
 git merge --no-ff --no-commit "origin/$nhanh" || true
 # File máy tự viết: hai bên khác nhau thì lấy bản main rồi dựng lại
-for f in BANG-DIEU-KHIEN.md assets/quy.svg model/danh-muc-500tr.xlsx; do
+for f in BANG-DIEU-KHIEN.md assets/quy.svg model/danh-muc-500tr.xlsx model/rui-ro.xlsx ket-qua/rui-ro-gan-nhat.md; do
   if git ls-files -u -- "$f" | grep -q .; then git checkout --ours -- "$f"; git add -- "$f"; fi
 done
 if git ls-files -u | grep -q .; then

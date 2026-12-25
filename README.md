@@ -73,6 +73,7 @@ Cả bốn mục A, B, C, D nằm trong một file. Xem một [hồ sơ mẫu đ
 | Cách lọc cổ phiếu, từng bước | [docs/3](docs/3-loc-co-phieu.md), kết quả trong [ket-qua](ket-qua/) |
 | Cách định giá một mã | [docs/4](docs/4-dinh-gia-mot-ma.md), [file ví dụ](mau/vi-du-dinh-gia-FPT.xlsx) |
 | Model danh mục: beta, VaR, CAPM | [docs/5](docs/5-model-danh-muc.md), [file Excel](model/danh-muc-500tr.xlsx) |
+| Model rủi ro: phải bán mã nào, sai thì mất bao nhiêu | [bản chạy thử](mau/vi-du-rui-ro.xlsx); bản thật là `model/rui-ro.xlsx`, tự có sau lệnh mua đầu tiên |
 | Từng dòng điểm của thầy, đạt bằng cách nào | [docs/6](docs/6-yeu-cau-cua-thay.md) |
 | Ai làm gì, khi nào | [docs/7](docs/7-nhip-lam-viec.md), [lịch đầy đủ](data/lich.csv), trang từng vai trong [vai](vai/) |
 | Dùng Claude sao cho đúng | [docs/8](docs/8-dung-claude.md) |

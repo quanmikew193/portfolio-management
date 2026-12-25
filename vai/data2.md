@@ -2,6 +2,8 @@
 
 **Việc chính:** làm **model rủi ro**: nếu sai thì mất bao nhiêu, mã nào phải cắt, quỹ còn cách mốc lỗ 30 triệu bao xa. Model báo cắt thì nhắn Huy bán.
 
+**Model tự chạy.** Máy lấy lệnh, giá và luật rồi dựng `model/rui-ro.xlsx`, bạn không phải gõ số. Xem trước [bản chạy thử](../mau/vi-du-rui-ro.xlsx). Việc của bạn là đọc kết quả, thấy lạ thì hỏi, và gọi Huy khi phải bán.
+
 **Bạn và Hưng giúp nhau:** Hưng đưa số tiền từng mã cho bạn. Bạn tính lại một lần để bắt lỗi giúp Hưng. Ai bận thì người kia chạy thay.
 
 ## Việc của bạn
@@ -23,6 +25,8 @@
 3. 14:45 kiểm tra đã khớp chưa. Chưa khớp thì ghi rõ lý do và đặt lại đầu phiên sau.
 4. Có mã 🟠 gần điểm cắt: nhắc Huy canh, chưa bán.
 5. Có chữ **GIÁ CŨ**: mở [bảng điện](https://iboard.ssi.com.vn), đọc giá cho Claude, chạy lại. Chưa có giá thật thì chưa được dán tin.
+
+GitHub cũng tự kiểm tra ba lần từ 13:50 tới 14:20 và mở thẻ 🔴 khi có mã phải bán. Máy có thể chạy trễ hoặc không đọc được giá, nên **bạn vẫn phải tự kiểm tra lúc 14:15**.
 
 Bận lúc 14:15 thì đổi với Hưng **trước 12:00**. Không ngày nào được trống.
 

@@ -5,7 +5,7 @@ description: "Kiểm tra rủi ro lúc 14:15 mỗi phiên: điểm cắt từng 
 
 # Kiểm tra 14:15
 
-1. Chạy `python -m quy rui-ro`.
+1. Chạy `python -m quy rui-ro`. Lệnh này tự lấy giá và dựng luôn `model/rui-ro.xlsx`; người dùng không phải gõ số nào.
 2. **Dòng đầu tiên trả lời đúng một câu: có phải làm gì không.** Có CẮT hoặc DỪNG thì viết đậm: mã, số cổ phiếu, trước mấy giờ, gọi ai.
 3. Đưa khung tin RỦI RO để chép vào nhóm chat.
 4. Mã 🟠: nói còn cách điểm cắt bao nhiêu đồng.

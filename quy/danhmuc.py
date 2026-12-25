@@ -241,18 +241,24 @@ def thu_lenh(ma, sl, gia, phan="active", nhip=0):
 
 
 # ---------------------------------------------------------------- kiểm tra 14:15
-def rui_ro(lenh=None, gia=None, luc=None, tay=None):
-    """gia: dùng thẳng các giá này (để thử). tay: giá người dùng đọc từ bảng điện, thay cho giá lấy trên mạng."""
+def lay_gia(lenh, luc, tay=None):
+    """Giá các mã đang giữ. tay: giá người dùng đọc từ bảng điện, thay cho giá lấy trên mạng."""
+    kq = gia_kem_gio({k[2] for k, v in vi_the(lenh).items() if v["sl"] > 0})
+    for m, g in (tay or {}).items():
+        if m in kq:
+            kq[m] = dict(gia=g, ngay=str(luc.date()), luc=f"{luc:%H:%M}", nguon="đọc từ bảng điện")
+    return kq
+
+
+def rui_ro(lenh=None, gia=None, luc=None, tay=None, kq=None):
+    """gia: dùng thẳng các giá này (để thử). kq: kết quả lay_gia đã có sẵn, khỏi lấy lại."""
     lenh = doc_lenh() if lenh is None else lenh
     luc = luc or bay_gio()
     if not lenh:
         return "RỦI RO: quỹ chưa có lệnh nào, 500 triệu tiền mặt.", []
     nguon, cu = "giá nhập tay", []
     if gia is None:
-        kq = gia_kem_gio({k[2] for k, v in vi_the(lenh).items() if v["sl"] > 0})
-        for m, g in (tay or {}).items():
-            if m in kq:
-                kq[m] = dict(gia=g, ngay=str(luc.date()), luc=f"{luc:%H:%M}", nguon="đọc từ bảng điện")
+        kq = kq or lay_gia(lenh, luc, tay)
         gia, nguon, cu = {m: x["gia"] for m, x in kq.items()}, mo_ta_gia(kq), gia_cu(kq, luc)
     t = tinh_trang(lenh, gia)
     hd, dong, doc_truoc = [], [], []

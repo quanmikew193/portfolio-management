@@ -2,11 +2,14 @@
 import datetime as dt
 import pathlib
 import statistics
+import tempfile
 import unittest
 from unittest import mock
 
+import openpyxl
+
 from quy import danhmuc as d
-from quy import lich, nguon, tinh
+from quy import lich, nguon, ruiro, tinh, tudong
 from quy.__main__ import gia_, nhip_, so_
 from quy.luat import GOC, LUAT, cong_phien, la_phien, pt, so
 
@@ -215,6 +218,38 @@ class GiaCu(unittest.TestCase):
         self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 12, 8, 30)), [])
         self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 16, 14, 15)), [])
         self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 12, 9, 30)), ["PVT"])
+
+
+class TuDong(unittest.TestCase):
+    """Model rủi ro tự dựng và lịch máy tự chạy."""
+    LUC = dt.datetime(2027, 1, 12, 14, 15)
+    PVT = [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2400, 20000)]
+    KQ = {m: dict(gia=g, ngay="2027-01-12", luc="14:13", nguon="VNDirect") for m, g in dict(FPT=47000, VNM=60000, SAB=48000, MWG=75000, GAS=67000, PVT=18000).items()}
+
+    def dung(self, ds):
+        with tempfile.TemporaryDirectory() as t:
+            tep = ruiro.tao(ds, self.KQ, self.LUC, pathlib.Path(t) / "x.xlsx")
+            return tep and [[c.value for c in r] for r in openpyxl.load_workbook(tep).worksheets[0].iter_rows()]
+
+    def test_du_ma_va_tien_mat(self):
+        o = self.dung(CO_DINH + self.PVT)
+        self.assertEqual([r[0] for r in o[17:23]], ["PVT", "FPT", "GAS", "MWG", "SAB", "VNM"])
+        self.assertEqual(o[12][1], d.tien_mat(CO_DINH + self.PVT))
+        self.assertEqual(o[17][11].date(), D(2027, 1, 8))
+
+    def test_chua_co_active_hoac_co_dinh(self):
+        self.assertEqual(self.dung(CO_DINH)[17][0], "chưa mua mã active nào")
+        self.assertIsNone(self.dung(self.PVT))
+
+    def test_gio_nao_viec_nay(self):
+        with mock.patch.object(tudong, "rui_ro", lambda luc: "RỦI RO"), mock.patch.object(d, "chot", lambda n: "CHỐT"), mock.patch.object(d, "kiem_tra", lambda: []), \
+                mock.patch("quy.__main__.lam_moi_gia", lambda: "GIÁ"), mock.patch("quy.excel.tao", lambda: (pathlib.Path("x"), 0)), mock.patch("quy.bang.tao", lambda: "BẢNG"):
+            chay = lambda *a: tudong.chay(dt.datetime(2027, 1, *a))
+            for luc, co in (((12, 14, 7), "RỦI RO"), ((12, 15, 50), "CHỐT"), ((12, 7, 30), "Chưa tới giờ"), ((16, 14, 7), "không phải phiên")):
+                self.assertIn(co, chay(*luc))
+                self.assertIn("BẢNG", chay(*luc))
+            self.assertNotIn("CHỐT", chay(12, 14, 7))
+
 
 if __name__ == "__main__":
     unittest.main()

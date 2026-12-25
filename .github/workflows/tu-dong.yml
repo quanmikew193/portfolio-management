@@ -1,20 +1,29 @@
 name: Cập nhật tự động
+# Máy làm gì vào giờ nào thì quy/tudong.py quyết. GitHub hay chạy trễ 5 tới 20 phút nên kiểm tra rủi ro đặt ba lần.
 on:
   schedule:
     - cron: "20 0 * * *"      # 7:20 sáng giờ Việt Nam: bảng việc hôm nay
-    - cron: "50 8 * * 1-5"    # 15:50 giờ Việt Nam: chốt ngày
+    - cron: "50 6 * * 1-5"    # 13:50: kiểm tra rủi ro
+    - cron: "5 7 * * 1-5"     # 14:05
+    - cron: "20 7 * * 1-5"    # 14:20
+    - cron: "50 8 * * 1-5"    # 15:50: chốt ngày, dựng hai model
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: ghi-main
   cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
 jobs:
   cap-nhat:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
       PYTHONUTF8: "1"
+      LC_ALL: C.UTF-8
       TZ: Asia/Ho_Chi_Minh
     steps:
       - uses: actions/checkout@v4
@@ -27,17 +36,12 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Nguồn giá còn chạy không
         run: python -m quy cai-dat | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Giá, chốt ngày, Excel (chỉ trong kỳ giao dịch, sau 15:00)
-        run: |
-          hom_nay=$(date +%F); gio=$(date +%H)
-          if [[ "$hom_nay" < "2026-12-28" || "$hom_nay" > "2027-01-28" ]]; then echo "Ngoài kỳ giao dịch, bỏ qua"; exit 0; fi
-          if [ "$gio" -lt 15 ]; then echo "Chưa hết phiên, bỏ qua"; exit 0; fi
-          python -m quy gia
-          python -m quy chot | tee /tmp/chot.txt
-          cat /tmp/chot.txt >> "$GITHUB_STEP_SUMMARY"
-          python -m quy excel
-      - name: Bảng điều khiển
-        run: python -m quy bang
+      - name: Việc của lúc này
+        run: python -m quy tu-dong | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Có mã phải bán thì báo cả nhóm
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/bao-rui-ro.sh
       - name: Lưu
         run: |
           git config user.name "github-actions[bot]"

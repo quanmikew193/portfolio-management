@@ -8,8 +8,9 @@ sys.stderr.reconfigure(encoding="utf-8")
 DANH_SACH = """Cách gọi: python -m quy <lệnh> [tham số]
 
   Hằng ngày
+    tu-dong                             làm hết việc máy làm được lúc này: rủi ro trong phiên, chốt ngày sau phiên
     lich [tên hoặc vai]                 việc của mình, ví dụ: lich huy, lich broker
-    rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt và mốc dừng; thêm giá tự đọc nếu máy báo giá cũ
+    rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt, dựng model/rui-ro.xlsx; thêm giá tự đọc nếu máy báo giá cũ
     chot [2026-12-28]                   15:30, ghi giá trị quỹ cuối ngày
     bang                                cập nhật bảng điều khiển của nhóm
 
@@ -136,8 +137,11 @@ def main(a):
         d.ghi_lenh(x)
         return f"Đã ghi vào data/lenh.csv: {chieu} {so(sl)} {ma} giá {so(g)}, phí {so(x['phi'])} đồng.\nTiền mặt còn {so(d.tien_mat(d.doc_lenh()))} đồng." + ("\n\n❌ Lệnh này vướng luật:\n" + "\n".join("- " + e for e in moi) if moi else "\n✅ Đúng luật.")
     if l == "rui-ro":
-        from .danhmuc import rui_ro
-        return rui_ro(tay={x.split("=")[0].upper(): gia_(x.split("=")[1]) for x in a if "=" in x})[0]
+        from .tudong import rui_ro
+        return rui_ro(tay={x.split("=")[0].upper(): gia_(x.split("=")[1]) for x in a if "=" in x})
+    if l == "tu-dong":
+        from .tudong import chay
+        return chay()
     if l == "chot":
         from .danhmuc import chot
         return chot(dt.date.fromisoformat(a[0]) if a else None)

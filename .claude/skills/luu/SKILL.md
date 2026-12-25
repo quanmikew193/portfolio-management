@@ -12,5 +12,6 @@ description: "Lưu việc vừa làm lên GitHub để cả nhóm thấy. Dùng 
 5. Đẩy lên:
    - **Phiên trên web** (đang ở nhánh `claude/...`): đẩy nhánh hiện tại. Chỉ gồm hồ sơ, họp, dữ liệu, bằng chứng, báo cáo, kết quả thì GitHub tự gộp vào bản chính sau khoảng một phút; kiểm tra lại bằng `git fetch origin main` rồi `git log origin/main -1`. Có file khác thì tạo pull request và báo Quân duyệt.
    - **Phiên trên máy** (đang ở `main`): `git pull --rebase` rồi `git push`.
-6. Hai người sửa cùng một chỗ: đọc cả hai bản, giữ nội dung của cả hai, hỏi người dùng nếu ý ngược nhau. Không bao giờ ghi đè lịch sử.
-7. Báo xong trong một câu.
+6. Máy cũng tự lưu mỗi phiên, nên file máy viết hay đụng nhau: `BANG-DIEU-KHIEN.md`, `assets/quy.svg`, `model/*.xlsx`, `ket-qua/rui-ro-gan-nhat.md`. Lấy bản trên GitHub rồi chạy lại `python -m quy tu-dong`, đừng gộp tay.
+7. Hai người sửa cùng một chỗ: đọc cả hai bản, giữ nội dung của cả hai, hỏi người dùng nếu ý ngược nhau. Không bao giờ ghi đè lịch sử.
+8. Báo xong trong một câu.

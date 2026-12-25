@@ -56,7 +56,7 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 | `data/lenh.csv`, `data/luat-san-ao.md`, `bang-chung/`, `bao-cao/tai-lieu.md` | Huy |
 | `data/gia-tri.csv`, `model/`, `ket-qua/doi-chieu-*` | Hưng |
 | `ket-qua/var-*`, `bang-chung/ai/` | Phương (phần B của bài AI: Linh) |
-| `BANG-DIEU-KHIEN.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |
+| `BANG-DIEU-KHIEN.md`, `model/rui-ro.xlsx`, `ket-qua/rui-ro-gan-nhat.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |
 | `quy/`, `.github/`, `docs/`, `CLAUDE.md` | Quân duyệt |
 Sửa giúp phần của vai khác thì phải hỏi trước. Xóa chữ `CHƯA ĐIỀN` chỉ khi mục đó đã có nội dung thật.
 
