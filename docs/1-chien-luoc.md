@@ -15,9 +15,9 @@
 
 Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn lại mới có chuyện để viết. Nhưng lãi nhờ may mà không giải thích được thì mất điểm; lỗ mà giải thích được thì vẫn có điểm.
 
-## 1.2 PM nói gì, và nó thành luật nào
+## 1.2 Quân nói gì, và nó thành luật nào
 
-| PM nói | Đối chiếu số liệu | Luật của nhóm |
+| Quân nói | Đối chiếu số liệu | Luật của nhóm |
 |---|---|---|
 | Lãi suất như hiện tại thì không có lý do gì trộn value với growth | Từ đầu 2026 tới 24/12, không tính ngân hàng: mã P/E thấp giảm 21%, mã P/E cao giảm 37% (trung vị). Nhưng xét từng quý chỉ hơn 5 trên 11 lần | **Theo value.** Lợi ích chính là đỡ rơi, không phải ăn nhanh |
 | Đánh theo mùa, đi trước thị trường ở nhóm hưởng lợi Tết: bia, hàng thiết yếu, hàng không | Trong đúng khung 28/12 tới 28/1, rổ Tết **thua** VN-Index 8 trên 10 mùa. Sóng mạnh nhất là 13–28/12, trước khi nhóm được mua | Tết chỉ giữ **nhịp 1**, 100 triệu, bán muộn nhất 15/1, cộng 2–3 mã có chuyện Tết trong phần cố định |
@@ -29,7 +29,7 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Phải áp dụng kỹ thuật thực chiến, danh mục phải chất lượng và phải có lãi | Chạy lịch này với mã bốc thăm qua 9 mùa: trung bình −0,6% sau phí | Kế hoạch không tự sinh lãi. Lãi đến từ **chọn mã và bán đúng lúc**, nên mỗi mã phải qua đủ hồ sơ, phản biện, số liệu |
 | Dùng AI để lọc cổ phiếu và hỗ trợ đầu tư | AI đọc nhanh và nhớ nhiều, nhưng có thể sai số liệu và rất dễ đồng ý với mình | Máy lọc, Claude phản biện, **người quyết** |
 | Xem quỹ lớn mua gì, mã nào chạy mạnh | Mua theo 10 mã quỹ gom nhiều nhất thua VN-Index trung bình 1,1 điểm % sau 20 phiên | Quỹ, khối ngoại, đồ thị chỉ để **tham khảo và phản biện** |
-| Không vội chọn mã, đây là công việc nhóm | | Mã nào cũng phải qua cuộc họp. Ai cũng được phản đối, PM chốt |
+| Không vội chọn mã, đây là công việc nhóm | | Mã nào cũng phải qua cuộc họp. Ai cũng được phản đối, Quân chốt |
 
 ## 1.3 Thị trường Việt Nam: tin gì, không tin gì
 
@@ -44,7 +44,7 @@ Sách giáo khoa giả định giá phản ánh thông tin và nhà đầu tư l
 | Số đông bán vì sợ ở đáy và mua vì tiếc ở đỉnh | Đi ngược, nhưng chỉ khi biết số đông đang sợ điều gì và điều đó đã nằm trong giá chưa |
 | Rơi nhiều không có nghĩa là rẻ. Rẻ mà không có tiền vào thì vẫn rơi tiếp | Bắt buộc có **lý do riêng để hồi** và một **ngày cụ thể** |
 | Tin tốt ra mà giá không nhúc nhích | Dấu hiệu tin xấu chưa hết. Người phản biện phải nêu |
-| Khối lượng rất lớn sau một đợt tăng dài thường là người lớn bán ra; giảm sâu kèm khối lượng vọt và bi quan cực độ thường là đoạn cuối | Broker đọc khối lượng để chọn **thời điểm**, không dùng để chọn mã |
+| Khối lượng rất lớn sau một đợt tăng dài thường là người lớn bán ra; giảm sâu kèm khối lượng vọt và bi quan cực độ thường là đoạn cuối | Huy đọc khối lượng để chọn **thời điểm**, không dùng để chọn mã |
 | Lỗ to nhất đến từ sự lì lợm | Điểm cắt đặt trước khi mua, không dời xuống, không mua thêm để hạ giá vốn |
 | Trước khi vào phải biết lối ra. Và phải hỏi: nếu mình sai hết thì có sao không? | Mục A6, A7 của hồ sơ; trần lỗ 50 triệu |
 
@@ -105,12 +105,12 @@ Ba việc phải làm khác đi:
 
 | Rủi ro | Dấu hiệu nhìn thấy được | Phản ứng đã thống nhất |
 |---|---|---|
-| Thị trường rơi tiếp, "bị bán quá tay" thành "còn rơi nữa" | VN-Index thủng đáy gần nhất, thanh khoản tăng, thêm nhiều mã chạm sàn | Điểm cắt và cầu dao tự làm việc. PM có quyền bỏ nhịp kế tiếp |
+| Thị trường rơi tiếp, "bị bán quá tay" thành "còn rơi nữa" | VN-Index thủng đáy gần nhất, thanh khoản tăng, thêm nhiều mã chạm sàn | Điểm cắt và cầu dao tự làm việc. Quân có quyền bỏ nhịp kế tiếp |
 | Sóng Tết đã chạy xong | Mã nhịp 1 yếu hơn VN-Index 3 phiên liền sau khi mua | Bán sớm, không đợi 15/1 |
 | Lãi quý 4 xấu hơn dự báo | Tin ra, giá giảm kèm khối lượng lớn | Bán ngay trong phiên, không đợi chạm −7% |
 | Phần cố định kéo cả quỹ xuống | Cố định lỗ quá 15 triệu | Không cứu được phần này; họp xem nhịp sau có nên mua không |
 | Vingroup kéo chỉ số lên một mình | VN-Index tăng nhưng số mã giảm nhiều hơn số mã tăng | Không đổi chiến lược. Ghi lại để giải thích trong báo cáo |
-| Cả nhóm tin nhau quá | Ba hồ sơ liền không ai kết luận "KHÔNG MUA" | PM chỉ định một người đóng vai phản đối tới cùng |
+| Cả nhóm tin nhau quá | Ba hồ sơ liền không ai kết luận "KHÔNG MUA" | Quân chỉ định một người đóng vai phản đối tới cùng |
 
 Lịch sự kiện vĩ mô cần nhớ: [số liệu kinh tế quý 4 ra ngày 3/1](https://www.nso.gov.vn/wp-content/uploads/2026/11/Lichphobienthongtinctk_2027.pdf), [công bố rổ VN30 mới ngày 20/1](https://thuongtruong.com.vn/news/ky-tai-co-cau-quy-i2027-ro-vn30-du-kien-thay-doi-the-nao-173672.html), [phiên điều trần thuế quan của Mỹ ngày 25/1](https://www.vietnam-briefing.com/news/vietnam-us-trade-talks-tariff-update.html/), [Fed họp xong ngày 28/1 giờ Việt Nam](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm).
 

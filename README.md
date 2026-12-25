@@ -2,15 +2,15 @@
 
 Bộ não chung của nhóm: chiến lược, luật, bộ lọc, model, hồ sơ, sổ lệnh và báo cáo ở một chỗ. Claude của cả năm người đọc cùng một nơi này, nên ai hỏi cũng nhận cùng một luật.
 
-## Bấm vai của bạn
+## Bấm tên của bạn
 
 Claude mở ra với repo và lệnh có sẵn. Bấm gửi, nó nói hôm nay bạn có việc gì và làm cùng bạn.
 
-<a href="https://claude.ai/code?prompt=%2Fpm&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-pm.svg" alt="PM: mua hay bỏ?" width="240"></a>
-<a href="https://claude.ai/code?prompt=%2Fanalyst&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst.svg" alt="Analyst: rẻ thật không?" width="240"></a>
-<a href="https://claude.ai/code?prompt=%2Fbroker&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-broker.svg" alt="Broker: ai đang bán?" width="240"></a><br>
-<a href="https://claude.ai/code?prompt=%2Fdata1&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data1.svg" alt="Data 1, kết quả: danh mục đổi ra sao?" width="240"></a>
-<a href="https://claude.ai/code?prompt=%2Fdata2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data2.svg" alt="Data 2, rủi ro: sai thì mất bao nhiêu?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fpm&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-pm.svg" alt="Quân, PM: mua hay bỏ?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fanalyst&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst.svg" alt="Linh, Analyst: rẻ thật không?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fbroker&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-broker.svg" alt="Huy, Broker: ai đang bán?" width="240"></a><br>
+<a href="https://claude.ai/code?prompt=%2Fdata1&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data1.svg" alt="Hưng, Data 1: danh mục đổi ra sao?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fdata2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data2.svg" alt="Phương, Data 2: sai thì mất bao nhiêu?" width="240"></a>
 
 **Lần đầu vào?** Làm [bốn bước cài đặt](docs/8-dung-claude.md#81-bắt-đầu-trong-10-phút) (khoảng 10 phút, không cần biết lập trình), rồi [gõ `/bat-dau`](https://claude.ai/code?prompt=%2Fbat-dau&repositories=quanmikew193/quy-500-trieu).
 
@@ -41,17 +41,17 @@ Vì sao như vậy: [1. Chiến lược](docs/1-chien-luoc.md) · [2. Chia tiề
 
 ```mermaid
 flowchart LR
-  A["Lọc<br/>400 mã còn 10"] --> B["A. Hồ sơ<br/>Analyst"]
-  B --> C["B. Phản biện<br/>Broker"]
-  B --> D["C. Số liệu<br/>Data 1, Data 2"]
-  C --> E{"D. Họp thứ Tư<br/>PM quyết"}
+  A["Lọc<br/>400 mã còn 10"] --> B["A. Hồ sơ<br/>Linh"]
+  B --> C["B. Phản biện<br/>Huy"]
+  B --> D["C. Số liệu<br/>Hưng, Phương"]
+  C --> E{"D. Họp thứ Tư<br/>Quân quyết"}
   D --> E
-  E -->|mua| F["Lệnh thứ Năm<br/>Broker"]
+  E -->|mua| F["Lệnh thứ Năm<br/>Huy"]
   E -->|bỏ| G["Tiền mặt"]
-  F --> H["14:15 mỗi phiên<br/>Data 2 canh"]
+  F --> H["14:15 mỗi phiên<br/>Phương canh"]
 ```
 
-Cả bốn mục A, B, C, D nằm trong một file. Xem một [hồ sơ mẫu đã làm xong](mau/vi-du-ho-so.md): mã máy chấm 3/4 mà nhóm vẫn bỏ. Nhịp 1 thì Broker viết, Analyst phản biện.
+Cả bốn mục A, B, C, D nằm trong một file. Xem một [hồ sơ mẫu đã làm xong](mau/vi-du-ho-so.md): mã máy chấm 3/4 mà nhóm vẫn bỏ. Nhịp 1 thì Huy viết, Linh phản biện.
 
 ## Tìm gì ở đâu
 
@@ -71,7 +71,7 @@ Cả bốn mục A, B, C, D nằm trong một file. Xem một [hồ sơ mẫu đ
 
 ## Không dùng được lệnh?
 
-- Nhắn thẳng cho Claude: *"Đọc CLAUDE.md, mình là Broker, hôm nay mình có việc gì?"* Kết quả như nhau.
+- Nhắn thẳng cho Claude: *"Đọc CLAUDE.md, mình là Huy, hôm nay mình có việc gì?"* Kết quả như nhau.
 - Claude báo không lấy được giá: chưa mở mạng, xem [mục 8.1](docs/8-dung-claude.md#81-bắt-đầu-trong-10-phút).
 - Claude hoặc nguồn giá hỏng hẳn: [lọc bằng tay](docs/3-loc-co-phieu.md#37-nếu-công-cụ-hỏng-thì-lọc-bằng-tay).
 

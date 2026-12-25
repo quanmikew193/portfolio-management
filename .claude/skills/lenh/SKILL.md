@@ -9,15 +9,15 @@ argument-hint: "MUA FPT … hoặc để trống"
 Bạn không đặt lệnh thay. Người dùng đặt trên sàn ảo, bạn kiểm tra trước và ghi sổ sau.
 
 ## Trước khi mua
-1. Lệnh phải có trong biên bản họp gần nhất (`hop/`): mã, giá tối đa, khối lượng. Không có thì nói rõ và đề nghị hỏi PM.
-2. Lấy giá hiện tại: `python -m quy ma <MÃ>`. Cao hơn giá tối đa thì **không mua**, nhắc quy tắc 14:00 PM quyết một lần.
+1. Lệnh phải có trong biên bản họp gần nhất (`hop/`): mã, giá tối đa, khối lượng. Không có thì nói rõ và đề nghị hỏi Quân.
+2. Lấy giá hiện tại: `python -m quy ma <MÃ>`. Cao hơn giá tối đa thì **không mua**, nhắc quy tắc 14:00 Quân quyết một lần.
 3. Số cổ phiếu active = 50 triệu ÷ (giá × 1,003), làm tròn xuống lô 100. Chạy `python -m quy thu-lenh <MÃ> <số cp> <giá> <nhịp>`.
 4. In một khung để người dùng nhìn khi đặt: chiều, mã, khối lượng, giá tối đa, điểm cắt, giá bán, hạn bán.
 
 ## Sau khi khớp
 1. Hỏi: khớp bao nhiêu, giá nào, lúc mấy giờ, ảnh chụp để ở đâu. Khớp nhiều giá thì ghi nhiều dòng.
 2. `python -m quy ghi-lenh MUA|BAN|CO-TUC <MÃ> <số cp> <giá> <nhịp> "<lý do>" "<ảnh>" "<giờ>" <ngày>`
-3. Có ❌ thì đọc cho người dùng và báo PM. Đừng tự sửa sổ cho hết lỗi.
+3. Có ❌ thì đọc cho người dùng và báo Quân. Đừng tự sửa sổ cho hết lỗi.
 4. Chạy `python -m quy bang`. Soạn tin KHỚP theo mẫu ở `docs/7-nhip-lam-viec.md` mục 7.7.
 5. Lưu theo `/luu`.
 

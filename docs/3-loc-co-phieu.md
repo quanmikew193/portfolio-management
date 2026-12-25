@@ -4,9 +4,9 @@ Máy đi từ 400 mã xuống còn khoảng 10. Người đi từ 10 xuống cò
 
 | Bộ lọc | Dùng cho | Ai chạy | Gõ | Khi nào |
 |---|---|---|---|---|
-| Rổ cố định | 5 mã mua 28/12 | Analyst | `/loc co-dinh` | Tối 25/12 |
-| Sóng Tết | Nhịp 1 | Broker | `/loc tet` | Chiều thứ Hai 28/12 |
-| Ngược số đông | Nhịp 2, nhịp 3 | Analyst | `/loc nguoc-dong` | Chiều thứ Hai 4/1 và 11/1 |
+| Rổ cố định | 5 mã mua 28/12 | Linh | `/loc co-dinh` | Tối 25/12 |
+| Sóng Tết | Nhịp 1 | Huy | `/loc tet` | Chiều thứ Hai 28/12 |
+| Ngược số đông | Nhịp 2, nhịp 3 | Linh | `/loc nguoc-dong` | Chiều thứ Hai 4/1 và 11/1 |
 
 Kết quả tự lưu vào `ket-qua/`, có ngày trong tên file, và là phụ lục có sẵn cho báo cáo. Chạy sau 15:30 để dùng giá đóng cửa.
 
@@ -49,7 +49,7 @@ Phần này không bán được, nên tiêu chí hướng tới "chịu đượ
 | Nhóm | Mã | Phải nói rõ điều gì nếu chọn |
 |---|---|---|
 | 4/4 | MWG, SAB, VNM | MWG có beta cao nhất nhóm này (1,16). SAB: thuế bia tăng từ 1/1. SAB và VNM cùng ngành |
-| 4/4, có cảnh báo | HPG, MSN | HPG là hàng chu kỳ, và thép gắn với xây dựng: **câu hỏi mở cho PM**. MSN có lãi tăng đột biến, phải tách khoản một lần |
+| 4/4, có cảnh báo | HPG, MSN | HPG là hàng chu kỳ, và thép gắn với xây dựng: **câu hỏi mở cho Quân**. MSN có lãi tăng đột biến, phải tách khoản một lần |
 | 3/4 | FPT, GAS, GVR, SSI, BSR | Cả năm đều trượt vì biến động mạnh. BSR và GVR còn là hàng chu kỳ |
 | 2/4, loại | MCH, VJC | MCH đắt hơn chính nó. VJC có nợ ròng 2,3 lần vốn và P/E 48,7; hợp với nhịp 1 hơn |
 
@@ -69,7 +69,7 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 
 **Cột phải nhìn kỹ là "Từ giữa tháng 12".** Sóng Tết mạnh nhất rơi vào 13–28/12. Mã đã chạy nhiều trong khoảng đó thì phần còn lại càng ít.
 
-**Nói thẳng với cả nhóm:** riêng điều kiện "khỏe hơn VN-Index" gần như không cho lợi thế. Trên 16.500 lần từ 2018, sau 10 phiên có 26% chạm +7% trước, 23% chạm −7% trước, lãi trung bình 0,3%, thấp hơn phí 0,6%. Vì vậy hồ sơ nhịp 1 **bắt buộc** có một chuyện riêng của công ty trong 31/12–15/1: đơn hàng, sản lượng bay, chốt cổ tức, kết quả tháng 12. Chỉ viết "Tết đến" thì PM trả lại.
+**Nói thẳng với cả nhóm:** riêng điều kiện "khỏe hơn VN-Index" gần như không cho lợi thế. Trên 16.500 lần từ 2018, sau 10 phiên có 26% chạm +7% trước, 23% chạm −7% trước, lãi trung bình 0,3%, thấp hơn phí 0,6%. Vì vậy hồ sơ nhịp 1 **bắt buộc** có một chuyện riêng của công ty trong 31/12–15/1: đơn hàng, sản lượng bay, chốt cổ tức, kết quả tháng 12. Chỉ viết "Tết đến" thì Quân trả lại.
 
 ## 3.4 Bộ lọc 3: ngược số đông
 
@@ -79,7 +79,7 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 |---|---|
 | Giảm từ 20% trong 60 phiên | Đây là định nghĩa "bị bán quá tay" của nhóm |
 | Khớp từ 20 tỷ mỗi phiên | Ra vào được |
-| Không ngân hàng, bất động sản | Luật của PM |
+| Không ngân hàng, bất động sản | Luật của Quân |
 
 Sau đó chấm 4 tiêu chí: rẻ hơn chính nó; lãi 9 tháng không giảm; nợ vừa phải; thuộc **30 mã thanh khoản lớn nhất**. Tiêu chí cuối quan trọng: lợi thế 59% chỉ thấy ở nhóm 30 mã này, xuống hạng 101–250 thì chỉ còn 52%.
 

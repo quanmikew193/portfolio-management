@@ -4,7 +4,7 @@ File [model/danh-muc-500tr.xlsx](../model/danh-muc-500tr.xlsx) là **file Excel 
 
 > **Quy tắc vàng:** không gõ tay vào file Excel. Muốn đổi thì sửa `luat.toml` hoặc `data/*.csv` rồi dựng lại. Tới 31/1/2027 mới khóa thành bản nộp. Muốn thử nghiệm thì lưu bản sao ra ngoài repo.
 
-Data 1 giữ file này đúng. Data 2 **tính lại độc lập** những con số nộp thầy, bằng cách tự làm từ đầu, không mở công thức của Data 1.
+Hưng giữ file này đúng. Phương **tính lại độc lập** những con số nộp thầy, bằng cách tự làm từ đầu, không mở công thức của Hưng.
 
 ## 5.1 Bản đồ các tờ
 
@@ -50,7 +50,7 @@ Beta của rổ = tổng (tỷ trọng × beta từng mã). Tờ 4 kiểm tra l�
 
 Tờ 4 đặt **ba cách chọn đầu vào** cạnh nhau. Với rổ ví dụ beta 0,95: 9,7%, 12,3% và 11,3% một năm. Cho một tháng thì cả ba chỉ quanh 0,8% tới 1,0%. Điều này rất đáng viết: tranh cãi về đầu vào làm con số năm đổi 2–3 điểm %, nhưng so với biến động thật của một tháng (có thể ±10%) thì gần như không đổi gì.
 
-Data 1 khóa đầu vào trước 20:00 ngày 30/12, PM duyệt. Từ đó không đổi nữa.
+Hưng khóa đầu vào trước 20:00 ngày 30/12, Quân duyệt. Từ đó không đổi nữa.
 
 ## 5.5 VaR lịch sử 99%, một ngày
 
@@ -75,17 +75,17 @@ Tờ 9 tách lãi lỗ thật của từng mã:
 
 > Thực tế = **phần do thị trường** (Rf + beta × mức thị trường thật vượt Rf) + **phần do chọn mã** (alpha)
 
-Ví dụ: mã có beta 0,6, VN-Index giảm 5% trong kỳ, mã giảm 1%. Thị trường kéo xuống khoảng 3%, vậy phần chọn mã là +2%. Lỗ nhưng chọn đúng. Data 1 phải tìm lý do có ngày và nguồn cho phần chọn mã của từng mã.
+Ví dụ: mã có beta 0,6, VN-Index giảm 5% trong kỳ, mã giảm 1%. Thị trường kéo xuống khoảng 3%, vậy phần chọn mã là +2%. Lỗ nhưng chọn đúng. Hưng phải tìm lý do có ngày và nguồn cho phần chọn mã của từng mã.
 
 ## 5.7 Kiểm tra trước khi tin một con số
 
 | Kiểm tra | Cách làm | Ai |
 |---|---|---|
-| Giá đúng | So 12 mã với bảng giá SSI, lệch quá 0,5% thì tìm lý do | Data 1, thứ Bảy 26/12 |
+| Giá đúng | So 12 mã với bảng giá SSI, lệch quá 0,5% thì tìm lý do | Hưng, thứ Bảy 26/12 |
 | Beta đúng | Hai cách tính ở tờ 4 bằng nhau | Máy |
-| VaR đúng | Data 2 tự làm lại bằng Excel trắng: tải `data/gia/*.csv`, tự tính tới bước 4 | Data 2, thứ Bảy 26/12, và một lần nữa ngày 28/12 |
-| Tiền đúng | Tờ 7: tổng lãi lỗ từng mã = lãi lỗ cả quỹ; tiền mặt khớp với tài khoản game | Máy và Data 1, thứ Sáu hằng tuần |
-| Sổ lệnh đúng luật | `/chot-ngay` soát theo `luat.toml` mỗi ngày; chỗ sai hiện ❌ trên bảng điều khiển | Máy, Data 1 sửa |
+| VaR đúng | Phương tự làm lại bằng Excel trắng: tải `data/gia/*.csv`, tự tính tới bước 4 | Phương, thứ Bảy 26/12, và một lần nữa ngày 28/12 |
+| Tiền đúng | Tờ 7: tổng lãi lỗ từng mã = lãi lỗ cả quỹ; tiền mặt khớp với tài khoản game | Máy và Hưng, thứ Sáu hằng tuần |
+| Sổ lệnh đúng luật | `/chot-ngay` soát theo `luat.toml` mỗi ngày; chỗ sai hiện ❌ trên bảng điều khiển | Máy, Hưng sửa |
 
 Lệch với tài khoản game thì **số của game thắng**, rồi tìm lý do (thường là phí hoặc cổ tức).
 
@@ -93,4 +93,4 @@ Lệch với tài khoản game thì **số của game thắng**, rồi tìm lý 
 
 1. **28/12, 20:00:** tính lại beta và VaR trên giá khớp thật, lưu `ket-qua/var-28-12.md`. Đây là bản chính thức của đề.
 2. **Mỗi phiên, 15:30:** `/chot-ngay` ghi giá trị và dựng lại file.
-3. **29–31/1:** dựng lần cuối, điền các ô vàng còn trống (giải thích từng mã ở tờ 9, nguyên nhân 10 ngày xấu ở tờ 5), Data 2 tính lại độc lập, ghi biên bản vào `ket-qua/khoa-excel.md`, rồi khóa.
+3. **29–31/1:** dựng lần cuối, điền các ô vàng còn trống (giải thích từng mã ở tờ 9, nguyên nhân 10 ngày xấu ở tờ 5), Phương tính lại độc lập, ghi biên bản vào `ket-qua/khoa-excel.md`, rồi khóa.

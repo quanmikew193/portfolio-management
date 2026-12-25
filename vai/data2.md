@@ -1,8 +1,8 @@
-# Data 2: rủi ro
+# Phương · Data 2: rủi ro
 
 **Câu hỏi bạn giữ:** sai thì mất bao nhiêu, và cắt ở đâu?
 
-Bạn là phanh của nhóm. Bạn báo CẮT thì PM cũng không cãi.
+Bạn là phanh của nhóm. Bạn báo CẮT thì Quân cũng không cãi.
 
 ## Việc của bạn
 
@@ -19,12 +19,12 @@ Bạn là phanh của nhóm. Bạn báo CẮT thì PM cũng không cãi.
 ## 14:15, từng bước
 
 1. Gõ `/rui-ro`. Chép tin RỦI RO vào nhóm chat.
-2. Có chữ **CẮT** hoặc **DỪNG**: gắn tên Broker, gọi điện ngay. 5 phút không trả lời thì Data 1 đặt lệnh.
+2. Có chữ **CẮT** hoặc **DỪNG**: gắn tên Huy, gọi điện ngay. 5 phút không trả lời thì Hưng đặt lệnh.
 3. 14:45 kiểm tra đã khớp chưa. Chưa khớp thì ghi rõ lý do và đặt lại đầu phiên sau.
-4. Có mã 🟠 gần điểm cắt: nhắc Broker canh, chưa bán.
+4. Có mã 🟠 gần điểm cắt: nhắc Huy canh, chưa bán.
 5. Có chữ **GIÁ CŨ**: mở [bảng điện](https://iboard.ssi.com.vn), đọc giá cho Claude, chạy lại. Chưa có giá thật thì chưa được dán tin.
 
-Bận lúc 14:15 thì đổi với Data 1 **trước 12:00**. Không ngày nào được trống.
+Bận lúc 14:15 thì đổi với Hưng **trước 12:00**. Không ngày nào được trống.
 
 ## Cách nghĩ
 
@@ -35,13 +35,13 @@ Bận lúc 14:15 thì đổi với Data 1 **trước 12:00**. Không ngày nào 
 
 ## Tính lại độc lập
 
-Không mở công thức của Data 1. Tải `data/gia/*.csv`, mở Excel trắng, tự làm năm bước ở [5.5](../docs/5-model-danh-muc.md). Ra cùng một số, sai khác dưới 0,01 triệu, là đạt. Khác thì hai bạn ngồi lại tìm chỗ sai, và ghi lại chỗ sai đó.
+Không mở công thức của Hưng. Tải `data/gia/*.csv`, mở Excel trắng, tự làm năm bước ở [5.5](../docs/5-model-danh-muc.md). Ra cùng một số, sai khác dưới 0,01 triệu, là đạt. Khác thì hai bạn ngồi lại tìm chỗ sai, và ghi lại chỗ sai đó.
 
 ## Bài AI (13 điểm)
 
 Mẫu có sẵn: `/ghi-ai` tạo file và đi từng bước. Điều kiện để thầy cho điểm: một mã **thật sự được mua vào active**; một khía cạnh; bằng chứng nguyên văn; ít nhất hai con số được kiểm chứng; phản biện; một khung lý thuyết **được gọi tên**.
 
-## Bẫy của Data 2
+## Bẫy của vai này
 
 - Báo muộn vì "để xem thêm chút nữa". Luật xét lúc 14:15, không xét lúc 14:40.
 - Dùng VaR của cả quỹ khi đề hỏi VaR của danh mục ban đầu.

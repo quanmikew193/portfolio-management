@@ -1,4 +1,4 @@
-# Broker
+# Huy · Broker
 
 **Câu hỏi bạn giữ:** ai đang bán, và bao giờ họ bán xong?
 
@@ -39,13 +39,13 @@ Bạn là người hiểu đám đông nhất nhóm, nên bạn được quyền
 
 ## Đặt lệnh
 
-- Chỉ đặt lệnh PM đã chốt. Không đổi mã, không đổi khối lượng.
+- Chỉ đặt lệnh Quân đã chốt. Không đổi mã, không đổi khối lượng.
 - Trước khi mua: `/lenh` kiểm tra luật và tính số cổ phiếu theo giá hiện tại.
-- Không mua ở 15 phút đầu nếu giá nhảy mạnh. Tới 14:00 chưa khớp thì báo PM.
+- Không mua ở 15 phút đầu nếu giá nhảy mạnh. Tới 14:00 chưa khớp thì báo Quân.
 - Khớp xong trong 10 phút: tin KHỚP, ảnh vào `bang-chung/lenh/`, ghi sổ.
 - **Có chữ CẮT thì bán, không bàn.**
 
-## Bẫy của Broker
+## Bẫy của vai này
 
 - Thích giao dịch. Nhóm chỉ có 11 lần mua trong cả tháng.
 - Phản biện nhẹ tay vì nể bạn. Lý do yếu ở B4 làm hại cả nhóm.

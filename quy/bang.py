@@ -88,6 +88,6 @@ def tao():
         if ds:
             ra += [f"\n## {tieu}", bang(["", "Hạn", "Ai", "Việc", "Nộp ở đâu", "Lệnh"], [_dong(x, None) for x in ds])]
     if ngay:
-        ra.append("\nViệc mỗi phiên: " + "; ".join(f"{x['gio']} {x['vai']} `{x['lenh']}`" for x in ngay) + ".")
+        ra.append("\nViệc mỗi phiên: " + "; ".join(f"{x['gio']} {x['ten']} `{x['lenh']}`" for x in ngay) + ".")
     (GOC / "BANG-DIEU-KHIEN.md").write_text("\n".join(ra) + "\n", encoding="utf-8")
     return f"Đã cập nhật BANG-DIEU-KHIEN.md và assets/quy.svg. Quỹ {tr(t['tong'])} triệu, {len(cu)} việc quá hạn."

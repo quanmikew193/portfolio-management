@@ -1,6 +1,6 @@
 # 4. Build model định giá một mã
 
-`/dinh-gia FPT 2` dựng sẵn file Excel 5 tờ, điền 12 quý số liệu thật và mọi công thức. Việc của Analyst là **thay các ô vàng bằng phán đoán của mình và viết lý do**. Trang này chỉ cách nghĩ ở từng tờ.
+`/dinh-gia FPT 2` dựng sẵn file Excel 5 tờ, điền 12 quý số liệu thật và mọi công thức. Việc của Linh là **thay các ô vàng bằng phán đoán của mình và viết lý do**. Trang này chỉ cách nghĩ ở từng tờ.
 
 Hai câu hỏi khác nhau, đừng trộn:
 - **Có đáng mua không?** Tờ 3 trả lời, bằng giá trị.
@@ -96,7 +96,7 @@ Gần bằng không. Vậy câu duy nhất đáng hỏi người viết hồ sơ
 
 *(Để học cách đọc model, không phải đề xuất mua.)* [File mặc định ngày 25/12](../mau/vi-du-dinh-gia-FPT.xlsx) cho ra: lãi quý 4 khoảng 2.947 tỷ, ba cách lệch nhau 11%, giá trị cơ sở 87.700 đồng so với giá 47.100, tức **+86%**.
 
-Con số đẹp như vậy thì phải nghi. Bốn câu Analyst phải trả lời trước khi mang ra họp:
+Con số đẹp như vậy thì phải nghi. Bốn câu Linh phải trả lời trước khi mang ra họp:
 
 1. **P/E giữa 3 năm là 20,6 có còn đúng không?** Ba năm đó thị trường trả giá cao cho câu chuyện AI. Nếu nhà đầu tư giờ sợ AI lấy mất việc gia công phần mềm thì mức cũ có thể không quay lại. Thử chiết khấu 40% thay vì 25%.
 2. **Doanh thu quý 3 giảm 20% mà lãi tăng 12%. Vì sao?** Tách công ty con? Đổi cách ghi nhận? Chưa trả lời được thì cách 3 không dùng được.

@@ -189,7 +189,7 @@ def tao(tep=None):
         o(ws, (r, 14), a, dam=i == 1)
         o(ws, (r, 15), f, d, dam=i == 1)
         o(ws, (r, 16), gc, canh="left")
-    dau_bang(ws, 17, 14, ["Hạng", "Lợi suất rổ", "Ngày", "VN-Index hôm đó", "Vì sao (Data 2 điền, có nguồn)"], 22)
+    dau_bang(ws, 17, 14, ["Hạng", "Lợi suất rổ", "Ngày", "VN-Index hôm đó", "Vì sao (điền tay, có nguồn)"], 22)
     for i in range(10):
         r = 18 + i
         o(ws, (r, 14), i + 1, "0")
@@ -346,9 +346,9 @@ def tao(tep=None):
     ws = wb.create_sheet("11 Khẩu vị")
     tieu_de(ws, "Khẩu vị rủi ro theo tuần (Risk appetite over time)", "1 = chỉ muốn giữ vốn, 5 = chấp nhận mất 10% để có cơ hội lãi lớn. Chấm riêng, không bàn trước.")
     kv = _csv("khau-vi.csv")
-    dau_bang(ws, 4, 1, ["Ngày", "Vai", "Điểm 1–5", "Vì sao", "Sự kiện tuần này làm mình đổi ý"], 22)
+    dau_bang(ws, 4, 1, ["Ngày", "Tên", "Điểm 1–5", "Vì sao", "Sự kiện tuần này làm mình đổi ý"], 22)
     for i, x in enumerate(kv):
-        for j, k in enumerate(("ngay", "vai", "diem", "vi_sao", "su_kien")):
+        for j, k in enumerate(("ngay", "ten", "diem", "vi_sao", "su_kien")):
             v = x.get(k, "")
             o(ws, (5 + i, 1 + j), float(v) if k == "diem" and v else v, "0" if k == "diem" else None, nhap=True, canh="left")
     dau_bang(ws, 4, 7, ["Tuần", "Trung bình", "Cao nhất − thấp nhất"], 22)
@@ -359,7 +359,7 @@ def tao(tep=None):
         o(ws, (r, 9), f'=IF(COUNTIF($A$5:$A${5 + len(kv)},G{r})=0,"",SUMPRODUCT(MAX(($A$5:$A${5 + len(kv)}=G{r})*$C$5:$C${5 + len(kv)}))-(6-SUMPRODUCT(MAX(($A$5:$A${5 + len(kv)}=G{r})*(6-$C$5:$C${5 + len(kv)})))))', "0")
     rong(ws, [12, 10, 10, 50, 50, 3, 12, 12, 18])
     for ten, tep_, tieu, cots, r_ in (("12 Quyết định", "quyet-dinh.csv", "Nhật ký quyết định (Decision log)", ["Ngày", "Quyết định", "Vì sao", "Ý kiến ngược lại", "Ai chốt", "Kết quả sau này"], [12, 50, 60, 50, 10, 40]),
-                                     ("13 Đóng góp", "dong-gop.csv", "Ai làm gì, đúng hạn không (Contribution log)", ["Tuần", "Vai", "Việc đã làm", "Đúng hạn", "Bằng chứng (link commit, file)"], [12, 10, 70, 12, 60])):
+                                     ("13 Đóng góp", "dong-gop.csv", "Ai làm gì, đúng hạn không (Contribution log)", ["Tuần", "Tên", "Việc đã làm", "Đúng hạn", "Bằng chứng (link commit, file)"], [12, 10, 70, 12, 60])):
         ws = wb.create_sheet(ten)
         tieu_de(ws, tieu, f"Chép từ data/{tep_}")
         dau_bang(ws, 4, 1, cots, 22)

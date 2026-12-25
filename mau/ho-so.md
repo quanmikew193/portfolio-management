@@ -72,11 +72,11 @@ CHƯA ĐIỀN
 **Kết luận của người phản biện (MUA / MUA GIÁ THẤP HƠN / KHÔNG MUA):** CHƯA ĐIỀN
 
 ## C. Số liệu chung
-Data 1 gõ `/data1`, Data 2 gõ `/data2`: Claude chạy thử lệnh và ghi bảng vào đây.
+Hưng gõ `/data1`, Phương gõ `/data2`: Claude chạy thử lệnh và ghi bảng vào đây.
 
 CHƯA ĐIỀN
 
-## D. PM quyết
+## D. Quân quyết
 | Câu hỏi | Trả lời |
 |---|---|
 | 1. Ngoài ngân hàng, bất động sản? | |

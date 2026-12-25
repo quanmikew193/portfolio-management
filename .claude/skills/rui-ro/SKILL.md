@@ -11,4 +11,4 @@ description: "Kiểm tra rủi ro lúc 14:15 mỗi phiên: điểm cắt từng 
 4. Mã 🟠: nói còn cách điểm cắt bao nhiêu đồng.
 5. Tính ra hậu quả bằng lời: còn bao nhiêu triệu tới cầu dao, tức là thêm mấy mã bị cắt.
 6. **Thấy "GIÁ CŨ" hoặc "CHƯA BIẾT": không được nói "không phải làm gì".** Bảo người dùng mở bảng điện (iboard.ssi.com.vn), đọc giá từng mã bị báo, rồi chạy lại: `python -m quy rui-ro FPT=45.200 VNM=53.100`. Mỗi lần trả lời đều nói giá lấy lúc mấy giờ, từ đâu.
-7. Người dùng muốn "đợi thêm": nhắc luật, chỉ một lần, rồi để PM quyết.
+7. Người dùng muốn "đợi thêm": nhắc luật, chỉ một lần, rồi để Quân quyết.

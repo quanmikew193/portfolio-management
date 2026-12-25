@@ -205,7 +205,7 @@ def kiem_tra(lenh=None):
 
 
 def thu_lenh(ma, sl, gia, phan="active", nhip=0):
-    """Bảng số liệu trước khi mua: phần của Data 1 (danh mục đổi ra sao) và Data 2 (sai thì mất bao nhiêu)."""
+    """Bảng số liệu trước khi mua: danh mục đổi ra sao (data1), sai thì mất bao nhiêu (data2)."""
     ma, lenh = ma.upper(), doc_lenh()
     phi = round(sl * gia * P["mua"])
     x = dict(ngay=LUAT["lich"]["bat_dau"] if phan == "co-dinh" else LUAT["nhip"].get(str(nhip), {}).get("mua", hom_nay()), gio="", phan=phan,
@@ -237,7 +237,7 @@ def thu_lenh(ma, sl, gia, phan="active", nhip=0):
         dong += [["Điểm cắt −7%", f"**{so(gia * (1 - R['cat_lo']))} đồng**, mất {tr(sl * gia * R['cat_lo'], 1)} triệu trên giấy, tính dư {tr(R['lo_du_phong_moi_ma'], 1)} triệu"],
                  ["Mọi mã active cùng bị cắt", f"mất thêm khoảng {tr(het, 1)} triệu"]]
     dau = "### ✅ Đúng luật" if not loi else "### ❌ Vướng luật\n" + "\n".join("- " + l.split("): ", 1)[-1] for l in loi)
-    return f"# Thử lệnh: mua {so(sl)} {ma} giá {so(gia)} ({'cố định' if phan == 'co-dinh' else f'active nhịp {nhip}'})\n\n{dau}\n\n{bang(['Mục', 'Kết quả'], dong)}\n\nGiá các mã đang giữ lấy từ {nguon}. Đúng luật không có nghĩa là nên mua: PM quyết ở cuộc họp.", loi
+    return f"# Thử lệnh: mua {so(sl)} {ma} giá {so(gia)} ({'cố định' if phan == 'co-dinh' else f'active nhịp {nhip}'})\n\n{dau}\n\n{bang(['Mục', 'Kết quả'], dong)}\n\nGiá các mã đang giữ lấy từ {nguon}. Đúng luật không có nghĩa là nên mua: {LUAT['nhom']['pm']} quyết ở cuộc họp.", loi
 
 
 # ---------------------------------------------------------------- kiểm tra 14:15

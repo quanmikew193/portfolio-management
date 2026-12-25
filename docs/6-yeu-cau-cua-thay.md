@@ -6,14 +6,14 @@
 
 | # | Phần | Điểm | Người viết | Người đọc soát | Bằng chứng chính |
 |---|---|---|---|---|---|
-| 1 | Trading philosophy | 14 | PM | Analyst | [Chiến lược](1-chien-luoc.md), kết quả lọc, nhật ký quyết định |
-| 2 | Portfolio construction + CAPM | 13 | Analyst | PM | 7 hồ sơ cố định, Excel tờ 4 |
-| 3 | Risk identification | 13 | Data 2 | Data 1 | Excel tờ 5, 10; `var-28-12.md` |
-| 4 | Risk appetite | 14 | Broker | PM | `khau-vi.csv` sáu lần chấm, biên bản họp |
-| 5 | CAPM và thực tế | 13 | Data 1 | Data 2 | Excel tờ 8, 9 |
-| 6 | Công cụ AI | 13 | Data 2, Analyst | Broker | `bang-chung/ai/`, ảnh chụp, phản biện |
-| 7 | Trình bày | 10 | Data 1 | Cả nhóm | Word, Excel |
-| 8 | Trích dẫn | 10 | Broker | Cả nhóm | `bao-cao/tai-lieu.md` |
+| 1 | Trading philosophy | 14 | Quân | Linh | [Chiến lược](1-chien-luoc.md), kết quả lọc, nhật ký quyết định |
+| 2 | Portfolio construction + CAPM | 13 | Linh | Quân | 7 hồ sơ cố định, Excel tờ 4 |
+| 3 | Risk identification | 13 | Phương | Hưng | Excel tờ 5, 10; `var-28-12.md` |
+| 4 | Risk appetite | 14 | Huy | Quân | `khau-vi.csv` sáu lần chấm, biên bản họp |
+| 5 | CAPM và thực tế | 13 | Hưng | Phương | Excel tờ 8, 9 |
+| 6 | Công cụ AI | 13 | Phương, Linh | Huy | `bang-chung/ai/`, ảnh chụp, phản biện |
+| 7 | Trình bày | 10 | Hưng | Cả nhóm | Word, Excel |
+| 8 | Trích dẫn | 10 | Huy | Cả nhóm | `bao-cao/tai-lieu.md` |
 
 **Điều kiện bắt buộc, thiếu là mất điểm ngay**
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 1. Trading philosophy (14 điểm) · PM
+## 1. Trading philosophy (14 điểm) · Quân
 
 **Thầy hỏi:** chọn cổ phiếu thế nào, lấy gì để hơn thị trường, là nhà đầu tư value, growth hay pha trộn, và vì sao.
 
@@ -43,7 +43,7 @@
 
 **Lỗi hay gặp:** chép định nghĩa value của Buffett; nói "nhóm pha trộn" vì ngại chọn; giấu số liệu bất lợi.
 
-## 2. Portfolio construction (13 điểm) · Analyst
+## 2. Portfolio construction (13 điểm) · Linh
 
 **Thầy hỏi:** danh mục ban đầu gồm gì, vì sao mua từng mã. Gợi ý: cơ bản, kỹ thuật, tin tức và vĩ mô, tỷ trọng và lý do. Cộng kỳ vọng CAPM.
 
@@ -59,7 +59,7 @@
 
 **Lỗi hay gặp:** năm bài phân tích công ty rời nhau, không có đoạn nào nói về *rổ*.
 
-## 3. Risk identification (13 điểm) · Data 2
+## 3. Risk identification (13 điểm) · Phương
 
 **Thầy hỏi:** rủi ro hệ thống, rủi ro riêng, và VaR 99% một ngày bằng phương pháp lịch sử, cả tính lẫn bàn.
 
@@ -72,7 +72,7 @@
 
 **Lỗi hay gặp:** tính VaR cho cả quỹ thay vì danh mục ban đầu; quên giá điều chỉnh; dừng ở con số.
 
-## 4. Risk appetite (14 điểm) · Broker
+## 4. Risk appetite (14 điểm) · Huy
 
 **Thầy hỏi:** thích hay ngại rủi ro? Ảnh hưởng thế nào tới việc chọn mã? Có thay đổi trong kỳ không?
 
@@ -87,7 +87,7 @@
 
 **Lỗi hay gặp:** viết lại từ trí nhớ vào tháng 3. Vì vậy phải chấm **đúng ngày**, 2 phút mỗi lần.
 
-## 5. CAPM kỳ vọng so với thực tế (13 điểm) · Data 1
+## 5. CAPM kỳ vọng so với thực tế (13 điểm) · Hưng
 
 **Thầy hỏi:** so kỳ vọng CAPM với lợi nhuận thật, bàn chênh lệch và nó nói gì về rủi ro đầu tư cổ phiếu.
 
@@ -100,7 +100,7 @@
 
 **Lỗi hay gặp:** so kỳ vọng **năm** với thực tế **tháng**; coi thực tế thấp hơn là "CAPM sai" rồi dừng.
 
-## 6. Công cụ AI (13 điểm) · Data 2 và Analyst
+## 6. Công cụ AI (13 điểm) · Phương và Linh
 
 **Thầy hỏi:** dùng một công cụ AI phân tích và khuyến nghị (mua/bán) **một khía cạnh** của một mã đưa vào active; phản biện lại; đánh giá ưu và nhược bằng **một khung lý thuyết của môn, nêu tên khung**.
 
@@ -116,11 +116,11 @@
 
 **Lỗi hay gặp:** chỉ dán ảnh chụp; khen AI chung chung; không nêu tên khung lý thuyết.
 
-## 7. Trình bày (10 điểm) · Data 1
+## 7. Trình bày (10 điểm) · Hưng
 
 Một phong cách bảng, một phong cách biểu đồ, số có đơn vị và ngày. Mục lục, đánh số bảng và hình, mỗi hình có một câu "hình này cho thấy…". Excel: mỗi tờ có tên, có nguồn, công thức sống. Đọc to cả bài một lần ngày 24/3.
 
-## 8. Trích dẫn (10 điểm) · Broker
+## 8. Trích dẫn (10 điểm) · Huy
 
 - Ghi nguồn **ngay khi dùng** vào `bao-cao/tai-lieu.md`: tác giả, ngày, tên bài, link, ngày truy cập, dùng ở phần nào.
 - Hỏi thầy kiểu trích dẫn ngay tối nay. Chưa có trả lời thì dùng APA 7.
@@ -134,6 +134,6 @@ Một phong cách bảng, một phong cách biểu đồ, số có đơn vị v�
 
 Mỗi người chấm bốn người còn lại (và tự chấm) theo thang 100. **Điểm cá nhân = điểm nhóm × mức đóng góp trung bình.** Nhóm được 90, đóng góp 80% thì người đó được 72.
 
-Để không ai bất ngờ ngày 24/3: PM ghi bảng đóng góp mỗi thứ Sáu (`data/dong-gop.csv`), ai cũng xem được, và sai thì nói ngay trong tuần. GitHub tự lưu ai làm gì, lúc nào.
+Để không ai bất ngờ ngày 24/3: Quân ghi bảng đóng góp mỗi thứ Sáu (`data/dong-gop.csv`), ai cũng xem được, và sai thì nói ngay trong tuần. GitHub tự lưu ai làm gì, lúc nào.
 
 Đơn khiếu nại đóng góp (Group Work Contribution Statement) chỉ dùng khi có tranh chấp, cần ít nhất 2/3 thành viên ký và nộp **trước** khi nộp bài. Mục tiêu là không bao giờ phải dùng.

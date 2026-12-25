@@ -43,11 +43,11 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 
 | Lớp | Chặn cái gì | Luật | Ai canh |
 |---|---|---|---|
-| 1. Trước khi mua | Mã xấu | Không ngân hàng, bất động sản; đủ hồ sơ 8 mục; có người phản biện | Analyst, Broker |
-| 2. Khi mua | Dồn quá nhiều vào một chỗ | 50 triệu mỗi mã; tối đa 2 mã mỗi ngành; cảnh báo khi tương quan 60 phiên trên 0,70 | Data 1 |
-| 3. Từng mã | Lỗ to dần vì tiếc | Cắt ở −7% so với giá mua | Data 2 báo, Broker bán |
-| 4. Cả quỹ | Nhiều mã sai cùng lúc | Lỗ 30 triệu: bán hết active, ngừng mua, họp trong 24 giờ | Data 2 báo, PM ra lệnh |
-| 5. Thời gian | Giữ mã chết | Nhịp 1 bán muộn nhất 15/1; tất cả active bán hết 28/1 | Broker |
+| 1. Trước khi mua | Mã xấu | Không ngân hàng, bất động sản; đủ hồ sơ 8 mục; có người phản biện | Linh, Huy |
+| 2. Khi mua | Dồn quá nhiều vào một chỗ | 50 triệu mỗi mã; tối đa 2 mã mỗi ngành; cảnh báo khi tương quan 60 phiên trên 0,70 | Hưng |
+| 3. Từng mã | Lỗ to dần vì tiếc | Cắt ở −7% so với giá mua | Phương báo, Huy bán |
+| 4. Cả quỹ | Nhiều mã sai cùng lúc | Lỗ 30 triệu: bán hết active, ngừng mua, họp trong 24 giờ | Phương báo, Quân ra lệnh |
+| 5. Thời gian | Giữ mã chết | Nhịp 1 bán muộn nhất 15/1; tất cả active bán hết 28/1 | Huy |
 
 ## 2.4 Vì sao cắt ở −7%
 
@@ -60,14 +60,14 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 
 | Giờ | Ai | Làm gì |
 |---|---|---|
-| 14:15 | Data 2 | Gõ `/rui-ro`, dán tin RỦI RO vào nhóm. Có chữ **CẮT** thì gắn tên Broker và gọi điện |
-| 14:20 | Broker | Trả lời "đã nhận" trong 5 phút |
-| 14:20–14:45 | Broker | Bán hết. Muốn chắc khớp thì đặt giá sàn; phiên đóng cửa bắt đầu 14:30 |
-| 14:20 quá 5 phút không trả lời | Data 1 | Đặt lệnh thay Broker |
-| 14:50 | Broker | Dán tin KHỚP, ghi lệnh bằng `/lenh`, chụp màn hình |
-| 20:00 | PM | Ghi một dòng vào nhật ký quyết định: cắt mã gì, vì sao sai |
+| 14:15 | Phương | Gõ `/rui-ro`, dán tin RỦI RO vào nhóm. Có chữ **CẮT** thì gắn tên Huy và gọi điện |
+| 14:20 | Huy | Trả lời "đã nhận" trong 5 phút |
+| 14:20–14:45 | Huy | Bán hết. Muốn chắc khớp thì đặt giá sàn; phiên đóng cửa bắt đầu 14:30 |
+| 14:20 quá 5 phút không trả lời | Hưng | Đặt lệnh thay Huy |
+| 14:50 | Huy | Dán tin KHỚP, ghi lệnh bằng `/lenh`, chụp màn hình |
+| 20:00 | Quân | Ghi một dòng vào nhật ký quyết định: cắt mã gì, vì sao sai |
 
-**Máy báo "GIÁ CŨ"?** Nghĩa là không lấy được giá của phiên hôm nay. Data 2 mở bảng điện, đọc giá các mã đó và chạy lại. Không bao giờ hiểu "không lấy được giá" thành "không phải làm gì".
+**Máy báo "GIÁ CŨ"?** Nghĩa là không lấy được giá của phiên hôm nay. Phương mở bảng điện, đọc giá các mã đó và chạy lại. Không bao giờ hiểu "không lấy được giá" thành "không phải làm gì".
 
 Không ai được họp lại để xem có nên cắt không. Muốn đổi luật thì đổi ở cuộc họp thứ Tư, cho các lệnh **sau** đó.
 
@@ -80,9 +80,9 @@ Không ai được họp lại để xem có nên cắt không. Muốn đổi lu
 ## 2.6 Cầu dao −30 triệu
 
 Khi cả quỹ (cố định + active + tiền mặt) còn từ 470 triệu trở xuống lúc 14:15:
-1. Data 2 đăng **DỪNG**. PM xác nhận bằng một chữ.
-2. Broker bán toàn bộ active ngay trong phiên.
-3. Các nhịp chưa mua bị hủy. Chỉ mở lại khi cả nhóm họp và PM ghi lý do bằng văn bản.
+1. Phương đăng **DỪNG**. Quân xác nhận bằng một chữ.
+2. Huy bán toàn bộ active ngay trong phiên.
+3. Các nhịp chưa mua bị hủy. Chỉ mở lại khi cả nhóm họp và Quân ghi lý do bằng văn bản.
 4. Họp 30 phút trong 24 giờ. Chỉ bàn ba câu: sai ở chọn mã, ở thời điểm, hay ở thị trường? Còn nhịp nào đáng đánh? Ghi gì vào phần khẩu vị rủi ro?
 
 Sau cầu dao, phần cố định phải rơi thêm khoảng 10% nữa thì quỹ mới chạm trần 50 triệu.
@@ -119,4 +119,4 @@ Nếu tháng tệ nhất của rổ vượt 11,5% (gần như chắc chắn, vì
 
 ## 2.10 Muốn đổi một con số trong luật
 
-Nêu ở cuộc họp thứ Tư, có lý do và số liệu. PM chốt, sửa `luat.toml`, ghi vào `data/quyet-dinh.csv`. Không ai đổi luật trong phiên, và không đổi cho mã đang lỗ. Mỗi lần đổi là một đoạn cho phần khẩu vị rủi ro (14 điểm).
+Nêu ở cuộc họp thứ Tư, có lý do và số liệu. Quân chốt, sửa `luat.toml`, ghi vào `data/quyet-dinh.csv`. Không ai đổi luật trong phiên, và không đổi cho mã đang lỗ. Mỗi lần đổi là một đoạn cho phần khẩu vị rủi ro (14 điểm).

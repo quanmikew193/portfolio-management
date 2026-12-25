@@ -19,7 +19,7 @@ Tham số: mã và nhịp (0 = cố định, 1, 2, 3). Thiếu thì hỏi.
    - **A1, A8.** Hỏi để người dùng nói bằng miệng, rồi viết gọn lại theo lời họ.
    - **A6.** Lấy từ file định giá.
 4. Mỗi mục xong thì ghi vào file và xóa chữ CHƯA ĐIỀN của mục đó. Số nào cũng kèm nguồn, ngày.
-5. Cuối cùng tự soát 8 mục như PM sẽ soát, nói thẳng mục nào yếu nhất.
+5. Cuối cùng tự soát 8 mục như Quân sẽ soát, nói thẳng mục nào yếu nhất.
 
 Với nhịp 1: "Tết đến" không phải luận điểm. Phải có chuyện riêng của công ty trong 31/12–15/1.
 Với mã cố định: không có giá bán và điểm cắt; trọng tâm là chịu được một tháng xấu.

@@ -1,6 +1,6 @@
 # Luật của sàn ảo Vietstock
 
-Broker trả lời trước **12:00 thứ Bảy 26/12**. Mỗi câu: câu trả lời, xem ở màn hình nào, và ảnh chụp trong `bang-chung/san-ao/`. Xong câu nào xóa chữ CHƯA ĐIỀN của câu đó.
+Huy trả lời trước **12:00 thứ Bảy 26/12**. Mỗi câu: câu trả lời, xem ở màn hình nào, và ảnh chụp trong `bang-chung/san-ao/`. Xong câu nào xóa chữ CHƯA ĐIỀN của câu đó.
 
 | # | Câu hỏi | Trả lời | Ảnh |
 |---|---|---|---|
@@ -16,6 +16,6 @@ Broker trả lời trước **12:00 thứ Bảy 26/12**. Mỗi câu: câu trả 
 
 **Khác với `luat.toml` ở chỗ nào?** (phí 0,3% mỗi chiều, bán được sau 2 phiên, lô 100, nghỉ 1/1): CHƯA ĐIỀN
 
-Khác thì báo PM ngay trong ngày để sửa `luat.toml` trước 28/12.
+Khác thì báo Quân ngay trong ngày để sửa `luat.toml` trước 28/12.
 
-*Mình thấy trên trang công khai (chưa đăng nhập nên chưa chắc): có phòng "12.2026", vốn 500 triệu, chạy 30/11/2026–28/2/2027, phí 0,3%, cột chờ bán ghi 0. Broker kiểm tra lại bằng tài khoản thật.*
+*Mình thấy trên trang công khai (chưa đăng nhập nên chưa chắc): có phòng "12.2026", vốn 500 triệu, chạy 30/11/2026–28/2/2027, phí 0,3%, cột chờ bán ghi 0. Huy kiểm tra lại bằng tài khoản thật.*

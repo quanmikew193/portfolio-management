@@ -16,7 +16,7 @@ VN30 = ["FPT", "VNM", "SAB", "MWG", "HPG", "VJC", "MSN", "GAS", "BSR", "GVR", "V
 
 def lenh(ngay, phan, nhip, ma, chieu, sl, gia, ly_do="có lý do"):
     phi = 0 if chieu == "CO-TUC" else round(sl * gia * 0.003)
-    return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi="Broker", ly_do=ly_do, bang_chung="")
+    return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi=LUAT["nhom"]["broker"], ly_do=ly_do, bang_chung="")
 
 
 CO_DINH = [lenh(D(2026, 12, 28), "co-dinh", 0, m, "MUA", s, g) for m, s, g in (("FPT", 800, 47000), ("VNM", 600, 60000), ("SAB", 800, 48000), ("MWG", 500, 75000), ("GAS", 500, 67000))]
@@ -129,11 +129,19 @@ class LichViec(unittest.TestCase):
         self.assertGreater(len(ds), 60)
         lenh_co = {t.parent.name for t in (GOC / ".claude" / "skills").glob("*/SKILL.md")}
         for x in ds:
-            self.assertIn(x["vai"], lich.VAI + ["Tất cả"], x)
+            self.assertIn(x["ten"], lich.TEN + ["Tất cả"], x)
             if x["ngay"] != "hang-ngay":
                 dt.datetime.fromisoformat(f"{x['ngay']}T{x['gio']}")
             if lenh_co:
                 self.assertIn(x["lenh"].lstrip("/"), lenh_co, x)
+
+    def test_ten_va_vai(self):
+        self.assertEqual(len(set(lich.TEN)), 5)
+        for vai, ten in LUAT["nhom"].items():
+            for go in (vai, "/" + vai, vai.upper(), ten, ten.lower(), ten.upper()):
+                self.assertEqual(lich.ten_cua(go), ten, go)
+        self.assertEqual(lich.ten_cua("Data 1"), LUAT["nhom"]["data1"])
+        self.assertEqual({x["ten"] for x in lich.doc_lich()}, set(lich.TEN) | {"Tất cả"})
 
     def test_mua_dung_ngay_luat(self):
         mua = {x["ngay"] for x in lich.doc_lich() if x["viec"].startswith("Mua")}

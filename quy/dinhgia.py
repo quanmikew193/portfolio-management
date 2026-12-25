@@ -1,4 +1,4 @@
-"""Model định giá một mã: file Excel 5 tờ, số liệu thật điền sẵn, giả định để Analyst quyết.
+"""Model định giá một mã: file Excel 5 tờ, số liệu thật điền sẵn, giả định để người viết hồ sơ quyết.
 
 Tờ 1 Số liệu    12 quý gần nhất từ VNDirect
 Tờ 2 Quý 4      ba cách dự báo lãi quý 4 + dự báo của công ty chứng khoán
@@ -267,7 +267,7 @@ def _tom_tat(ma, nhip, bc, quy, cp, gia, pe, pb, xs, th, b, tep):
           (fv["Cơ sở"] >= ban, "giá trị cơ sở cao hơn giá bán"), (fv["Xấu"] >= cat, f"kịch bản xấu không thấp hơn điểm cắt: {so(fv['Xấu'])} so với {so(cat)}"), (lech < .3, f"các cách dự báo quý 4 lệch dưới 30%: lệch {pt(lech, 0, False)}")]
     dau_ra = f"""# Định giá nháp {ma}, {'cố định' if nhip == 0 else f'nhịp {nhip}'}
 
-File Excel: `{tep.relative_to(GOC).as_posix()}`. Mọi số dưới đây là **mặc định của máy**, Analyst phải sửa các ô vàng rồi mới dùng.
+File Excel: `{tep.relative_to(GOC).as_posix()}`. Mọi số dưới đây là **mặc định của máy**, người viết hồ sơ phải sửa các ô vàng rồi mới dùng.
 
 ## Lãi quý 4 (tỷ đồng)
 {bang(['Cách', 'Kết quả'], [['1. Giữ đà tăng 9 tháng (' + pt(n9 / t9 - 1 if t9 > 0 else None, 0) + ')', so(c1)], ['2. Theo mùa vụ 2 năm', so(c2)], ['3. Doanh thu × biên lãi gần đây', so(c3)], ['Quý 4 năm trước để so', so(q4)], ['**Trung bình**', f'**{so(tb)}**']])}
@@ -284,4 +284,4 @@ Mua tới {so(gia)}, cắt {so(cat)}, bán {so(ban)}. Trong {so(int(x['so_mau'])
     if nhip == 0:
         ke = f"\nMã cố định không có giá bán và điểm cắt. Kịch bản xấu {pt(fv['Xấu'] / gia - 1, 0)}; các cách dự báo quý 4 lệch nhau {pt(lech, 0, False)}.\n"
     return dau_ra + ke + """
-Việc còn lại của Analyst: tìm dự báo quý 4 của công ty chứng khoán (ô B15 tờ 2), viết lý do cho từng hệ số, sửa chiết khấu P/E, và nói rõ vì sao xác suất của mình khác quá khứ."""
+Việc còn lại của người viết hồ sơ: tìm dự báo quý 4 của công ty chứng khoán (ô B15 tờ 2), viết lý do cho từng hệ số, sửa chiết khấu P/E, và nói rõ vì sao xác suất của mình khác quá khứ."""

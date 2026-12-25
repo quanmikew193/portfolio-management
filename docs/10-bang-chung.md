@@ -80,6 +80,6 @@ Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên tron
 
 ## 10.9 Chưa kiểm chứng được
 
-- Luật của sàn ảo: phí, số ngày chờ bán, loại lệnh. Broker trả lời trước 12:00 thứ Bảy.
-- HOSE nghỉ 1/1/2027: nhóm chưa thấy thông báo chính thức. Broker kiểm tra.
+- Luật của sàn ảo: phí, số ngày chờ bán, loại lệnh. Huy trả lời trước 12:00 thứ Bảy.
+- HOSE nghỉ 1/1/2027: nhóm chưa thấy thông báo chính thức. Huy kiểm tra.
 - [Mã từ HNX chuyển sang HOSE từ 28/12](https://thoibaotaichinhvietnam.vn/hose-cong-bo-quy-dinh-giao-dich-co-phieu-chuyen-san-tu-hnx-208415.html) có được tính là "thuộc VN-Index" theo đề không. Hỏi thầy, hoặc tránh các mã này.

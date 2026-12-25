@@ -8,7 +8,7 @@ sys.stderr.reconfigure(encoding="utf-8")
 DANH_SACH = """Cách gọi: python -m quy <lệnh> [tham số]
 
   Hằng ngày
-    lich [vai]                          việc của mình: pm, analyst, broker, data1, data2
+    lich [tên hoặc vai]                 việc của mình, ví dụ: lich huy, lich broker
     rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt và cầu dao; thêm giá tự đọc nếu máy báo giá cũ
     chot [2026-12-28]                   15:30, ghi giá trị quỹ cuối ngày
     bang                                cập nhật bảng điều khiển của nhóm
@@ -129,7 +129,7 @@ def main(a):
         gio = a[7] if len(a) > 7 and a[7] else f"{bay_gio():%H:%M}"
         ngay = a[8] if len(a) > 8 else str(bay_gio().date())
         x = dict(ngay=ngay, gio=gio, phan="co-dinh" if n == 0 else "active", nhip=n, ma=ma, chieu=chieu, so_luong=sl, gia=int(g), phi=0 if chieu == "CO-TUC" else round(sl * g * LUAT["phi"]["mua" if chieu == "MUA" else "ban"]),
-                 nguoi="Broker", ly_do=a[5] if len(a) > 5 else "", bang_chung=a[6] if len(a) > 6 else "")
+                 nguoi=LUAT["nhom"]["broker"], ly_do=a[5] if len(a) > 5 else "", bang_chung=a[6] if len(a) > 6 else "")
         truoc = set(d.kiem_tra())
         thu = d.doc_lenh() + [dict(x, ngay=dt.date.fromisoformat(ngay), gia=float(g), phi=float(x["phi"]))]
         moi = [e for e in d.kiem_tra(thu) if e not in truoc and not e.startswith("Danh mục cố định mới có")]

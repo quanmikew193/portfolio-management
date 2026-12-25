@@ -2,7 +2,7 @@
 
 ## 8.1 Bắt đầu trong 10 phút
 
-Bạn cần: tài khoản Claude Pro, tài khoản GitHub đã được PM mời vào repo. **Không cần biết lập trình.**
+Bạn cần: tài khoản Claude Pro, tài khoản GitHub đã được Quân mời vào repo. **Không cần biết lập trình.**
 
 ### Cách A: trên web hoặc điện thoại (nên dùng trước)
 Không phải cài gì. Claude chạy trên máy của Anthropic, đọc repo và trả lời bạn.
@@ -14,11 +14,11 @@ Không phải cài gì. Claude chạy trên máy của Anthropic, đọc repo v�
    api-finfo.vndirect.com.vn
    services.entrade.com.vn
    ```
-4. Quay lại [README](../README.md), bấm nút của vai mình. Khung chat đã có sẵn lệnh và repo, chỉ việc gửi.
+4. Quay lại [README](../README.md), bấm nút có tên mình. Khung chat đã có sẵn lệnh và repo, chỉ việc gửi.
 
 Trang hướng dẫn gốc: [bắt đầu trên web](https://code.claude.com/docs/en/web-quickstart), [môi trường và mạng](https://code.claude.com/docs/en/cloud-environments).
 
-### Cách B: ứng dụng trên máy tính (hợp với Data 1 và Data 2)
+### Cách B: ứng dụng trên máy tính (hợp với Hưng và Phương)
 Hợp khi bạn hay mở file Excel.
 
 1. Cài [Claude desktop](https://claude.com/download), [Git](https://git-scm.com/downloads) và [Python 3.11 trở lên](https://www.python.org/downloads/) (Windows: nhớ tích *Add python.exe to PATH*).
@@ -26,13 +26,13 @@ Hợp khi bạn hay mở file Excel.
 3. Mở thư mục vừa tải trong tab Code, gõ `/bat-dau`.
 
 ### Kiểm tra
-Gõ `/bat-dau`. Claude tự thử nguồn giá, hỏi bạn giữ vai nào, và cho bạn chấm khẩu vị rủi ro lần đầu. Bốn dấu ✅ là xong.
+Gõ `/bat-dau`. Claude tự thử nguồn giá, hỏi bạn là ai, và cho bạn chấm khẩu vị rủi ro lần đầu. Bốn dấu ✅ là xong.
 
-## 8.2 Chỉ cần nhớ một lệnh: tên vai của bạn
+## 8.2 Mỗi người chỉ cần nhớ một lệnh
 
 | Gõ | Claude làm |
 |---|---|
-| `/pm` `/analyst` `/broker` `/data1` `/data2` | Xem lịch, nói bạn có việc gì hôm nay, và làm cùng bạn từ đầu tới cuối |
+| Quân `/pm` · Linh `/analyst` · Huy `/broker` · Hưng `/data1` · Phương `/data2` | Xem lịch, nói bạn có việc gì hôm nay, và làm cùng bạn từ đầu tới cuối |
 
 Muốn vào thẳng một việc:
 
@@ -94,7 +94,7 @@ Muốn vào thẳng một việc:
 
 ## 8.6 Lưu việc để cả nhóm thấy
 
-- **Trên web:** Claude làm trên một nhánh riêng rồi đẩy lên. Nếu chỉ đụng vào hồ sơ, họp, bằng chứng, dữ liệu, báo cáo thì GitHub **tự gộp** vào bản chính sau khoảng một phút. Đụng vào luật, code hay tài liệu thì PM phải duyệt.
+- **Trên web:** Claude làm trên một nhánh riêng rồi đẩy lên. Nếu chỉ đụng vào hồ sơ, họp, bằng chứng, dữ liệu, báo cáo thì GitHub **tự gộp** vào bản chính sau khoảng một phút. Đụng vào luật, code hay tài liệu thì Quân phải duyệt.
 - **Trên máy:** gõ `/luu`.
 - Mỗi người chỉ sửa **phần của mình** trong hồ sơ. Hai người sửa cùng một đoạn thì phải gộp tay.
 - Hỏng thì không sao: GitHub giữ mọi phiên bản. Nhờ Claude "lấy lại bản hôm qua của file này".

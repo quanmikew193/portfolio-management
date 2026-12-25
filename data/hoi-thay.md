@@ -1,6 +1,6 @@
 # Bốn câu hỏi thầy
 
-PM gửi tối 25/12. Nhận trả lời thì chép vào cột bên phải, xóa chữ CHƯA ĐIỀN, và lưu ảnh email vào `bang-chung/`.
+Quân gửi tối 25/12. Nhận trả lời thì chép vào cột bên phải, xóa chữ CHƯA ĐIỀN, và lưu ảnh email vào `bang-chung/`.
 
 | # | Câu hỏi | Vì sao cần biết | Thầy trả lời | Chưa có trả lời thì làm gì |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@ PM gửi tối 25/12. Nhận trả lời thì chép vào cột bên phải, xóa
 | 3 | "Trade across VN-Index" có gồm các mã vừa chuyển từ HNX sang HOSE từ 28/12 không? | Tránh mua nhầm mã không hợp lệ | CHƯA ĐIỀN | Không mua các mã đó |
 | 4 | Báo cáo dùng kiểu trích dẫn nào, và khai báo dùng AI ra sao? | 10 điểm trích dẫn | CHƯA ĐIỀN | APA 7, có mục khai báo AI |
 
-**Email mẫu, PM sửa theo cách xưng hô quen dùng:**
+**Email mẫu, Quân sửa theo cách xưng hô quen dùng:**
 
 > Em chào thầy/cô, nhóm em đang chuẩn bị bài Group Investment Trading Report và có bốn điểm muốn hỏi trước khi bắt đầu ngày 28/12:
 > 1. Phần initial portfolio và phần viết báo cáo có được dùng công cụ AI không, hay chỉ dùng cho active portfolio?

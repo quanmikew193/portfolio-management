@@ -8,9 +8,9 @@ description: "Lưu việc vừa làm lên GitHub để cả nhóm thấy. Dùng 
 1. Xem đã đổi những file nào (`git status --short`). Nói lại bằng lời thường, ví dụ "hồ sơ FPT mục A và file định giá". Có file ngoài phần việc của vai này thì hỏi trước khi lưu.
 2. Kiểm tra không có mật khẩu, tên thật, email, số điện thoại, mã số sinh viên trong phần thay đổi.
 3. Đụng tới `luat.toml`, `quy/` hoặc `data/lenh.csv`: chạy `python -m unittest -q` và `python -m quy kiem-tra` trước.
-4. Lưu với một câu tiếng Việt nói rõ việc: `git add <các file>` rồi `git commit -m "<vai>: <việc>"`.
+4. Lưu với một câu tiếng Việt nói rõ việc: `git add <các file>` rồi `git commit -m "<tên>: <việc>"`.
 5. Đẩy lên:
-   - **Phiên trên web** (đang ở nhánh `claude/...`): đẩy nhánh hiện tại. Chỉ gồm hồ sơ, họp, dữ liệu, bằng chứng, báo cáo, kết quả thì GitHub tự gộp vào bản chính sau khoảng một phút; kiểm tra lại bằng `git fetch origin main` rồi `git log origin/main -1`. Có file khác thì tạo pull request và báo PM duyệt.
+   - **Phiên trên web** (đang ở nhánh `claude/...`): đẩy nhánh hiện tại. Chỉ gồm hồ sơ, họp, dữ liệu, bằng chứng, báo cáo, kết quả thì GitHub tự gộp vào bản chính sau khoảng một phút; kiểm tra lại bằng `git fetch origin main` rồi `git log origin/main -1`. Có file khác thì tạo pull request và báo Quân duyệt.
    - **Phiên trên máy** (đang ở `main`): `git pull --rebase` rồi `git push`.
 6. Hai người sửa cùng một chỗ: đọc cả hai bản, giữ nội dung của cả hai, hỏi người dùng nếu ý ngược nhau. Không bao giờ ghi đè lịch sử.
 7. Báo xong trong một câu.

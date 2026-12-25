@@ -1,7 +1,14 @@
 # LUẬT CỦA NHÓM
 # Mọi con số của quỹ nằm ở file này. Code, Excel và Claude đều đọc từ đây.
-# Chỉ PM sửa. Sửa xong chạy:  python -m quy kiem-tra
+# Chỉ Quân (PM) sửa. Sửa xong chạy:  python -m quy kiem-tra
 # Vì sao có từng con số: xem docs/2-chia-tien-va-rui-ro.md
+
+[nhom]                             # ai giữ vai nào. Lịch, hồ sơ và bảng điều khiển lấy tên từ đây
+pm                 = "Quân"
+analyst            = "Linh"
+broker             = "Huy"
+data1              = "Hưng"        # kết quả
+data2              = "Phương"      # rủi ro
 
 [von]
 tong               = 500_000_000   # đề bài
@@ -14,7 +21,7 @@ co_dinh_ma_nhieu_nhat = 50_000_000
 co_dinh_so_ma      = 5             # đề bắt buộc ít nhất 5 mã VN30
 
 [rui_ro]
-lo_toi_da          = 50_000_000    # 10% vốn, PM đã chốt
+lo_toi_da          = 50_000_000    # 10% vốn, Quân đã chốt
 cau_dao            = 30_000_000    # cả quỹ lỗ tới đây: bán hết active, ngừng mua
 cat_lo             = 0.07          # mỗi mã active
 gan_cat            = 0.02          # còn cách điểm cắt chừng này thì báo động
@@ -24,7 +31,7 @@ tuong_quan_canh_bao = 0.70
 var_xac_suat       = 0.01          # đề: VaR 99%, 1 ngày
 ban_muc_tieu_it_nhat = 0.07        # giá bán dự kiến phải cao hơn giá mua ít nhất chừng này
 
-[phi]                              # Broker kiểm tra lại sau lệnh đầu tiên
+[phi]                              # Huy kiểm tra lại sau lệnh đầu tiên
 mua                = 0.003
 ban                = 0.003
 lo                 = 100           # số cổ phiếu mỗi lô
@@ -34,7 +41,7 @@ cho_ban_phien      = 2             # mua hôm nay, tối thiểu 2 phiên sau m�
 bat_dau            = 2026-12-28
 ket_thuc           = 2027-01-28
 nop_bai            = 2027-03-31
-ngay_nghi          = [2027-01-01]  # Broker đối chiếu thông báo của HOSE
+ngay_nghi          = [2027-01-01]  # Huy đối chiếu thông báo của HOSE
 
 [nhip.1]
 ten                = "Sóng Tết"
@@ -63,7 +70,7 @@ giam_60_phien      = -0.20         # bộ lọc ngược số đông
 han_bao_cao_q4     = 2027-01-26    # muốn công ty ra báo cáo trước ngày này
 no_rong_toi_da     = 1.0           # nợ vay trừ tiền mặt, chia vốn chủ
 
-[capm]                             # Data 1 cập nhật và khóa trước 20:00 ngày 30/12/2026
+[capm]                             # Hưng cập nhật và khóa trước 20:00 ngày 30/12/2026
 loi_suat_10_nam    = 0.0451
 nguon_loi_suat     = "https://thoibaotaichinhvietnam.vn/giao-dich-trai-phieu-chinh-phu-tang-gan-60-trong-tuan-ap-cuoi-nam-208827.html"
 ngay_loi_suat      = 2026-12-18

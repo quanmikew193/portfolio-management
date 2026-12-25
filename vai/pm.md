@@ -1,4 +1,4 @@
-# PM
+# Quân · PM
 
 **Câu hỏi bạn giữ:** đúng luật và đáng mua không? Mua hay bỏ?
 
@@ -33,8 +33,8 @@ Bạn không cần là người phân tích giỏi nhất. Bạn cần làm tố
 | | "Nếu tin ra đúng như bạn nói mà giá không tăng thì sao?" |
 | | "Bỏ con số đẹp nhất trong hồ sơ này đi thì bạn còn mua không?" |
 | Người phản biện | "Bạn cần thấy gì để đổi ý?" |
-| Data 1 | "Mua mã này thì cả quỹ giống cái gì hơn?" |
-| Data 2 | "Nếu thứ Hai nó nằm sàn hai phiên liền thì mình mất bao nhiêu?" |
+| Hưng | "Mua mã này thì cả quỹ giống cái gì hơn?" |
+| Phương | "Nếu thứ Hai nó nằm sàn hai phiên liền thì mình mất bao nhiêu?" |
 
 ## Giữ người
 

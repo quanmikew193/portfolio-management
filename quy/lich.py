@@ -2,19 +2,32 @@
 import csv
 import datetime as dt
 import re
+import unicodedata
 
 from .luat import DATA, GOC, LUAT, bang, bay_gio, la_phien, ng
 
 THU = ["thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy", "Chủ nhật"]
 CHUA = "CHƯA ĐIỀN"
-VAI = ["PM", "Analyst", "Broker", "Data 1", "Data 2"]
-TAT = {"pm": "PM", "analyst": "Analyst", "broker": "Broker", "data1": "Data 1", "data-1": "Data 1", "data 1": "Data 1",
-       "data2": "Data 2", "data-2": "Data 2", "data 2": "Data 2"}
+NHOM = LUAT["nhom"]          # {"pm": "Quân", ...}
+TEN = list(NHOM.values())
+
+
+def _gon(x):
+    x = unicodedata.normalize("NFD", str(x or "").lower().replace("đ", "d"))
+    return "".join(c for c in x if c.isalnum() and not unicodedata.combining(c))
+
+
+TAT = {_gon(k): ten for vai, ten in NHOM.items() for k in (vai, ten)}
+
+
+def ten_cua(x):
+    """broker, /broker, Broker, Huy, huy: đều ra tên người giữ vai đó. Không nhận ra thì trả lại nguyên."""
+    return TAT.get(_gon(str(x or "").replace("\\", "/").split("/")[-1]), x)
 
 
 def doc_lich():
     with open(DATA / "lich.csv", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        return [dict(x, ten=ten_cua(x["ten"])) for x in csv.DictReader(f)]
 
 
 def _muc(chu, muc):
@@ -44,13 +57,13 @@ def da_nop(nop):
     return dem >= can
 
 
-def viec(vai=None, luc=None):
+def viec(ten=None, luc=None):
     """Trả về (quá hạn chưa xong, hôm nay, sắp tới, việc hằng ngày)."""
     luc = luc or bay_gio()
-    vai = TAT.get((vai or "").lower(), vai)
+    ten = ten_cua(ten)
     cu, nay, toi, ngay = [], [], [], []
     for x in doc_lich():
-        if vai and x["vai"] not in (vai, "Tất cả"):
+        if ten and x["ten"] not in (ten, "Tất cả"):
             continue
         if x["ngay"] == "hang-ngay":
             if la_phien(luc.date()) and LUAT["lich"]["bat_dau"] <= luc.date() <= LUAT["lich"]["ket_thuc"]:
@@ -66,28 +79,28 @@ def viec(vai=None, luc=None):
         elif 0 < cach <= 3:
             toi.append(x)
     if not toi:
-        sau = [x for x in doc_lich() if x["ngay"] != "hang-ngay" and x["ngay"] > str(luc.date() + dt.timedelta(days=3)) and (not vai or x["vai"] in (vai, "Tất cả"))]
+        sau = [x for x in doc_lich() if x["ngay"] != "hang-ngay" and x["ngay"] > str(luc.date() + dt.timedelta(days=3)) and (not ten or x["ten"] in (ten, "Tất cả"))]
         toi = [dict(x, han=dt.datetime.fromisoformat(f"{x['ngay']}T{x['gio']}"), xong=da_nop(x["nop"])) for x in sau[:2]]
     return cu, nay, toi, ngay
 
 
-def _dong(x, vai):
+def _dong(x, ten):
     dau = {True: "✅", False: "⬜", None: "▫️"}[x.get("xong")]
     h = x["han"]
-    return [dau, f"{h:%H:%M} {THU[h.weekday()]} {ng(h.date())}"] + ([] if vai else [x["vai"]]) + [x["viec"], f"`{x['nop'].split('|')[0].split('#')[0]}`" if x["nop"] else "–", f"`{x['lenh']}`"]
+    return [dau, f"{h:%H:%M} {THU[h.weekday()]} {ng(h.date())}"] + ([] if ten else [x["ten"]]) + [x["viec"], f"`{x['nop'].split('|')[0].split('#')[0]}`" if x["nop"] else "–", f"`{x['lenh']}`"]
 
 
-def in_lich(vai=None, luc=None):
+def in_lich(ten=None, luc=None):
     luc = luc or bay_gio()
-    cu, nay, toi, ngay = viec(vai, luc)
-    ten = TAT.get((vai or "").lower(), vai) or "cả nhóm"
-    cot = ["", "Hạn"] + ([] if vai else ["Ai"]) + ["Việc", "Nộp ở đâu", "Lệnh"]
-    ra = [f"# Việc của {ten}, {luc:%H:%M} {THU[luc.weekday()]} {ng(luc.date())}/{luc.year}"]
+    ten = ten_cua(ten)
+    cu, nay, toi, ngay = viec(ten, luc)
+    cot = ["", "Hạn"] + ([] if ten else ["Ai"]) + ["Việc", "Nộp ở đâu", "Lệnh"]
+    ra = [f"# Việc của {ten or 'cả nhóm'}, {luc:%H:%M} {THU[luc.weekday()]} {ng(luc.date())}/{luc.year}"]
     for tieu, ds in (("Quá hạn, chưa thấy file", cu), ("Hôm nay", nay), ("Sắp tới", toi)):
         if ds:
-            ra += [f"\n## {tieu}", bang(cot, [_dong(x, vai) for x in ds])]
+            ra += [f"\n## {tieu}", bang(cot, [_dong(x, ten) for x in ds])]
     if ngay:
-        ra += ["\n## Việc mỗi phiên", bang(["Giờ"] + ([] if vai else ["Ai"]) + ["Việc", "Lệnh"], [[x["gio"]] + ([] if vai else [x["vai"]]) + [x["viec"], f"`{x['lenh']}`"] for x in ngay])]
+        ra += ["\n## Việc mỗi phiên", bang(["Giờ"] + ([] if ten else ["Ai"]) + ["Việc", "Lệnh"], [[x["gio"]] + ([] if ten else [x["ten"]]) + [x["viec"], f"`{x['lenh']}`"] for x in ngay])]
     if len(ra) == 1:
         ra.append("\nKhông có việc nào trong lịch.")
     ra.append("\n✅ đã thấy file trong repo, ⬜ chưa thấy, ▫️ việc không cần nộp file.")
@@ -98,8 +111,8 @@ def bang_viec(giai_doan):
     """Danh sách tích của một giai đoạn, dán thẳng vào GitHub Issue."""
     ds = [x for x in doc_lich() if x["giai_doan"].startswith(str(giai_doan))]
     ra = []
-    for v in VAI + ["Tất cả"]:
-        cua = [x for x in ds if x["vai"] == v]
+    for v in TEN + ["Tất cả"]:
+        cua = [x for x in ds if x["ten"] == v]
         if cua:
             ra.append(f"\n### {v}")
             for x in cua:

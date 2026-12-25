@@ -1,4 +1,4 @@
-# Analyst
+# Linh · Analyst
 
 **Câu hỏi bạn giữ:** rẻ thật không, và vì sao sẽ hồi?
 
@@ -10,7 +10,7 @@ Không có trang của bạn thì cả nhóm không có gì để quyết.
 |---|---|---|
 | Tối 25/12 – thứ Bảy 21:00 | 7 hồ sơ cố định: 5 chính, 2 dự bị | `/loc co-dinh` rồi `/ho-so <MÃ> 0` |
 | Thứ Hai 4/1 và 11/1, sau 15:30 | Lọc, chọn 4 mã, viết mục A, nộp trước 20:00 | `/loc nguoc-dong`, `/ho-so`, `/dinh-gia` |
-| Thứ Ba 29/12 | Phản biện các mã nhịp 1 của Broker | `/phan-bien` |
+| Thứ Ba 29/12 | Phản biện các mã nhịp 1 của Huy | `/phan-bien` |
 | Chủ nhật 3/1 | Phản biện bài AI (13 điểm) | `/ghi-ai` |
 | 18–28/1 | Có tin lãi quý 4: trong 2 giờ viết "giữ hay bán" | `/analyst` |
 
@@ -37,7 +37,7 @@ Không có trang của bạn thì cả nhóm không có gì để quyết.
 - Người chưa từng nghe tên công ty đọc 3 phút là hiểu vì sao mua, sự kiện nào, sai thì sao.
 - Mỗi con số có nguồn và ngày. Tờ 4 của file định giá có đủ năm ô, và ô TRƯỢT nào cũng được nói ra.
 
-## Bẫy của Analyst
+## Bẫy của vai này
 
 - Yêu mã mình viết. Vì vậy bạn không được phản biện mã của mình.
 - Tin P/E của hàng chu kỳ. Xem [3.6](../docs/3-loc-co-phieu.md).

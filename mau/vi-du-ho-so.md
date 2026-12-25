@@ -1,6 +1,6 @@
 # Hồ sơ mẫu: PNJ, và vì sao nhóm KHÔNG mua
 
-> **Đây là bài mẫu**, làm ngày 25/12/2026 để cả nhóm thấy một hồ sơ đạt chuẩn trông ra sao: ngắn, có số, có nguồn, có người cãi lại.
+> **Đây là bài mẫu**, làm ngày 25/12/2026 để cả nhóm thấy một hồ sơ đạt chuẩn trông ra sao: ngắn, có số, có nguồn, có người cãi lại. Lời nhận xét và quyết định trong bài là ví dụ do máy viết, chưa phải ý của ai trong nhóm.
 > PNJ đứng nhóm 3/4 trong [bảng lọc ngược số đông](../ket-qua/2026-12-25-loc-nguoc-dong.md) và là mã có P/E thấp nhất nhì bảng. Người loại nó trong mười phút.
 
 ## A. Hồ sơ (người viết cố thuyết phục nhóm mua)
@@ -44,10 +44,10 @@
 
 ## C. Số liệu chung
 
-- **Data 1:** 50 triệu mua được khoảng 4.100 cổ phiếu. Rổ có thêm một mã bán lẻ, không trùng ngành khác. *Nhận xét: số liệu đầu vào của mã này sẽ thay đổi hẳn sau quý 4, nên mọi chỉ số định giá hôm nay đều không dùng được.*
-- **Data 2:** 22 trên 250 phiên gần nhất giảm từ 6,5% trở lên. *Nhận xét: hai phiên sàn liền nhau là mất 13,5%, gần gấp đôi mức cắt. Điểm cắt −7% không bảo vệ được mình ở mã này.*
+- **Phần của Hưng:** 50 triệu mua được khoảng 4.100 cổ phiếu. Rổ có thêm một mã bán lẻ, không trùng ngành khác. *Nhận xét mẫu: số liệu đầu vào của mã này sẽ thay đổi hẳn sau quý 4, nên mọi chỉ số định giá hôm nay đều không dùng được.*
+- **Phần của Phương:** 22 trên 250 phiên gần nhất giảm từ 6,5% trở lên. *Nhận xét mẫu: hai phiên sàn liền nhau là mất 13,5%, gần gấp đôi mức cắt. Điểm cắt −7% không bảo vệ được mình ở mã này.*
 
-## D. PM quyết: BỎ
+## D. Quân quyết (mẫu): BỎ
 
 | Câu hỏi | Trả lời |
 |---|---|

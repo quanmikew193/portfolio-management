@@ -92,5 +92,5 @@ def in_ro(ro):
 Rf = {pt(C['loi_suat_10_nam'], 2, False)} − {pt(C['chenh_vo_no'], 2, False)} = {pt(rf, 2, False)}; phần bù rủi ro {pt(erp, 2, False)}; thị trường kỳ vọng {pt(rf + erp, 2, False)}/năm.
 Rổ: {pt(rf, 2, False)} + {so(k['beta_ro'], 2)} × {pt(erp, 2, False)} = **{pt(er, 2, False)}/năm**, tức {pt(er * ky, 2, False)} cho {C['so_ngay']} ngày, khoảng {tr(er * ky * k['tong'], 2)} triệu.
 
-## 8 ngày xấu nhất (Data 2 tìm nguyên nhân từng ngày cho báo cáo)
+## 8 ngày xấu nhất ({LUAT['nhom']['data2']} tìm nguyên nhân từng ngày cho báo cáo)
 {bang(['Ngày', 'Rổ', 'VN-Index', 'Mã kéo xuống nhiều nhất'], [[f"{ng(n)}/{n[:4]}", pt(x, 2), pt(y, 2), m] for n, x, y, m in k['xau']])}"""

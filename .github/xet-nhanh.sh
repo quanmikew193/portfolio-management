@@ -11,8 +11,8 @@ duoc='^(ho-so|hop|bang-chung|bao-cao|ket-qua|model)/|^data/(gia/[A-Z0-9]+\.csv|(
 ngoai=$(printf '%s\n' "$doi" | grep -Ev "$duoc" || true)
 xoa=$(git diff --name-only --diff-filter=D "$goc" "$nhanh" | grep -v '\.gitkeep$' || true)
 if [ -n "$ngoai" ] || [ -n "$xoa" ]; then
-  { echo "### Đợi PM duyệt"; [ -n "$ngoai" ] && printf 'Đụng tới luật, code hoặc tài liệu:\n%s\n' "$ngoai"; [ -n "$xoa" ] && printf 'Có xóa file:\n%s\n' "$xoa"; echo "Mở pull request từ nhánh $1 để PM xem."; } >> "$tom"
-  echo "::notice::Nhánh $1 cần PM duyệt, chưa tự gộp"
+  { echo "### Đợi Quân duyệt"; [ -n "$ngoai" ] && printf 'Đụng tới luật, code hoặc tài liệu:\n%s\n' "$ngoai"; [ -n "$xoa" ] && printf 'Có xóa file:\n%s\n' "$xoa"; echo "Mở pull request từ nhánh $1 để Quân xem."; } >> "$tom"
+  echo "::notice::Nhánh $1 cần Quân duyệt, chưa tự gộp"
   echo "gop=khong" >> "$ra"; exit 0
 fi
 echo "gop=co" >> "$ra"

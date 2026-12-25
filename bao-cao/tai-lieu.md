@@ -1,6 +1,6 @@
 # Tài liệu tham khảo
 
-Ghi ngay khi dùng. Broker soát lại ngày 21/3.
+Ghi ngay khi dùng. Huy soát lại ngày 21/3.
 
 | Tác giả hoặc cơ quan | Ngày | Tên | Link | Truy cập | Dùng ở phần |
 |---|---|---|---|---|---|

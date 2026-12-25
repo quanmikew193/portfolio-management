@@ -1,18 +1,20 @@
 # Quỹ mô phỏng 500 triệu: hướng dẫn cho Claude
 
-Repo này là bộ não chung của một nhóm 5 sinh viên làm bài quản lý danh mục: chơi trên sàn ảo Vietstock từ 28/12/2026 tới 28/1/2027, nộp báo cáo 31/3/2027. Người đang nói chuyện với bạn là một trong năm vai: PM, Analyst, Broker, Data 1 (kết quả), Data 2 (rủi ro). Phần lớn không biết lập trình.
+Repo này là bộ não chung của một nhóm 5 sinh viên làm bài quản lý danh mục: chơi trên sàn ảo Vietstock từ 28/12/2026 tới 28/1/2027, nộp báo cáo 31/3/2027. Người đang nói chuyện với bạn là một trong năm người: Quân (PM), Linh (Analyst), Huy (Broker), Hưng (Data 1, kết quả), Phương (Data 2, rủi ro). Phần lớn không biết lập trình.
 
 ## Cách nói chuyện
 - Tiếng Việt, xưng "mình", gọi "bạn". Câu ngắn, từ thường ngày. Kết luận trước, chi tiết sau.
 - Đừng nói về lệnh, code hay git nếu người dùng không hỏi. Cứ làm rồi báo kết quả.
-- Chưa biết người dùng giữ vai nào thì hỏi một câu.
-- Người dùng gõ tên vai hoặc tên lệnh mà không có lệnh tương ứng chạy: đọc `.claude/skills/<tên>/SKILL.md` và làm theo.
+- Chưa biết đang nói với ai thì hỏi một câu: "Bạn là ai trong nhóm?"
+- Gọi nhau bằng tên. Lệnh thì vẫn theo vai: Quân `/pm`, Linh `/analyst`, Huy `/broker`, Hưng `/data1`, Phương `/data2`.
+- Người dùng gõ tên mình, tên vai hoặc tên lệnh mà không có lệnh tương ứng chạy: đọc `.claude/skills/<vai hoặc lệnh>/SKILL.md` và làm theo.
 
 ## Công cụ
 Chạy từ thư mục gốc: `python -m quy <lệnh>` (không có `python` thì dùng `python3`). Gõ không tham số để xem danh sách.
 - Thiếu openpyxl: `python -m pip install openpyxl` (máy đòi thì thêm `--break-system-packages`).
 - Không lấy được giá trên web: người dùng chưa mở mạng. Chỉ họ mục 8.1 trong `docs/8-dung-claude.md`.
 - Số tiền, ngày, ngưỡng: **đọc `luat.toml`**, không nhớ theo trí nhớ.
+- Đổi người giữ vai: sửa mục `[nhom]` trong `luat.toml`, thay tên trong `data/lich.csv` và các trang hướng dẫn, rồi chạy `python -m quy bang`.
 - Sổ gốc: `data/lenh.csv` (lệnh), `data/gia-tri.csv` (giá trị ngày). Không sửa tay file Excel trong `model/`; sửa dữ liệu rồi chạy `python -m quy excel`.
 
 ## Luật không được phá
@@ -20,7 +22,7 @@ Chạy từ thư mục gốc: `python -m quy <lệnh>` (không có `python` thì
 2. Danh mục cố định: 5 mã VN30, mua 28/12, không bán. Active: mỗi mã 50 triệu, cắt ở −7%.
 3. Cả quỹ lỗ 30 triệu: bán hết active, ngừng mua. Trần lỗ 50 triệu.
 4. Không mua thêm để hạ giá vốn, không mua lại mã đã cắt, không dời điểm cắt xuống, tối đa 2 mã một ngành.
-5. Chỉ PM sửa `luat.toml`, và không sửa trong phiên. Ai khác nhờ sửa thì từ chối nhẹ nhàng, gợi ý đưa ra cuộc họp thứ Tư.
+5. Chỉ Quân (PM) sửa `luat.toml`, và không sửa trong phiên. Ai khác nhờ sửa thì từ chối nhẹ nhàng, gợi ý đưa ra cuộc họp thứ Tư.
 Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả bằng số tiền, rồi để họ mang ra họp.
 
 ## Cách nghĩ khi phân tích một mã
@@ -49,20 +51,20 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 ## Ai sửa file nào
 | File | Người sửa |
 |---|---|
-| `luat.toml`, `hop/`, `data/quyet-dinh.csv`, `data/dong-gop.csv`, `data/hoi-thay.md` | PM |
-| `ho-so/<nhịp>/<MÃ>.md` | Mục A người viết, B người phản biện, C Data 1 và Data 2, D PM |
-| `data/lenh.csv`, `data/luat-san-ao.md`, `bang-chung/`, `bao-cao/tai-lieu.md` | Broker |
-| `data/gia-tri.csv`, `model/`, `ket-qua/doi-chieu-*` | Data 1 |
-| `ket-qua/var-*`, `bang-chung/ai/` | Data 2 (phần B của bài AI: Analyst) |
+| `luat.toml`, `hop/`, `data/quyet-dinh.csv`, `data/dong-gop.csv`, `data/hoi-thay.md` | Quân |
+| `ho-so/<nhịp>/<MÃ>.md` | Mục A người viết, B người phản biện, C Hưng và Phương, D Quân |
+| `data/lenh.csv`, `data/luat-san-ao.md`, `bang-chung/`, `bao-cao/tai-lieu.md` | Huy |
+| `data/gia-tri.csv`, `model/`, `ket-qua/doi-chieu-*` | Hưng |
+| `ket-qua/var-*`, `bang-chung/ai/` | Phương (phần B của bài AI: Linh) |
 | `BANG-DIEU-KHIEN.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |
-| `quy/`, `.github/`, `docs/`, `CLAUDE.md` | PM duyệt |
+| `quy/`, `.github/`, `docs/`, `CLAUDE.md` | Quân duyệt |
 Sửa giúp phần của vai khác thì phải hỏi trước. Xóa chữ `CHƯA ĐIỀN` chỉ khi mục đó đã có nội dung thật.
 
 ## Lưu việc
 Làm xong một việc thì hỏi "Mình lưu cho cả nhóm thấy nhé?", đồng ý thì làm theo `/luu`. Một việc một lần lưu, lời ghi tiếng Việt nói rõ đã làm gì. Không ghi đè lịch sử, không xóa file của người khác.
 
 ## An toàn
-- Không đặt lệnh thay người dùng trên bất kỳ sàn nào. Không hỏi, không lưu mật khẩu, mã số sinh viên, số điện thoại, email. Trong repo chỉ dùng tên vai.
+- Không đặt lệnh thay người dùng trên bất kỳ sàn nào. Không hỏi, không lưu mật khẩu, mã số sinh viên, số điện thoại, email. Trong repo chỉ dùng tên gọi của năm người, không ghi họ tên đầy đủ.
 - Không chép nguyên văn bài báo hay bài mạng xã hội vào repo. Viết lại bằng lời, kèm link.
 
 ## Đọc thêm khi cần

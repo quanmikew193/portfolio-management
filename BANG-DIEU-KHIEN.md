@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 17:45 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 18:10 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới cầu dao |
 |---|---|---|---|---|---|
@@ -24,19 +24,19 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 |---|---|---|---|---|---|
 | ⬜ | 20:00 thứ Sáu 25/12 | Tất cả | Họp khởi động, chốt 8 điều | `hop/2026-12-25-bien-ban.md` | `/hop` |
 | ⬜ | 23:00 thứ Sáu 25/12 | Tất cả | Vào repo, mở Claude, gõ /bat-dau, chấm điểm khẩu vị rủi ro lần đầu | `data/khau-vi.csv` | `/bat-dau` |
-| ⬜ | 23:00 thứ Sáu 25/12 | PM | Gửi bốn câu hỏi cho thầy | `data/hoi-thay.md` | `/pm` |
-| ⬜ | 23:00 thứ Sáu 25/12 | Broker | Vào phòng game Vietstock, chụp số dư 500 triệu | `bang-chung/san-ao/*` | `/broker` |
+| ⬜ | 23:00 thứ Sáu 25/12 | Quân | Gửi bốn câu hỏi cho thầy | `data/hoi-thay.md` | `/pm` |
+| ⬜ | 23:00 thứ Sáu 25/12 | Huy | Vào phòng game Vietstock, chụp số dư 500 triệu | `bang-chung/san-ao/*` | `/broker` |
 
 ## Sắp tới
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
-| ⬜ | 12:00 thứ Bảy 26/12 | Broker | Phiếu luật sàn ảo: trả lời đủ 9 câu | `data/luat-san-ao.md` | `/broker` |
-| ⬜ | 12:00 thứ Bảy 26/12 | Data 1 | So giá 12 mã trong repo với bảng giá, ghi chỗ lệch | `ket-qua/kiem-tra-gia.md` | `/data1` |
-| ⬜ | 15:00 thứ Bảy 26/12 | Data 2 | Tự tính lại VaR của một rổ thử bằng Excel, so với máy | `ket-qua/kiem-tra-var.md` | `/data2` |
-| ⬜ | 21:00 thứ Bảy 26/12 | Analyst | 7 hồ sơ mã cố định: 5 mã chính, 2 mã dự bị | `ho-so/co-dinh/*.md` | `/ho-so` |
-| ⬜ | 16:00 Chủ nhật 27/12 | Broker | Phản biện đủ 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/phan-bien` |
-| ⬜ | 16:00 Chủ nhật 27/12 | Data 1 | Điền số liệu chung cho 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/data1` |
-| ⬜ | 16:00 Chủ nhật 27/12 | Data 2 | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/ro` |
-| ▫️ | 18:00 Chủ nhật 27/12 | PM | Đọc hết hồ sơ, chuẩn bị một câu hỏi khó cho mỗi mã | – | `/pm` |
+| ⬜ | 12:00 thứ Bảy 26/12 | Huy | Phiếu luật sàn ảo: trả lời đủ 9 câu | `data/luat-san-ao.md` | `/broker` |
+| ⬜ | 12:00 thứ Bảy 26/12 | Hưng | So giá 12 mã trong repo với bảng giá, ghi chỗ lệch | `ket-qua/kiem-tra-gia.md` | `/data1` |
+| ⬜ | 15:00 thứ Bảy 26/12 | Phương | Tự tính lại VaR của một rổ thử bằng Excel, so với máy | `ket-qua/kiem-tra-var.md` | `/data2` |
+| ⬜ | 21:00 thứ Bảy 26/12 | Linh | 7 hồ sơ mã cố định: 5 mã chính, 2 mã dự bị | `ho-so/co-dinh/*.md` | `/ho-so` |
+| ⬜ | 16:00 Chủ nhật 27/12 | Huy | Phản biện đủ 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/phan-bien` |
+| ⬜ | 16:00 Chủ nhật 27/12 | Hưng | Điền số liệu chung cho 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/data1` |
+| ⬜ | 16:00 Chủ nhật 27/12 | Phương | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/ro` |
+| ▫️ | 18:00 Chủ nhật 27/12 | Quân | Đọc hết hồ sơ, chuẩn bị một câu hỏi khó cho mỗi mã | – | `/pm` |
 | ⬜ | 20:30 Chủ nhật 27/12 | Tất cả | Họp chốt 5 mã cố định và khối lượng từng mã | `hop/2026-12-27-bien-ban.md` | `/hop` |
-| ⬜ | 09:15 thứ Hai 28/12 | Broker | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
+| ⬜ | 09:15 thứ Hai 28/12 | Huy | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |

@@ -1,6 +1,6 @@
 name: Gộp việc của từng vai
 # Claude trên web đẩy việc lên nhánh claude/...  Nhánh chỉ đụng hồ sơ, họp, dữ liệu, bằng chứng,
-# báo cáo, kết quả thì tự gộp vào main. Đụng luật, code, tài liệu thì đợi PM duyệt.
+# báo cáo, kết quả thì tự gộp vào main. Đụng luật, code, tài liệu thì đợi Quân duyệt.
 on:
   push:
     branches: ["claude/**"]

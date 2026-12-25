@@ -6,15 +6,15 @@ Tối đa 15.000 từ. Nhóm viết khoảng 14.300 để còn chỗ cho bảng 
 
 | Phần | Từ | Viết | Đọc soát | Nguyên liệu có sẵn |
 |---|---|---|---|---|
-| Mở đầu: nhiệm vụ, kết quả chính trong 5 dòng | 400 | PM | Cả nhóm | Bảng điều khiển |
-| 1. Trading philosophy | 2.000 | PM | Analyst | [1. Chiến lược](1-chien-luoc.md), file lọc, nhật ký quyết định |
-| 2. Portfolio construction | 3.000 | Analyst | PM | Hồ sơ cố định và active, Excel tờ 4, 6, 7 |
-| 3. Risk identification | 2.500 | Data 2 | Data 1 | Excel tờ 5, 10, `var-28-12.md` |
-| 4. Risk appetite | 2.000 | Broker | PM | `khau-vi.csv`, biên bản họp |
-| 5. CAPM và thực tế | 2.000 | Data 1 | Data 2 | Excel tờ 8, 9 |
-| 6. Công cụ AI | 2.000 | Data 2, Analyst | Broker | `bang-chung/ai/` |
-| Kết: ba bài học, một điều sẽ làm khác | 400 | PM | Cả nhóm | Sáu trang ghi nhớ ngày 2/2 |
-| Phụ lục: danh mục và số dư, sổ lệnh, bảng lọc, đoạn chat AI | – | Data 1 | Broker | Repo |
+| Mở đầu: nhiệm vụ, kết quả chính trong 5 dòng | 400 | Quân | Cả nhóm | Bảng điều khiển |
+| 1. Trading philosophy | 2.000 | Quân | Linh | [1. Chiến lược](1-chien-luoc.md), file lọc, nhật ký quyết định |
+| 2. Portfolio construction | 3.000 | Linh | Quân | Hồ sơ cố định và active, Excel tờ 4, 6, 7 |
+| 3. Risk identification | 2.500 | Phương | Hưng | Excel tờ 5, 10, `var-28-12.md` |
+| 4. Risk appetite | 2.000 | Huy | Quân | `khau-vi.csv`, biên bản họp |
+| 5. CAPM và thực tế | 2.000 | Hưng | Phương | Excel tờ 8, 9 |
+| 6. Công cụ AI | 2.000 | Phương, Linh | Huy | `bang-chung/ai/` |
+| Kết: ba bài học, một điều sẽ làm khác | 400 | Quân | Cả nhóm | Sáu trang ghi nhớ ngày 2/2 |
+| Phụ lục: danh mục và số dư, sổ lệnh, bảng lọc, đoạn chat AI | – | Hưng | Huy | Repo |
 
 Đề viết bằng tiếng Anh. Nếu bài phải nộp bằng tiếng Anh thì nháp thẳng bằng tiếng Anh; các tờ Excel đã có nhãn hai thứ tiếng.
 
@@ -49,7 +49,7 @@ Tối đa 15.000 từ. Nhóm viết khoảng 14.300 để còn chỗ cho bảng 
 | 28/2 | Nháp đầu |
 | 7/3 | Soát chéo: người đọc chấm theo thang điểm, ghi **ba chỗ phải sửa**, dùng `/cham-thu` để có góc nhìn thứ ba |
 | 12/3 | Sửa xong |
-| 15/3 | PM ghép, sửa giọng văn cho thống nhất |
+| 15/3 | Quân ghép, sửa giọng văn cho thống nhất |
 | 21/3 | Định dạng, soát trích dẫn |
 | 24/3 | Đọc to cả bài, chấm và ký phiếu đánh giá chéo |
 | **29/3** | Nộp. Sớm hai ngày để còn chỗ cho sự cố |
@@ -62,9 +62,9 @@ Tết Nguyên đán là 6/2, nên không hẹn việc gì từ 3/2 tới 16/2.
 - [ ] Word không quá 15.000 từ, Excel mở được, công thức còn sống
 - [ ] Danh mục ban đầu và bổ sung có danh sách mã và số dư, có ảnh chụp
 - [ ] Mỗi bảng, mỗi hình có số, tên, nguồn, và được nhắc tới trong bài
-- [ ] Số trong Word khớp số trong Excel (Data 2 dò từng số)
+- [ ] Số trong Word khớp số trong Excel (Phương dò từng số)
 - [ ] Mỗi trích dẫn trong bài có trong danh mục và ngược lại
 - [ ] Có mục khai báo dùng AI
 - [ ] Không có câu nào chép từ mạng xã hội
 - [ ] Phiếu đánh giá chéo đủ tên, phần việc, điểm trung bình, chữ ký
-- [ ] PM nộp, chụp màn hình xác nhận, lưu `bang-chung/nop-bai/`
+- [ ] Quân nộp, chụp màn hình xác nhận, lưu `bang-chung/nop-bai/`

@@ -10,7 +10,7 @@ Phục vụ phần 13 điểm: *AI tool analysis, counterargument, evaluation us
 | Ngày giờ hỏi, người hỏi | CHƯA ĐIỀN |
 | Khung lý thuyết của môn | CHƯA ĐIỀN (foreign exchange risk / interest rate risk / business risk) |
 
-## A. Data 2: hỏi AI
+## A. Phương: hỏi AI
 
 ### A1. Câu hỏi, nguyên văn
 CHƯA ĐIỀN
@@ -34,7 +34,7 @@ Hỏi: "Lập luận mạnh nhất chống lại khuyến nghị của bạn là
 
 CHƯA ĐIỀN
 
-## B. Analyst: phản biện
+## B. Linh: phản biện
 
 ### B1. AI bỏ sót điều gì về thị trường Việt Nam hoặc về công ty này
 CHƯA ĐIỀN

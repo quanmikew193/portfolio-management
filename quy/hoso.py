@@ -6,7 +6,9 @@ from .danhmuc import thu_lenh
 from .luat import DATA, GOC, LUAT, hom_nay, ng
 from .ma import bang_ma
 
-VIET = {0: ("Analyst", "Broker"), 1: ("Broker", "Analyst"), 2: ("Analyst", "Broker"), 3: ("Analyst", "Broker")}
+N = LUAT["nhom"]
+# nhịp: (người viết, người phản biện)
+VIET = {i: (N["broker"], N["analyst"]) if i == 1 else (N["analyst"], N["broker"]) for i in range(4)}
 
 
 def duong(ma, nhip):
@@ -39,14 +41,14 @@ def tao(ma, nhip):
 
 
 def ghi_c(ma, sl, gia, nhip):
-    """Chạy thử lệnh rồi thay bảng số trong mục C. Hai dòng nhận xét của Data 1 và Data 2 được giữ nguyên."""
+    """Chạy thử lệnh rồi thay bảng số trong mục C. Hai dòng nhận xét của hai bạn giữ số liệu được giữ nguyên."""
     t = duong(ma, nhip)
     if not t.exists():
         raise SystemExit(f"Chưa có {t.relative_to(GOC).as_posix()}. Người viết phải tạo hồ sơ trước (/ho-so).")
     bang_, _ = thu_lenh(ma, sl, gia, "co-dinh" if nhip == 0 else "active", nhip)
     chu = t.read_text(encoding="utf-8")
     cu = re.search(r"(?ms)^## C\. .*?(?=^## D\. )", chu).group(0)
-    nx = {v: (re.search(rf"(?m)^\*\*{v} nhận xét:\*\* (.+)$", cu) or [None, "CHƯA ĐIỀN"])[1] for v in ("Data 1", "Data 2")}
-    moi = "## C. Số liệu chung\n\n" + re.sub(r"(?m)^#+ ", "#### ", bang_) + f"\n\n**Data 1 nhận xét:** {nx['Data 1']}\n\n**Data 2 nhận xét:** {nx['Data 2']}\n\n"
+    nx = {v: (re.search(rf"(?m)^\*\*{v} nhận xét:\*\* (.+)$", cu) or [None, "CHƯA ĐIỀN"])[1] for v in (N["data1"], N["data2"])}
+    moi = "## C. Số liệu chung\n\n" + re.sub(r"(?m)^#+ ", "#### ", bang_) + "".join(f"\n\n**{v} nhận xét:** {c}" for v, c in nx.items()) + "\n\n"
     t.write_text(chu.replace(cu, moi), encoding="utf-8")
     return t

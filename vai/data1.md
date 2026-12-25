@@ -1,4 +1,4 @@
-# Data 1: kết quả
+# Hưng · Data 1: kết quả
 
 **Câu hỏi bạn giữ:** mua xong thì danh mục đổi ra sao?
 
@@ -12,7 +12,7 @@ Số của bạn là số chính thức của nhóm. File Excel nộp thầy là
 | Chủ nhật 27/12, 16:00 | Mục C của 7 hồ sơ cố định | `/data1` |
 | Mỗi phiên 15:30 | Chốt ngày, dán tin KẾT QUẢ | `/chot-ngay` |
 | Thứ Ba 29/12, 5/1, 12/1, 20:00 | Mục C của hồ sơ active: số và **một câu nhận xét** | `/data1` |
-| Thứ Tư 30/12, 20:00 | Khóa Rf và phần bù rủi ro, PM duyệt | `/data1` |
+| Thứ Tư 30/12, 20:00 | Khóa Rf và phần bù rủi ro, Quân duyệt | `/data1` |
 | Thứ Sáu 17:00 | Đối chiếu sổ lệnh với tài khoản game | `/data1` |
 | 29–31/1 | Khóa Excel | `/data1` |
 
@@ -36,7 +36,7 @@ Máy in ra: số tiền, tiền mặt còn lại, tỷ trọng ngành, beta cả
 2. So với `BANG-DIEU-KHIEN.md`.
 3. Lệch thì số của game thắng. Tìm nguyên nhân, sửa `data/lenh.csv`, ghi vào `ket-qua/doi-chieu-tuan-N.md`.
 
-## Bẫy của Data 1
+## Bẫy của vai này
 
 - Gõ đè số vào Excel cho khớp. Công thức mất, và không ai biết. Sửa ở `data/`, rồi dựng lại.
 - Dùng giá chưa điều chỉnh ngày chia cổ tức (SAB ngay ngày 28/12).

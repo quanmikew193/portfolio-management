@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="196" height="68" viewBox="0 0 196 68" role="img" aria-label="Mở Claude với vai Data 2 · rủi ro">
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="68" viewBox="0 0 196 68" role="img" aria-label="Mở Claude cho Phương, Data 2">
 <style>text{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif}</style>
 <rect width="196" height="68" rx="10" fill="#1f6fc9"/>
-<text x="16" y="30" fill="#ffffff" style="font-size:18px;font-weight:700">Data 2 · rủi ro</text>
+<text x="16" y="30" fill="#ffffff" style="font-size:18px;font-weight:700">Phương<tspan style="font-size:14px;font-weight:400"> · Data 2</tspan></text>
 <text x="16" y="52" fill="#ffffff" style="font-size:14px">Sai thì mất bao nhiêu?</text>
 <path d="M172 28l8 6-8 6" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

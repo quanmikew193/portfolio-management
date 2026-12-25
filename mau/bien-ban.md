@@ -6,7 +6,7 @@
 {TINH_TRANG}
 
 ## Từng mã
-| Mã | Người viết nói mua vì | Người phản biện nói KHÔNG vì | Data 1 | Data 2 | PM chốt |
+| Mã | Người viết nói mua vì | Người phản biện nói KHÔNG vì | Hưng | Phương | Quân chốt |
 |---|---|---|---|---|---|
 | | | | | | |
 
@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1 | | | |
 
-## Lệnh, Broker đọc lại
+## Lệnh, Huy đọc lại
 ```
 MUA nhịp … | … cp, tối đa … | cắt … | bán … | trước 14:30
 ```
