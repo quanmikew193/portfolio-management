@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" role="img" aria-label="Giá trị quỹ và VN-Index từ 28/12">
+<style>
+.nen{fill:#ffffff}.chu{fill:#191919}.phu{fill:#666666}.luoi{stroke:#e6e6e6}.moc{stroke:#666666}
+.a{stroke:#257de0}.b{stroke:#f47230}.fa{fill:#257de0}.fb{fill:#f47230}
+text{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:13px}
+@media (prefers-color-scheme:dark){.nen{fill:#191919}.chu{fill:#efefef}.phu{fill:#9c9c9c}.luoi{stroke:#333333}.moc{stroke:#9c9c9c}
+.a{stroke:#338ced}.b{stroke:#e76624}.fa{fill:#338ced}.fb{fill:#e76624}}
+</style>
+<rect class="nen" width="880" height="380" rx="8"/>
+<text class="chu" x="52" y="26" style="font-size:15px;font-weight:600">Quỹ và VN-Index, thay đổi từ 28/12</text>
+<circle class="fa" cx="630" cy="21" r="5"/><text class="chu" x="640" y="26">Quỹ của nhóm</text><circle class="fb" cx="750" cy="21" r="5"/><text class="chu" x="760" y="26">VN-Index</text>
+<line class="luoi" x1="52" x2="762" y1="306.0" y2="306.0" stroke-width="1"/><text class="phu" x="44" y="310.0" text-anchor="end">−10%</text>
+<line class="luoi" x1="52" x2="762" y1="266.0" y2="266.0" stroke-width="1"/><text class="phu" x="44" y="270.0" text-anchor="end">−8%</text>
+<line class="luoi" x1="52" x2="762" y1="226.0" y2="226.0" stroke-width="1"/><text class="phu" x="44" y="230.0" text-anchor="end">−6%</text>
+<line class="luoi" x1="52" x2="762" y1="186.0" y2="186.0" stroke-width="1"/><text class="phu" x="44" y="190.0" text-anchor="end">−4%</text>
+<line class="luoi" x1="52" x2="762" y1="146.0" y2="146.0" stroke-width="1"/><text class="phu" x="44" y="150.0" text-anchor="end">−2%</text>
+<line class="luoi" x1="52" x2="762" y1="106.0" y2="106.0" stroke-width="1.5"/><text class="phu" x="44" y="110.0" text-anchor="end">0%</text>
+<line class="luoi" x1="52" x2="762" y1="66.0" y2="66.0" stroke-width="1"/><text class="phu" x="44" y="70.0" text-anchor="end">+2%</text>
+<line class="moc" x1="52" x2="762" y1="226.0" y2="226.0" stroke-width="1.5" stroke-dasharray="6 4"/><text class="phu" x="768" y="230.0">Cầu dao −30tr</text>
+<line class="moc" x1="52" x2="762" y1="306.0" y2="306.0" stroke-width="1.5" stroke-dasharray="6 4"/><text class="phu" x="768" y="310.0">Trần lỗ −50tr</text>
+<line class="luoi" x1="52.0" x2="52.0" y1="56" y2="336"/><text class="phu" x="52.0" y="356" text-anchor="middle">28/12</text><text class="phu" x="52.0" y="372" text-anchor="middle">Cố định</text>
+<line class="luoi" x1="148.8" x2="148.8" y1="56" y2="336"/><text class="phu" x="148.8" y="356" text-anchor="middle">31/12</text><text class="phu" x="148.8" y="372" text-anchor="middle">Nhịp 1</text>
+<line class="luoi" x1="277.9" x2="277.9" y1="56" y2="336"/><text class="phu" x="277.9" y="356" text-anchor="middle">7/1</text><text class="phu" x="277.9" y="372" text-anchor="middle">Nhịp 2</text>
+<line class="luoi" x1="439.3" x2="439.3" y1="56" y2="336"/><text class="phu" x="439.3" y="356" text-anchor="middle">14/1</text><text class="phu" x="439.3" y="372" text-anchor="middle">Nhịp 3</text>
+<line class="luoi" x1="762.0" x2="762.0" y1="56" y2="336"/><text class="phu" x="762.0" y="356" text-anchor="middle">28/1</text><text class="phu" x="762.0" y="372" text-anchor="middle">Bán hết</text>
+<text class="phu" x="407.0" y="166.0" text-anchor="middle">Đường đầu tiên xuất hiện sau khi chốt ngày 28/12</text>
+</svg>

@@ -1,0 +1,84 @@
+# 10. Bằng chứng đứng sau từng con số
+
+Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp và trong báo cáo. Tất cả phép thử do nhóm chạy cùng Claude ngày 24–25/12/2026, bằng giá đóng cửa điều chỉnh từ VNDirect.
+
+## 10.1 Giới hạn chung, phải nói trước
+
+- **Chỉ gồm mã còn niêm yết hôm nay.** Mã đã hủy niêm yết không có trong dữ liệu, nên kết quả đẹp hơn thực tế.
+- **Các lần xảy ra không độc lập.** Khi thị trường sập, hàng chục mã cùng rơi một lúc. Con số "1.410 lần" thật ra chỉ là vài chục giai đoạn.
+- **Dùng giá đóng cửa**, không tính được việc nằm sàn không bán được.
+- Quá khứ không bảo đảm tương lai. Dùng để **đặt luật và đặt kỳ vọng**, không để hứa.
+
+## 10.2 Ngược số đông
+
+| Phép thử | Kết quả | Dùng để |
+|---|---|---|
+| 30 mã thanh khoản lớn nhất, đã giảm từ 20% trong 60 phiên, **khi VN-Index thấp hơn đỉnh từ 15%** | Hơn VN-Index sau 20 phiên: 59% số lần, trung bình +3,4 điểm % | Luật của nhịp 2, 3 |
+| Cùng nhóm mã, lúc thị trường bình thường | 45% | Đóng bộ lọc khi thị trường hồi |
+| Mã hạng thanh khoản 101–250, thị trường yếu | 52% | Chỉ chọn 30 mã lớn |
+| Mua mã rơi mạnh nhất, không cần điều kiện nào | 42% | Rơi nhiều không phải lý do |
+| Chờ vượt lại trung bình 50 phiên rồi mới mua | 42% | Không dùng đồ thị để loại mã |
+| 12 lần VN-Index ở đáy một năm và thấp hơn đỉnh từ 15% (từ 2011) | Sau 22 phiên: 8 lần tăng, trung bình +3,8%, tệ nhất −10,2%. Mua chia nhịp: khoảng +4%, tệ nhất −6,0% | Vì sao vào ba nhịp |
+
+## 10.3 Sóng Tết
+
+| Phép thử | Kết quả |
+|---|---|
+| Rổ gần 40 mã hưởng lợi Tết, không ngân hàng, đúng khung 28/12–28/1 (quy theo ngày Tết) | Thua VN-Index 8/10 mùa, trung bình −1,4 điểm % |
+| Đoạn 13–28/12 | Hơn VN-Index 8/10 mùa: sóng chạy trước ngày nhóm bắt đầu |
+| Nhóm đi lại và ăn uống | Giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần |
+| Nghiên cứu độc lập trên VN30, 2012–2024 | [Lợi suất cao hơn tập trung ở vài phiên sát Tết](https://www.mdpi.com/1911-8074/18/8/448). Tết này là 6/2, ngoài khung của nhóm |
+
+## 10.4 Cắt lỗ và cầu dao
+
+| Phép thử | Kết quả |
+|---|---|
+| 33.467 lần mua ở điều kiện của nhóm, cắt khi đóng cửa dưới −7% | 38% bị chạm trong 21 phiên; giá bán trung bình −9,0%; 5% tệ nhất −12,5% |
+| 5% kịch bản xấu nhất của một mã bị bán quá tay | Không cắt: −19,5%. Có cắt: −11,2% |
+| Cả kế hoạch, mã bốc thăm, thị trường yếu từ 2018: có lúc lỗ quá 50 triệu | Không cắt lỗ: 7,9% số lần. Có cắt và cầu dao: 1,6% tới 3%, tùy cách thử. Tệ nhất −86 triệu |
+| Tháng 3/2020 | Một rổ VN30 kiểu của nhóm mất khoảng 27% trong một tháng |
+
+## 10.5 Chạm giá bán trước hay chạm điểm cắt trước
+
+HOSE, mã khớp từ 20 tỷ mỗi phiên, từ 2018, trước phí 0,6%. Bảng đầy đủ: [data/xac-suat.csv](../data/xac-suat.csv).
+
+| Tình huống | Số lần | Sau | Bán ở | Chạm bán trước | Chạm −7% trước | Lãi trung bình |
+|---|---|---|---|---|---|---|
+| Mọi mã | 33.280 | 10 phiên | +7% | 24% | 22% | +0,14% |
+| Khỏe hơn VN-Index 20 phiên (nhịp 1) | 16.501 | 10 phiên | +7% | 26% | 23% | +0,30% |
+| Như trên | 16.501 | 10 phiên | +10% | 15% | 23% | +0,35% |
+| Thị trường yếu, mã giảm từ 20% (nhịp 2, 3) | 1.410 | 10 phiên | +7% | 47% | 31% | +1,5% |
+| Như trên | 1.410 | 15 phiên | +10% | 42% | 39% | +1,7% |
+| Như trên | 1.410 | 15 phiên | +14% | 30% | 41% | +2,2% |
+
+**Kết luận dùng trong họp:** luật của nhịp 1 tự nó không có lợi thế sau phí. Luật của nhịp 2 và 3 có một chút. Phần còn lại phải đến từ hồ sơ.
+
+## 10.6 Cả lịch giao dịch, mã bốc thăm
+
+Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên trong từng nhóm hợp lệ, trừ phí: **trung bình −0,6%**. Nếu dồn cả active vào nhóm Tết: −1,2%.
+
+## 10.7 Value, quỹ, ngành, CTG
+
+| Phép thử | Kết quả |
+|---|---|
+| P/E thấp so với P/E cao, 2026 tới 24/12, không ngân hàng (trung vị) | −21% so với −37%. Theo quý: value hơn 5/11 lần |
+| Mua 10 mã các quỹ gom nhiều nhất tháng trước | Thua VN-Index 1,1 điểm % sau 20 phiên (20 tháng) |
+| Mua ba ngành mạnh nhất tháng trước | Khoảng +1 điểm % tháng sau; khi thị trường giảm sâu thì hết lợi thế |
+| Beta cao so với beta thấp khi thị trường yếu | Khi hồi: +10,6 so với +3,6. Khi rơi tiếp: −9,5 so với −4,8 |
+| CTG, khoảng 14–28/1 | Hơn VN-Index 8/10 năm, trung bình +4,9 điểm %; tệ nhất −11% |
+
+## 10.8 Nguồn dữ liệu
+
+| Dữ liệu | Nguồn |
+|---|---|
+| Giá, chỉ số tài chính, báo cáo quý, khối ngoại, tự doanh, công bố thông tin | VNDirect, `api-finfo.vndirect.com.vn` |
+| Danh sách VN30, giá trong phiên | SSI iBoard |
+| Danh mục các quỹ | [Digi Invest](https://digiinvest.vn/p/danh-muc-quy/#/cophieu/?ky=2026-11) |
+| Lợi suất trái phiếu 10 năm | [4,51%, tuần tới 18/12](https://thoibaotaichinhvietnam.vn/giao-dich-trai-phieu-chinh-phu-tang-gan-60-trong-tuan-ap-cuoi-nam-208827.html); một nguồn khác ghi [4,39%](https://thitruongtaichinhtiente.vn/kho-bac-nha-nuoc-sap-hoan-thanh-ke-hoach-phat-hanh-trai-phieu-chinh-phu-nam-2026-87878.html). Chênh lệch chỉ đổi kỳ vọng một tháng 0,01 điểm % |
+| Phần bù rủi ro, phần bù vỡ nợ Việt Nam | [Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html), 5/1/2026: 8,13% và 2,56% |
+
+## 10.9 Chưa kiểm chứng được
+
+- Luật của sàn ảo: phí, số ngày chờ bán, loại lệnh. Broker trả lời trước 12:00 thứ Bảy.
+- HOSE nghỉ 1/1/2027: nhóm chưa thấy thông báo chính thức. Broker kiểm tra.
+- [Mã từ HNX chuyển sang HOSE từ 28/12](https://thoibaotaichinhvietnam.vn/hose-cong-bo-quy-dinh-giao-dich-co-phieu-chuyen-san-tu-hnx-208415.html) có được tính là "thuộc VN-Index" theo đề không. Hỏi thầy, hoặc tránh các mã này.

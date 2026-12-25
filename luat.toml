@@ -1,0 +1,76 @@
+# LUẬT CỦA NHÓM
+# Mọi con số của quỹ nằm ở file này. Code, Excel và Claude đều đọc từ đây.
+# Chỉ PM sửa. Sửa xong chạy:  python -m quy kiem-tra
+# Vì sao có từng con số: xem docs/2-chia-tien-va-rui-ro.md
+
+[von]
+tong               = 500_000_000   # đề bài
+co_dinh            = 200_000_000   # danh mục cố định, tính cả phí
+active             = 300_000_000   # phần được mua bán
+moi_nhip           = 100_000_000   # mỗi nhịp active
+moi_ma_active      = 50_000_000    # mỗi mã active
+co_dinh_ma_it_nhat = 25_000_000    # mỗi mã cố định
+co_dinh_ma_nhieu_nhat = 50_000_000
+co_dinh_so_ma      = 5             # đề bắt buộc ít nhất 5 mã VN30
+
+[rui_ro]
+lo_toi_da          = 50_000_000    # 10% vốn, PM đã chốt
+cau_dao            = 30_000_000    # cả quỹ lỗ tới đây: bán hết active, ngừng mua
+cat_lo             = 0.07          # mỗi mã active
+gan_cat            = 0.02          # còn cách điểm cắt chừng này thì báo động
+lo_du_phong_moi_ma = 4_500_000     # tính cả trượt giá, thay vì 3,5 triệu trên giấy
+toi_da_moi_nganh   = 2             # tính cả cố định lẫn active
+tuong_quan_canh_bao = 0.70
+var_xac_suat       = 0.01          # đề: VaR 99%, 1 ngày
+ban_muc_tieu_it_nhat = 0.07        # giá bán dự kiến phải cao hơn giá mua ít nhất chừng này
+
+[phi]                              # Broker kiểm tra lại sau lệnh đầu tiên
+mua                = 0.003
+ban                = 0.003
+lo                 = 100           # số cổ phiếu mỗi lô
+cho_ban_phien      = 2             # mua hôm nay, tối thiểu 2 phiên sau mới bán được (T+2 buổi chiều)
+
+[lich]
+bat_dau            = 2026-12-28
+ket_thuc           = 2027-01-28
+nop_bai            = 2027-03-31
+ngay_nghi          = [2027-01-01]  # Broker đối chiếu thông báo của HOSE
+
+[nhip.1]
+ten                = "Sóng Tết"
+mua                = 2026-12-31
+ban_muon_nhat      = 2027-01-15
+bo_loc             = "tet"
+
+[nhip.2]
+ten                = "Ngược số đông"
+mua                = 2027-01-07
+ban_muon_nhat      = 2027-01-28
+bo_loc             = "nguoc-dong"
+
+[nhip.3]
+ten                = "Ngược số đông"
+mua                = 2027-01-14
+ban_muon_nhat      = 2027-01-28
+bo_loc             = "nguoc-dong"
+
+[loc]
+gia_tu             = 2024-01-02    # phiên đầu tiên của năm 2024, đề yêu cầu
+nganh_cam          = ["8300", "8600"]  # ngân hàng, bất động sản
+ngoai_le           = ["CTG"]       # chỉ ở nhịp 3 và chỉ khi đủ hai điều kiện ở docs/1-chien-luoc.md mục 1.6
+thanh_khoan        = 20            # tỷ đồng khớp lệnh mỗi phiên, trung bình 20 phiên
+giam_60_phien      = -0.20         # bộ lọc ngược số đông
+han_bao_cao_q4     = 2027-01-26    # muốn công ty ra báo cáo trước ngày này
+no_rong_toi_da     = 1.0           # nợ vay trừ tiền mặt, chia vốn chủ
+
+[capm]                             # Data 1 cập nhật và khóa trước 20:00 ngày 30/12/2026
+loi_suat_10_nam    = 0.0451
+nguon_loi_suat     = "https://thoibaotaichinhvietnam.vn/giao-dich-trai-phieu-chinh-phu-tang-gan-60-trong-tuan-ap-cuoi-nam-208827.html"
+ngay_loi_suat      = 2026-12-18
+phan_bu_rui_ro     = 0.0813        # ERP Việt Nam
+chenh_vo_no        = 0.0256        # trừ khỏi lợi suất để không tính rủi ro quốc gia hai lần
+nguon_phan_bu      = "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html"
+so_ngay            = 31            # 28/12 tới 28/1
+
+[github]
+repo               = "quy-500-trieu"

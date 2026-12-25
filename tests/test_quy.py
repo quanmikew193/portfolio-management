@@ -1,0 +1,155 @@
+"""Chạy:  python -m unittest -q   (không cần mạng, dưới 5 giây)"""
+import datetime as dt
+import pathlib
+import statistics
+import unittest
+from unittest import mock
+
+from quy import danhmuc as d
+from quy import lich, nguon, tinh
+from quy.__main__ import gia_, nhip_, so_
+from quy.luat import GOC, LUAT, cong_phien, la_phien, pt, so
+
+D = dt.date
+VN30 = ["FPT", "VNM", "SAB", "MWG", "HPG", "VJC", "MSN", "GAS", "BSR", "GVR", "VCB", "CTG", "VHM"]
+
+
+def lenh(ngay, phan, nhip, ma, chieu, sl, gia, ly_do="có lý do"):
+    phi = 0 if chieu == "CO-TUC" else round(sl * gia * 0.003)
+    return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi="Broker", ly_do=ly_do, bang_chung="")
+
+
+CO_DINH = [lenh(D(2026, 12, 28), "co-dinh", 0, m, "MUA", s, g) for m, s, g in (("FPT", 800, 47000), ("VNM", 600, 60000), ("SAB", 800, 48000), ("MWG", 500, 75000), ("GAS", 500, 67000))]
+
+
+@mock.patch.object(nguon, "vn30", lambda: VN30)
+class SoLenh(unittest.TestCase):
+    def co(self, ds, chu):
+        loi = d.kiem_tra(ds)
+        self.assertTrue(any(chu in x for x in loi), f"không bắt được '{chu}', chỉ thấy: {loi}")
+
+    def test_so_sach(self):
+        self.assertEqual(d.kiem_tra(CO_DINH), [])
+        self.assertEqual(d.kiem_tra(CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2000, 20000)]), [])
+
+    def test_bat_loi(self):
+        self.co(CO_DINH[:4], "mới có 4 mã")
+        self.co(CO_DINH + [lenh(D(2026, 12, 28), "co-dinh", 0, "PNJ", "MUA", 300, 90000)], "không thuộc VN30")
+        self.co(CO_DINH + [lenh(D(2026, 12, 29), "co-dinh", 0, "HPG", "MUA", 1500, 18000)], "đúng 28/12")
+        self.co(CO_DINH + [lenh(D(2027, 1, 5), "co-dinh", 0, "FPT", "BAN", 800, 50000)], "không cho bán danh mục cố định")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "VCB", "MUA", 700, 60000)], "bị cấm")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "VHM", "MUA", 400, 100000)], "bị cấm")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "CTG", "MUA", 1200, 35000)], "bị cấm")
+        self.assertEqual(d.kiem_tra([lenh(D(2027, 1, 14), "active", 3, "CTG", "MUA", 1200, 35000)]), [])
+        self.co([lenh(D(2027, 1, 8), "active", 2, "FPT", "MUA", 1000, 47000)], "chỉ mua ngày 7/1")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1300, 47000)], "quá mức")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1050, 47000)], "chia hết cho 100")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000, "")], "thiếu lý do")
+        self.co([lenh(D(2027, 1, 7), "active", 2, m, "MUA", 1000, 30000) for m in ("FPT", "PVT", "PLX")], "tối đa 2")
+        self.co([lenh(D(2026, 12, 31), "active", 1, "VJC", "MUA", 300, 150000), lenh(D(2027, 1, 18), "active", 1, "VJC", "BAN", 300, 150000)], "sau hạn")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1100, 47000)], "nhiều hơn số đang giữ")
+        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1000, 43000), lenh(D(2027, 1, 14), "active", 3, "FPT", "MUA", 1000, 40000)], "không cho mua lại")
+        self.co([lenh(D(2027, 1, 1), "active", 2, "FPT", "MUA", 1000, 47000)], "không phải phiên")
+        self.co(CO_DINH + [lenh(D(2026, 12, 31), "active", 1, "MCH", "MUA", 300, 150000), lenh(D(2026, 12, 31), "active", 1, "MSN", "MUA", 700, 70000)], "luật tối đa 2")
+
+    def test_tien_va_lai_lo_khop(self):
+        ds = CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000), lenh(D(2027, 1, 12), "active", 2, "PVT", "BAN", 1000, 22000), lenh(D(2027, 1, 15), "co-dinh", 0, "SAB", "CO-TUC", 800, 3000)]
+        gia = dict(FPT=48000, VNM=59000, SAB=45000, MWG=76000, GAS=66000, PVT=21000)
+        t = d.tinh_trang(ds, gia)
+        tay = sum(v["chot"] + v["sl"] * gia[k[2]] - v["von"] for k, v in t["vt"].items())
+        self.assertAlmostEqual(t["lai"], tay, places=2)
+        self.assertAlmostEqual(t["tong"], t["tien"] + t["co_dinh"] + t["active"], places=2)
+        self.assertEqual(t["vt"][("active", 2, "PVT")]["sl"], 1400)
+
+    def test_cung_ma_hai_phan_tach_rieng(self):
+        vt = d.vi_the(CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 45000), lenh(D(2027, 1, 20), "active", 2, "FPT", "BAN", 1000, 50000)])
+        self.assertEqual(vt[("co-dinh", 0, "FPT")]["sl"], 800)
+        self.assertEqual(vt[("active", 2, "FPT")]["sl"], 0)
+
+
+class RuiRo(unittest.TestCase):
+    ACT = [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000)]
+
+    def chay(self, gia, luc, ds=None):
+        return d.rui_ro(ds or self.ACT, gia, luc)[1]
+
+    def test_cat_lo(self):
+        self.assertEqual(self.chay({"PVT": 18700}, dt.datetime(2027, 1, 12, 14, 15)), [])
+        self.assertIn("CẮT PVT: bán hết", self.chay({"PVT": 18600}, dt.datetime(2027, 1, 12, 14, 15))[0])
+
+    def test_chua_ban_duoc(self):
+        self.assertIn("ngay khi bán được (11/1)", self.chay({"PVT": 18000}, dt.datetime(2027, 1, 8, 14, 15))[0])
+
+    def test_het_han(self):
+        self.assertIn("BÁN HẾT PVT", self.chay({"PVT": 21000}, dt.datetime(2027, 1, 28, 14, 15))[0])
+
+    def test_cau_dao(self):
+        ds = CO_DINH + self.ACT
+        gia = dict(FPT=40000, VNM=50000, SAB=40000, MWG=62000, GAS=55000, PVT=18700)
+        self.assertTrue(self.chay(gia, dt.datetime(2027, 1, 12, 14, 15), ds)[0].startswith("DỪNG"))
+
+
+class ThongKe(unittest.TestCase):
+    def test_var_nhu_excel(self):
+        r = [i / 1000 for i in range(-50, 51)]  # PERCENTILE(…;1%) của 101 số cách đều = số thứ 2
+        self.assertAlmostEqual(tinh.phan_vi(r, 0.01), -0.049)
+        self.assertAlmostEqual(tinh.var_lich_su(r, 200e6), 9.8e6, places=2)
+
+    def test_beta(self):
+        m = [0.01, -0.02, 0.015, 0.003, -0.007]
+        self.assertAlmostEqual(tinh.beta([1.5 * x + 0.001 for x in m], m), 1.5)
+        self.assertAlmostEqual(tinh.tuong_quan([2 * x for x in m], m), 1.0)
+
+    def test_capm(self):
+        self.assertAlmostEqual(tinh.capm(0.95, 0.0195, 0.0813), 0.0195 + 0.95 * 0.0813)
+
+    def test_gia_trong_repo(self):
+        ngay, g = nguon.khop_ngay(["FPT", "VNM"], LUAT["loc"]["gia_tu"])
+        self.assertGreater(len(ngay), 740)
+        self.assertEqual({len(v) for v in g.values()}, {len(ngay)})
+        self.assertLess(max(abs(x) for x in tinh.loi_suat(g["FPT"])), 0.075)  # biên độ HOSE 7%
+        self.assertAlmostEqual(statistics.pstdev(tinh.loi_suat(g["FPT"])), tinh.do_lech(tinh.loi_suat(g["FPT"])))
+
+
+class CachViet(unittest.TestCase):
+    def test_so(self):
+        self.assertEqual(so(1234567.8), "1.234.568")
+        self.assertEqual(pt(-0.0712), "−7,1%")
+        self.assertEqual((so_("1.000"), so_("47100"), gia_("47,1"), gia_("47.100")), (1000, 47100, 47100, 47100))
+        self.assertEqual((nhip_("co-dinh"), nhip_("nhip-2"), nhip_("3")), (0, 2, 3))
+
+    def test_lich_phien(self):
+        self.assertFalse(la_phien(D(2027, 1, 1)))
+        self.assertEqual(cong_phien(D(2026, 12, 31), 2), D(2027, 1, 5))
+
+
+class LichViec(unittest.TestCase):
+    def test_lich_hop_le(self):
+        ds = lich.doc_lich()
+        self.assertGreater(len(ds), 60)
+        lenh_co = {t.parent.name for t in (GOC / ".claude" / "skills").glob("*/SKILL.md")}
+        for x in ds:
+            self.assertIn(x["vai"], lich.VAI + ["Tất cả"], x)
+            if x["ngay"] != "hang-ngay":
+                dt.datetime.fromisoformat(f"{x['ngay']}T{x['gio']}")
+            if lenh_co:
+                self.assertIn(x["lenh"].lstrip("/"), lenh_co, x)
+
+    def test_mua_dung_ngay_luat(self):
+        mua = {x["ngay"] for x in lich.doc_lich() if x["viec"].startswith("Mua")}
+        self.assertEqual(mua, {str(LUAT["lich"]["bat_dau"])} | {str(n["mua"]) for n in LUAT["nhip"].values()})
+        for n in LUAT["nhip"].values():
+            self.assertTrue(la_phien(n["mua"]) and la_phien(n["ban_muon_nhat"]))
+
+    def test_tien_cong_lai(self):
+        v = LUAT["von"]
+        self.assertEqual(v["co_dinh"] + v["active"], v["tong"])
+        self.assertEqual(v["moi_nhip"] * 3, v["active"])
+        self.assertEqual(v["moi_ma_active"] * 2, v["moi_nhip"])
+
+    def test_co_du_mau(self):
+        self.assertTrue((pathlib.Path(GOC) / "mau" / "ho-so.md").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

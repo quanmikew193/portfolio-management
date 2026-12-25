@@ -1,0 +1,137 @@
+# 7. Nhịp làm việc
+
+Nhóm không giao việc kiểu "bạn làm phần này, tôi làm phần kia". Mỗi người **giữ một câu hỏi**, Claude làm phần nặng, con người phán đoán và chịu trách nhiệm.
+
+## 7.1 Năm câu hỏi
+
+| Vai | Câu hỏi bạn giữ | Claude làm | Bạn làm |
+|---|---|---|---|
+| **PM** | Đúng luật và đáng mua không? Mua hay bỏ? | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản | Hỏi, nghe, quyết, giữ luật |
+| **Analyst** | Rẻ thật không, và vì sao sẽ hồi? | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
+| **Broker** | Ai đang bán, bao giờ bán xong? | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
+| **Data 1** (kết quả) | Mua xong thì danh mục đổi ra sao? | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
+| **Data 2** (rủi ro) | Sai thì mất bao nhiêu, cắt ở đâu? | VaR, tương quan, kiểm tra điểm cắt | Kéo phanh, tính lại độc lập, bắt lỗi AI |
+
+**Data 1 và Data 2 phải là hai người khác nhau**, vì một người tính thì người kia kiểm. Trang riêng của từng vai nằm trong thư mục [vai](../vai/).
+
+**Ai viết, ai phản biện**
+
+| | Viết hồ sơ | Phản biện | Vì sao |
+|---|---|---|---|
+| Cố định, nhịp 2, nhịp 3 | Analyst | Broker | Chuyện giá trị cần người biết định giá |
+| Nhịp 1 | Broker | Analyst | Sóng Tết chạy theo dòng tiền, Broker nhìn rõ hơn |
+
+## 7.2 Một mã đi từ ý tưởng tới lệnh mua
+
+```mermaid
+flowchart LR
+  A["Lọc<br/>/loc"] --> B["Hồ sơ A<br/>/ho-so"]
+  B --> C["PM soát 8 mục<br/>/pm"]
+  C -->|thiếu| B
+  C --> D["Phản biện B<br/>/phan-bien"]
+  C --> E["Số liệu C<br/>/data1 /data2"]
+  D --> F{"Họp thứ Tư<br/>/hop"}
+  E --> F
+  F -->|mua| G["Lệnh thứ Năm<br/>/lenh"]
+  F -->|bỏ| H["Tiền mặt<br/>và ghi lý do"]
+  G --> I["Canh mỗi ngày<br/>/rui-ro"]
+```
+
+Cả hành trình nằm trong **một file**: `ho-so/nhip-2/FPT.md`. Mục A của người viết, B của người phản biện, C của hai bạn Data, D của PM. Mở một file là thấy hết.
+
+## 7.3 Nhịp tuần (nhịp 1, 2, 3)
+
+| Khi | Ai | Việc | Xong khi |
+|---|---|---|---|
+| Thứ Hai, sau 15:30 | Người viết | Chạy bộ lọc, trả lời 6 câu máy không biết | Chọn được 4 mã, tối thiểu 3 |
+| Thứ Hai 20:00 | Người viết | Nộp mục A của 4 hồ sơ | Không còn chữ CHƯA ĐIỀN ở mục A |
+| Thứ Hai 21:00 | PM | Soát 8 mục, trả bài thiếu | Người viết sửa trước 12:00 thứ Ba |
+| Thứ Ba 20:00 | Người phản biện | Nộp mục B | Có một lý do KHÔNG mua đủ mạnh |
+| Thứ Ba 20:00 | Data 1, Data 2 | Nộp mục C | Có số và **một câu nhận xét** của mỗi người |
+| **Thứ Tư 20:30** | Cả nhóm | Họp 45 phút, chốt 2 mã | Broker đọc lại lệnh cho PM xác nhận |
+| Thứ Tư 21:30 | PM | Biên bản, nhật ký quyết định | Đẩy lên repo |
+| Thứ Năm 9:15–14:30 | Broker | Mua, chụp màn hình, ghi lệnh | Tin KHỚP trong nhóm |
+| Thứ Năm 15:30 | Data 2 | Kiểm tra điểm cắt đã vào bảng theo dõi | |
+| Thứ Sáu 17:00 | Data 1 | Đối chiếu sổ lệnh với tài khoản game | Lệch 0 đồng, hoặc biết vì sao lệch |
+| Thứ Sáu 18:00 | Cả nhóm | Chấm khẩu vị rủi ro, 2 phút, chấm riêng | `/khau-vi` |
+| Thứ Sáu 20:00 | PM | Cập nhật bảng đóng góp | Ai cũng xem được |
+
+Tuần đầu nghỉ thứ Sáu 1/1 nên ba việc của thứ Sáu dời sang thứ Bảy 2/1.
+
+## 7.4 Nhịp ngày (các phiên từ 28/12 tới 28/1)
+
+| Giờ | Ai | Việc | Mất |
+|---|---|---|---|
+| 8:45 | Broker | Tin sáng: mỗi mã đang giữ một dòng, sự kiện hôm nay | 10 phút |
+| 14:15 | Data 2 | `/rui-ro`, dán tin vào nhóm | 3 phút |
+| 15:00 | Broker | Chụp màn hình tài khoản | 2 phút |
+| 15:30 | Data 1 | `/chot-ngay`, dán tin KẾT QUẢ | 5 phút |
+
+Ba bạn còn lại không phải làm gì hằng ngày, ngoài đọc hai tin trong nhóm.
+
+## 7.5 Cuộc họp thứ Tư: 45 phút, không hơn
+
+| Phút | Ai nói | Nội dung |
+|---|---|---|
+| 0–3 | PM | Quỹ đang ở đâu, còn bao nhiêu ngân sách lỗ, tối nay chốt gì |
+| 3–35 | Mỗi mã 8 phút | Người viết 2 phút: vì sao mua, sự kiện ngày nào. Người phản biện 2 phút: vì sao KHÔNG. Data 1 một phút, Data 2 một phút. Hỏi đáp 2 phút |
+| 35–43 | PM | Hỏi 7 câu ở mục D, rồi chốt: mua mã nào, giá tối đa, khối lượng |
+| 43–45 | Broker | Đọc lại lệnh, PM nói "đúng" |
+
+**Luật của cuộc họp**
+- Ai cũng đã đọc hồ sơ. Không đọc hồ sơ trong giờ họp.
+- Người viết **không** được phản biện mã của mình; người phản biện phải nói trước khi cả nhóm khen.
+- Không bỏ phiếu. PM nghe đủ rồi chốt. Chốt xong thì cả nhóm làm theo, kể cả người phản đối. Ý kiến phản đối được **ghi lại nguyên văn**.
+- Hòa hoặc phân vân thì không mua.
+- Đủ 3 người thì họp được, trong đó phải có người viết hoặc người phản biện.
+
+## 7.6 Khi có người vắng
+
+| Vắng | Người thay |
+|---|---|
+| PM | Người phản biện của nhịp đó chốt lệnh |
+| Analyst | PM viết hoặc phản biện |
+| Broker | Data 1 đặt lệnh, PM phản biện |
+| Data 1 | Data 2 | 
+| Data 2 | Data 1 |
+
+Báo trước khi vắng, càng sớm càng tốt. **Riêng 14:15 mỗi phiên không được phép không có ai canh.**
+
+## 7.7 Bảy loại tin nhắn
+
+Viết đúng mẫu để tìm lại được khi làm báo cáo. `/rui-ro` và `/chot-ngay` in sẵn hai mẫu; các mẫu còn lại Claude viết giúp.
+
+```
+TIN 8:45 7/1 | FPT: không có tin mới | VJC: báo sản lượng bay tháng 12, +8% (tên báo, link) | Hôm nay: mua nhịp 2
+MUA nhịp 2 | ABC 1.200 cp, tối đa 40.000 | cắt 37.200 | bán 43.800 | trước 14:30
+KHỚP 10:12 | MUA ABC 1.200 cp giá 39.900 | phí 143.640đ | ảnh: bang-chung/lenh/2027-01-07-ABC.png
+RỦI RO 14:15 12/1 | Quỹ 487,0tr (−13,0tr) | Còn 17,0tr tới cầu dao | Việc cần làm: CẮT ABC
+CẮT ABC | bán hết 1.200 cp trước 14:45 | Broker xác nhận trong 5 phút
+DỪNG | quỹ lỗ 30,4tr | bán hết active | PM xác nhận
+KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (−2,6%) | VN-Index −3,4%
+```
+
+## 7.8 Khi mọi thứ không theo kế hoạch
+
+| Chuyện gì | Làm gì |
+|---|---|
+| Hồ sơ nộp trễ quá 2 giờ | Mã đó không được bàn trong tuần. Không có ngoại lệ, kể cả PM thích |
+| Giá thứ Năm cao hơn giá tối đa | Không đuổi. 14:00 PM quyết một lần: nâng giá hoặc bỏ |
+| Có tin lớn sau cuộc họp, trước giờ mua | Broker báo ngay. PM giữ hoặc hủy lệnh, không tự đổi sang mã khác |
+| Tin quan trọng của mã đang giữ | Trong 2 giờ người viết hồ sơ trả lời một câu: luận điểm còn đúng không? Sai thì bán |
+| Sàn ảo lỗi, không đặt được lệnh | Chụp màn hình, thử lại sau 15 phút, tới 14:20 vẫn lỗi thì gọi PM |
+| Claude hoặc nguồn giá hỏng | Tính tay theo [3.7](3-loc-co-phieu.md). Giá xem ở bảng điện |
+| Hai người cãi nhau không dứt | Mỗi người viết một câu: "tôi đổi ý nếu thấy…". Tìm đúng dữ liệu đó. Không có dữ liệu thì PM chốt |
+
+## 7.9 Lịch cả dự án
+
+| Giai đoạn | Thời gian | Kết quả cuối |
+|---|---|---|
+| 0. Chuẩn bị | 25–28/12 | 5 mã cố định đã mua, VaR và beta chính thức |
+| 1. Nhịp 1 | 28/12–2/1 | 2 mã sóng Tết, bài AI 13 điểm |
+| 2. Nhịp 2 | 4–8/1 | 2 mã ngược số đông |
+| 3. Nhịp 3 | 11–15/1 | 2 mã cuối, bán hết nhịp 1 |
+| 4. Bán và đóng sổ | 18/1–2/2 | Bán hết active 28/1, khóa Excel 31/1, mỗi người một trang ghi nhớ |
+| 5. Báo cáo | 17/2–31/3 | Nộp ngày 29/3, sớm 2 ngày |
+
+Lịch chi tiết từng giờ nằm trong [data/lich.csv](../data/lich.csv). Gõ tên vai của bạn, Claude đọc lịch và nói việc hôm nay.

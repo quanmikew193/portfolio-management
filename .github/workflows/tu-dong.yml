@@ -1,0 +1,46 @@
+name: Cập nhật tự động
+on:
+  schedule:
+    - cron: "20 0 * * *"      # 7:20 sáng giờ Việt Nam: bảng việc hôm nay
+    - cron: "50 8 * * 1-5"    # 15:50 giờ Việt Nam: chốt ngày
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ghi-main
+  cancel-in-progress: false
+jobs:
+  cap-nhat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Giá, chốt ngày, Excel (chỉ trong kỳ giao dịch, sau 15:00)
+        run: |
+          hom_nay=$(date +%F); gio=$(date +%H)
+          if [[ "$hom_nay" < "2026-12-28" || "$hom_nay" > "2027-01-28" ]]; then echo "Ngoài kỳ giao dịch, bỏ qua"; exit 0; fi
+          if [ "$gio" -lt 15 ]; then echo "Chưa hết phiên, bỏ qua"; exit 0; fi
+          python -m quy gia
+          python -m quy chot | tee /tmp/chot.txt
+          cat /tmp/chot.txt >> "$GITHUB_STEP_SUMMARY"
+          python -m quy excel
+      - name: Bảng điều khiển
+        run: python -m quy bang
+      - name: Lưu
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "Không có gì mới"; exit 0; }
+          git commit -q -m "Tự động: cập nhật $(date +'%H:%M %d/%m/%Y')"
+          git push || { git pull --rebase && git push; }

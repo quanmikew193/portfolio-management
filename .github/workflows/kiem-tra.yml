@@ -1,0 +1,24 @@
+name: Kiểm tra
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Thử công cụ
+        run: python -m unittest -q
+      - name: Soát sổ lệnh theo luật
+        run: |
+          python -m quy kiem-tra | tee /tmp/so.txt
+          if grep -q "❌" /tmp/so.txt; then echo "::warning::Sổ lệnh có chỗ sai luật, xem chi tiết ở trên"; fi

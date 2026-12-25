@@ -1,0 +1,120 @@
+# 2. Chia tiền và kiểm soát rủi ro
+
+Mọi con số ở đây nằm trong [luat.toml](../luat.toml). Code, Excel và Claude cùng đọc file đó, nên không ai phải nhớ, và không ai tự đổi được một mình.
+
+## 2.1 Chia 500 triệu
+
+| Phần | Số tiền | Số mã | Mỗi mã | Tỷ trọng |
+|---|---|---|---|---|
+| Cố định | 200 triệu, gồm phí | 5 | 25 tới 50 triệu | 40% |
+| Active nhịp 1 | 100 triệu | 2 | 50 triệu | 20% |
+| Active nhịp 2 | 100 triệu | 2 | 50 triệu | 20% |
+| Active nhịp 3 | 100 triệu | 2 | 50 triệu | 20% |
+
+**Vì sao 200/300 mà không phải 300/200?**
+1. Phần cố định không cắt lỗ được. Bỏ nhiều tiền vào chỗ không có phanh thì trần lỗ 50 triệu chỉ còn trên giấy.
+2. Mục tiêu lãi nằm ở phần active, và khẩu vị rủi ro cao của nhóm phải thể hiện ở đó.
+3. Nhưng không thể nhỏ hơn nữa: phần lớn 40 điểm lý thuyết của đề (chọn mã, kỳ vọng CAPM, beta, VaR) xoay quanh phần cố định. Năm mã, mỗi mã khoảng 40 triệu là đủ để nói chuyện tỷ trọng.
+
+**Vì sao mỗi mã cố định từ 25 tới 50 triệu?** Dưới 25 triệu thì mã đó không ảnh hưởng gì tới kết quả, chỉ tốn chỗ trong báo cáo. Trên 50 triệu (25% rổ) thì một công ty quyết định cả rổ. Trong khoảng đó, **mã biến động mạnh hơn thì cầm ít hơn**.
+
+**Vì sao ba nhịp?** Vì không ai biết đáy. Thử trên 12 lần VN-Index ở đáy một năm và thấp hơn đỉnh từ 15%: chia nhịp cho lãi trung bình tương đương mua một lần, nhưng lần tệ nhất chỉ −6,0% so với −10,2%.
+
+**Vì sao mỗi nhịp hai mã?** Một mã thì sống chết theo một tin. Ba mã trở lên thì năm người không viết và phản biện kỹ được trong ba tối.
+
+## 2.2 Ngân sách lỗ: 50 triệu được tiêu thế nào
+
+```mermaid
+flowchart LR
+  A["Trần lỗ<br/>50 triệu"] --> B["6 mã active<br/>cùng bị cắt<br/>27 triệu"]
+  A --> C["Còn lại cho<br/>phần cố định<br/>23 triệu = −11,5%"]
+  D["Cả quỹ lỗ<br/>30 triệu"] --> E["Cầu dao:<br/>bán hết active"]
+  E --> F["Cố định phải rơi<br/>thêm 10% nữa<br/>mới chạm 50 triệu"]
+```
+
+| Tính trên | Mỗi mã active | 6 mã | Phần cố định còn được giảm |
+|---|---|---|---|
+| Giấy: cắt đúng −7% | 3,5 triệu | 21 triệu | 29 triệu (14,5%) |
+| Thực tế: trượt giá, trung bình −9% | 4,5 triệu | 27 triệu | **23 triệu (11,5%)** |
+
+Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm −7%, giá bán được trung bình là −9,0%, và 5% số lần tệ nhất là −12,5%.
+
+## 2.3 Năm lớp phòng thủ
+
+| Lớp | Chặn cái gì | Luật | Ai canh |
+|---|---|---|---|
+| 1. Trước khi mua | Mã xấu | Không ngân hàng, bất động sản; đủ hồ sơ 8 mục; có người phản biện | Analyst, Broker |
+| 2. Khi mua | Dồn quá nhiều vào một chỗ | 50 triệu mỗi mã; tối đa 2 mã mỗi ngành; cảnh báo khi tương quan 60 phiên trên 0,70 | Data 1 |
+| 3. Từng mã | Lỗ to dần vì tiếc | Cắt ở −7% so với giá mua | Data 2 báo, Broker bán |
+| 4. Cả quỹ | Nhiều mã sai cùng lúc | Lỗ 30 triệu: bán hết active, ngừng mua, họp trong 24 giờ | Data 2 báo, PM ra lệnh |
+| 5. Thời gian | Giữ mã chết | Nhịp 1 bán muộn nhất 15/1; tất cả active bán hết 28/1 | Broker |
+
+## 2.4 Vì sao cắt ở −7%
+
+- **Chặt hơn (−5%)** thì bị nhiễu hất ra. Một mã biến động 2% mỗi ngày, sau 10 phiên lệch khoảng 6% là chuyện bình thường.
+- **Lỏng hơn (−10%)** thì 6 mã cùng cắt mất khoảng 36 triệu tính cả trượt giá, vượt cầu dao 30 triệu.
+- **Có cắt so với không cắt:** 5% kịch bản xấu nhất của một mã bị bán quá tay nhẹ đi từ −19,5% còn −11,2%. Trong các giai đoạn thị trường yếu, số lần cả quỹ có lúc lỗ quá 10% giảm từ 7,9% còn 1,6%.
+- **Cái giá:** khoảng 38% số mã chạm −7% trong một tháng, có mã bị cắt rồi mới hồi. Đó là phí bảo hiểm, không phải sai lầm. Trong báo cáo, liệt kê đủ các lần này.
+
+## 2.5 Thủ tục cắt lỗ, theo phút
+
+| Giờ | Ai | Làm gì |
+|---|---|---|
+| 14:15 | Data 2 | Gõ `/rui-ro`, dán tin RỦI RO vào nhóm. Có chữ **CẮT** thì gắn tên Broker và gọi điện |
+| 14:20 | Broker | Trả lời "đã nhận" trong 5 phút |
+| 14:20–14:45 | Broker | Bán hết. Muốn chắc khớp thì đặt giá sàn; phiên đóng cửa bắt đầu 14:30 |
+| 14:20 quá 5 phút không trả lời | Data 1 | Đặt lệnh thay Broker |
+| 14:50 | Broker | Dán tin KHỚP, ghi lệnh bằng `/lenh`, chụp màn hình |
+| 20:00 | PM | Ghi một dòng vào nhật ký quyết định: cắt mã gì, vì sao sai |
+
+Không ai được họp lại để xem có nên cắt không. Muốn đổi luật thì đổi ở cuộc họp thứ Tư, cho các lệnh **sau** đó.
+
+**Các tình huống khó**
+- **Chưa bán được** (mới mua, chưa đủ ngày): ghi "chờ cắt", bán ngay phiên đầu tiên được phép. Vì thế nhóm mua vào thứ Năm: tới thứ Hai tuần sau (nhịp 1 là thứ Ba, do nghỉ 1/1) đã có thể bán.
+- **Nằm sàn, không ai mua:** đặt sẵn lệnh giá sàn từ đầu phiên sau, mỗi phiên một lần cho tới khi khớp.
+- **Rơi qua −7% rồi hồi lên trên trước 14:15:** không cắt. Nhóm chỉ xét một lần mỗi ngày để không bị nhiễu trong phiên.
+- **Tin xấu làm sai luận điểm (mục A7) khi giá mới −3%:** vẫn bán. Điểm cắt là mức tối đa, không phải điều kiện bắt buộc phải chờ.
+
+## 2.6 Cầu dao −30 triệu
+
+Khi cả quỹ (cố định + active + tiền mặt) còn từ 470 triệu trở xuống lúc 14:15:
+1. Data 2 đăng **DỪNG**. PM xác nhận bằng một chữ.
+2. Broker bán toàn bộ active ngay trong phiên.
+3. Các nhịp chưa mua bị hủy. Chỉ mở lại khi cả nhóm họp và PM ghi lý do bằng văn bản.
+4. Họp 30 phút trong 24 giờ. Chỉ bàn ba câu: sai ở chọn mã, ở thời điểm, hay ở thị trường? Còn nhịp nào đáng đánh? Ghi gì vào phần khẩu vị rủi ro?
+
+Sau cầu dao, phần cố định phải rơi thêm khoảng 10% nữa thì quỹ mới chạm trần 50 triệu.
+
+## 2.7 Bốn điều cấm
+
+1. **Không mua thêm để hạ giá vốn.** Mã sai thì càng mua càng to.
+2. **Không mua lại mã đã cắt** trong kỳ này.
+3. **Không dời điểm cắt xuống.** Dời lên để giữ lãi thì được, ghi lại lý do.
+4. **Không dùng tiền từ mã vừa cắt để mua mã khác ngoài lịch.** Tiền đó nằm im tới nhịp sau hoặc hết kỳ.
+
+## 2.8 Phần cố định không cắt được thì kiểm soát bằng gì
+
+Bằng cách **chọn**, vì sau 28/12 không còn làm gì được nữa:
+
+| Công cụ | Dùng để | Xem ở đâu |
+|---|---|---|
+| Beta rổ | Rổ nhạy với thị trường tới đâu. Nhóm muốn dưới 1, vì phần liều đã ở active | `/ro`, Excel tờ 4 |
+| VaR 99% một ngày | Một ngày xấu mất bao nhiêu | `/ro`, Excel tờ 5 |
+| Tương quan từng cặp | Năm mã có thật là năm mã không, hay chỉ là một cược viết năm lần | `/ro` |
+| Tháng tệ nhất từ 2024 | Rổ từng mất bao nhiêu trong 21 phiên; so với mức 11,5% cho phép | `/ro` |
+| Kịch bản VN-Index giảm | Chỉ số giảm bao nhiêu thì vỡ trần 50 triệu | Excel tờ 10 |
+
+Nếu tháng tệ nhất của rổ vượt 11,5% (gần như chắc chắn, vì đầu tháng 4/2025 cả thị trường rơi mạnh), nhóm phải **nói ra** trong báo cáo: trong một cú sập như vậy, trần 50 triệu sẽ vỡ, và đây là rủi ro hệ thống mà đa dạng hóa không xóa được.
+
+## 2.9 Hai loại rủi ro, gọi đúng tên
+
+| | Rủi ro hệ thống (systematic) | Rủi ro riêng (unsystematic) |
+|---|---|---|
+| Là gì | Cả thị trường cùng chịu: lãi suất, tỷ giá, thuế quan, dòng vốn ngoại, tiền vay ký quỹ | Riêng công ty hoặc ngành: thuế bia, giá khí, mất khách hàng, kiện tụng |
+| Đo bằng | Beta; phần rủi ro còn lại sau đa dạng hóa | Tương quan, tỷ trọng ngành; phần VaR giảm được nhờ ghép rổ |
+| Giảm bằng | Bớt tiền trong thị trường, chọn beta thấp, chia nhịp, cầu dao | Thêm mã khác ngành, giới hạn 2 mã mỗi ngành, điểm cắt |
+| Hiện nay đáng lo nhất | [Dư nợ ký quỹ kỷ lục 457.500 tỷ](https://tapchikinhtetaichinh.vn/du-no-margin-lap-dinh-457-500-ty-dong-du-thanh-khoan-sut-64-170710.html): giá giảm thì bị ép bán hàng loạt | Tùy mã, nằm ở mục B4 của từng hồ sơ |
+
+## 2.10 Muốn đổi một con số trong luật
+
+Nêu ở cuộc họp thứ Tư, có lý do và số liệu. PM chốt, sửa `luat.toml`, ghi vào `data/quyet-dinh.csv`. Không ai đổi luật trong phiên, và không đổi cho mã đang lỗ. Mỗi lần đổi là một đoạn cho phần khẩu vị rủi ro (14 điểm).

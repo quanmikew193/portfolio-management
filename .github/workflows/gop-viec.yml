@@ -1,0 +1,34 @@
+name: Gộp việc của từng vai
+# Claude trên web đẩy việc lên nhánh claude/...  Nhánh chỉ đụng hồ sơ, họp, dữ liệu, bằng chứng,
+# báo cáo, kết quả thì tự gộp vào main. Đụng luật, code, tài liệu thì đợi PM duyệt.
+on:
+  push:
+    branches: ["claude/**"]
+permissions:
+  contents: write
+concurrency:
+  group: ghi-main
+  cancel-in-progress: false
+jobs:
+  gop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+      TZ: Asia/Ho_Chi_Minh
+      NHANH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Nhánh này có được tự gộp không
+        id: xet
+        run: bash .github/xet-nhanh.sh "$NHANH"
+      - name: Gộp
+        if: steps.xet.outputs.gop == 'co'
+        run: bash .github/gop-nhanh.sh "$NHANH"
