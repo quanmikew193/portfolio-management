@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 18:24 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 20:57 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -16,8 +16,8 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 |---|---|---|---|---|---|
 | Cố định | 28/12 | giữ tới 28/1 | 200 | 0,0 | – |
 | Nhịp 1: Sóng Tết | 31/12 | 15/1 | 100 | 0,0 | – |
-| Nhịp 2: Ngược số đông | 7/1 | 28/1 | 100 | 0,0 | – |
-| Nhịp 3: Ngược số đông | 14/1 | 28/1 | 100 | 0,0 | – |
+| Nhịp 2: Ngược số đông | 6/1 | 28/1 | 100 | 0,0 | – |
+| Nhịp 3: Ngược số đông | 13/1 | 28/1 | 100 | 0,0 | – |
 
 ## Việc hôm nay
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |

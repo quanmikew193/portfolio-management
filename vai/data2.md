@@ -13,8 +13,8 @@
 | Thứ Hai 28/12, 20:00 | Tính lại trên giá khớp thật: bản chính thức nộp thầy | `/ro` |
 | **Mỗi phiên 14:15** | Kiểm tra rủi ro, dán tin RỦI RO | `/rui-ro` |
 | Thứ Ba 29/12, 20:00 | Bài AI 13 điểm | `/ghi-ai` |
-| Thứ Ba 29/12, 5/1, 12/1 | Nhận xét rủi ro ở mục C | `/data2` |
-| Thứ Năm sau khi mua | Kiểm tra điểm cắt của mã mới đã vào bảng | `/rui-ro` |
+| Thứ Ba 29/12, 20:00; 5/1 và 12/1, 18:00 | Nhận xét rủi ro ở mục C | `/data2` |
+| 15:30 ngày mua: 31/12, 6/1, 13/1 | Kiểm tra điểm cắt của mã mới đã vào bảng | `/rui-ro` |
 
 ## 14:15, từng bước
 

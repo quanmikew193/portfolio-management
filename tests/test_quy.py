@@ -30,30 +30,30 @@ class SoLenh(unittest.TestCase):
 
     def test_so_sach(self):
         self.assertEqual(d.kiem_tra(CO_DINH), [])
-        self.assertEqual(d.kiem_tra(CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2000, 20000)]), [])
+        self.assertEqual(d.kiem_tra(CO_DINH + [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2000, 20000)]), [])
 
     def test_bat_loi(self):
         self.co(CO_DINH[:4], "mới có 4 mã")
         self.co(CO_DINH + [lenh(D(2026, 12, 28), "co-dinh", 0, "PNJ", "MUA", 300, 90000)], "không thuộc VN30")
         self.co(CO_DINH + [lenh(D(2026, 12, 29), "co-dinh", 0, "HPG", "MUA", 1500, 18000)], "đúng 28/12")
         self.co(CO_DINH + [lenh(D(2027, 1, 5), "co-dinh", 0, "FPT", "BAN", 800, 50000)], "không cho bán danh mục cố định")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "VCB", "MUA", 700, 60000)], "bị cấm")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "VHM", "MUA", 400, 100000)], "bị cấm")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "CTG", "MUA", 1200, 35000)], "bị cấm")
-        self.assertEqual(d.kiem_tra([lenh(D(2027, 1, 14), "active", 3, "CTG", "MUA", 1200, 35000)]), [])
-        self.co([lenh(D(2027, 1, 8), "active", 2, "FPT", "MUA", 1000, 47000)], "chỉ mua ngày 7/1")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1300, 47000)], "quá mức")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1050, 47000)], "chia hết cho 100")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000, "")], "thiếu lý do")
-        self.co([lenh(D(2027, 1, 7), "active", 2, m, "MUA", 1000, 30000) for m in ("FPT", "PVT", "PLX")], "tối đa 2")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "VCB", "MUA", 700, 60000)], "bị cấm")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "VHM", "MUA", 400, 100000)], "bị cấm")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "CTG", "MUA", 1200, 35000)], "bị cấm")
+        self.assertEqual(d.kiem_tra([lenh(D(2027, 1, 13), "active", 3, "CTG", "MUA", 1200, 35000)]), [])
+        self.co([lenh(D(2027, 1, 8), "active", 2, "FPT", "MUA", 1000, 47000)], "chỉ mua ngày 6/1")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1300, 47000)], "quá mức")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1050, 47000)], "chia hết cho 100")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1000, 47000, "")], "thiếu lý do")
+        self.co([lenh(D(2027, 1, 6), "active", 2, m, "MUA", 1000, 30000) for m in ("FPT", "PVT", "PLX")], "tối đa 2")
         self.co([lenh(D(2026, 12, 31), "active", 1, "VJC", "MUA", 300, 150000), lenh(D(2027, 1, 18), "active", 1, "VJC", "BAN", 300, 150000)], "sau hạn")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1100, 47000)], "nhiều hơn số đang giữ")
-        self.co([lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1000, 43000), lenh(D(2027, 1, 14), "active", 3, "FPT", "MUA", 1000, 40000)], "không cho mua lại")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1100, 47000)], "nhiều hơn số đang giữ")
+        self.co([lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1000, 47000), lenh(D(2027, 1, 12), "active", 2, "FPT", "BAN", 1000, 43000), lenh(D(2027, 1, 13), "active", 3, "FPT", "MUA", 1000, 40000)], "không cho mua lại")
         self.co([lenh(D(2027, 1, 1), "active", 2, "FPT", "MUA", 1000, 47000)], "không phải phiên")
         self.co(CO_DINH + [lenh(D(2026, 12, 31), "active", 1, "MCH", "MUA", 300, 150000), lenh(D(2026, 12, 31), "active", 1, "MSN", "MUA", 700, 70000)], "luật tối đa 2")
 
     def test_tien_va_lai_lo_khop(self):
-        ds = CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000), lenh(D(2027, 1, 12), "active", 2, "PVT", "BAN", 1000, 22000), lenh(D(2027, 1, 15), "co-dinh", 0, "SAB", "CO-TUC", 800, 3000)]
+        ds = CO_DINH + [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2400, 20000), lenh(D(2027, 1, 12), "active", 2, "PVT", "BAN", 1000, 22000), lenh(D(2027, 1, 15), "co-dinh", 0, "SAB", "CO-TUC", 800, 3000)]
         gia = dict(FPT=48000, VNM=59000, SAB=45000, MWG=76000, GAS=66000, PVT=21000)
         t = d.tinh_trang(ds, gia)
         tay = sum(v["chot"] + v["sl"] * gia[k[2]] - v["von"] for k, v in t["vt"].items())
@@ -62,13 +62,13 @@ class SoLenh(unittest.TestCase):
         self.assertEqual(t["vt"][("active", 2, "PVT")]["sl"], 1400)
 
     def test_cung_ma_hai_phan_tach_rieng(self):
-        vt = d.vi_the(CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "FPT", "MUA", 1000, 45000), lenh(D(2027, 1, 20), "active", 2, "FPT", "BAN", 1000, 50000)])
+        vt = d.vi_the(CO_DINH + [lenh(D(2027, 1, 6), "active", 2, "FPT", "MUA", 1000, 45000), lenh(D(2027, 1, 20), "active", 2, "FPT", "BAN", 1000, 50000)])
         self.assertEqual(vt[("co-dinh", 0, "FPT")]["sl"], 800)
         self.assertEqual(vt[("active", 2, "FPT")]["sl"], 0)
 
 
 class RuiRo(unittest.TestCase):
-    ACT = [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000)]
+    ACT = [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2400, 20000)]
 
     def chay(self, gia, luc, ds=None):
         return d.rui_ro(ds or self.ACT, gia, luc)[1]
@@ -78,7 +78,7 @@ class RuiRo(unittest.TestCase):
         self.assertIn("CẮT PVT: bán hết", self.chay({"PVT": 18600}, dt.datetime(2027, 1, 12, 14, 15))[0])
 
     def test_chua_ban_duoc(self):
-        self.assertIn("ngay khi bán được (11/1)", self.chay({"PVT": 18000}, dt.datetime(2027, 1, 8, 14, 15))[0])
+        self.assertIn("ngay khi bán được (8/1)", self.chay({"PVT": 18000}, dt.datetime(2027, 1, 7, 14, 15))[0])
 
     def test_het_han(self):
         self.assertIn("BÁN HẾT PVT", self.chay({"PVT": 21000}, dt.datetime(2027, 1, 28, 14, 15))[0])
@@ -162,7 +162,7 @@ class LichViec(unittest.TestCase):
 class GiaCu(unittest.TestCase):
     """Lỗi nguy hiểm nhất: báo 'không phải làm gì' dựa trên giá hôm qua."""
     LUC = dt.datetime(2027, 1, 12, 14, 15)
-    DS = CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000)]
+    DS = CO_DINH + [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2400, 20000)]
 
     def chay(self, ngay, gio, gia_pvt=20500, tay=None):
         song = {m: dict(gia=g, ngay=ngay, luc=gio, nguon="VNDirect") for m, g in dict(FPT=47000, VNM=60000, SAB=48000, MWG=75000, GAS=67000, PVT=gia_pvt).items()}

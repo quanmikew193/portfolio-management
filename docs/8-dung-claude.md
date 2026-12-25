@@ -56,7 +56,7 @@ Muốn vào thẳng một việc:
 
 | Đừng hỏi | Hãy hỏi | Vì sao |
 |---|---|---|
-| "FPT có nên mua không?" | "Đưa ba lý do mạnh nhất để KHÔNG mua FPT ngày 7/1, mỗi lý do kèm số và nguồn" | Hỏi có/không thì AI thường chiều theo ý người hỏi |
+| "FPT có nên mua không?" | "Đưa ba lý do mạnh nhất để KHÔNG mua FPT ngày 6/1, mỗi lý do kèm số và nguồn" | Hỏi có/không thì AI thường chiều theo ý người hỏi |
 | "Phân tích VJC" | "Doanh thu quý 4 của VJC phụ thuộc vào ba biến nào? Biến nào đã có số tháng 11?" | Câu hỏi hẹp cho câu trả lời kiểm tra được |
 | "Dự báo lãi quý 4" | "Đây là cách của mình: … Tìm chỗ yếu nhất trong cách tính này" | Bạn làm trước, Claude soi sau thì bạn mới giỏi lên |
 | "Tin này tốt hay xấu?" | "Tin này đã nằm trong giá chưa? So giá 20 phiên trước và 3 phiên sau tin" | Giá chạy trước tin |

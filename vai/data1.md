@@ -11,7 +11,7 @@
 | Thứ Bảy 26/12, 12:00 | So giá 12 mã trong repo với bảng giá, ghi `ket-qua/kiem-tra-gia.md` | `/data1` |
 | Chủ nhật 27/12, 16:00 | Mục C của 7 hồ sơ cố định | `/data1` |
 | Mỗi phiên 15:30 | Chốt ngày, dán tin KẾT QUẢ | `/chot-ngay` |
-| Thứ Ba 29/12, 5/1, 12/1, 20:00 | Mục C của hồ sơ active: số và **một câu nhận xét** | `/data1` |
+| Thứ Ba 29/12, 20:00; 5/1 và 12/1, 18:00 | Mục C của hồ sơ active: số và **một câu nhận xét** | `/data1` |
 | Thứ Tư 30/12, 20:00 | Khóa Rf và phần bù rủi ro, Quân duyệt | `/data1` |
 | Thứ Sáu 17:00 | Đối chiếu sổ lệnh với tài khoản game | `/data1` |
 | 29–31/1 | Khóa Excel | `/data1` |

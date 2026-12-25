@@ -30,20 +30,20 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-01-03,20:00,Linh,"Viết phản biện cho bài AI, gắn một khung lý thuyết của môn",bang-chung/ai/*.md#B|1,/ghi-ai,1. Nhịp 1
 2027-01-04,20:00,Linh,4 hồ sơ nhịp 2 từ bộ lọc ngược số đông (ít nhất 3),ho-so/nhip-2/*.md#A|3,/ho-so,2. Nhịp 2
 2027-01-04,21:00,Quân,"Soát 8 mục từng hồ sơ, bài thiếu trả lại",,/pm,2. Nhịp 2
-2027-01-05,20:00,Huy,"Phản biện các hồ sơ nhịp 2: ai đang bán, bao giờ bán xong",ho-so/nhip-2/*.md#B|3,/phan-bien,2. Nhịp 2
-2027-01-05,20:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 2,ho-so/nhip-2/*.md#C|3,/data1,2. Nhịp 2
-2027-01-06,20:30,Tất cả,Họp chốt 2 mã nhịp 2,hop/2027-01-06-bien-ban.md,/hop,2. Nhịp 2
-2027-01-07,09:15,Huy,Mua 2 mã nhịp 2,data/lenh.csv|8,/lenh,2. Nhịp 2
-2027-01-07,15:30,Phương,Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi,,/rui-ro,2. Nhịp 2
+2027-01-05,18:00,Huy,"Phản biện các hồ sơ nhịp 2: ai đang bán, bao giờ bán xong",ho-so/nhip-2/*.md#B|3,/phan-bien,2. Nhịp 2
+2027-01-05,18:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 2,ho-so/nhip-2/*.md#C|3,/data1,2. Nhịp 2
+2027-01-05,20:30,Tất cả,Họp chốt 2 mã nhịp 2,hop/2027-01-05-bien-ban.md,/hop,2. Nhịp 2
+2027-01-06,09:15,Huy,Mua 2 mã nhịp 2,data/lenh.csv|8,/lenh,2. Nhịp 2
+2027-01-06,15:30,Phương,Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi,,/rui-ro,2. Nhịp 2
 2027-01-08,17:00,Hưng,Đối chiếu sổ lệnh và tiền mặt với tài khoản game,ket-qua/doi-chieu-tuan-2.md,/data1,2. Nhịp 2
 2027-01-08,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 2,data/khau-vi.csv|15,/khau-vi,2. Nhịp 2
 2027-01-08,20:00,Quân,Cập nhật bảng đóng góp tuần 2,data/dong-gop.csv|10,/pm,2. Nhịp 2
 2027-01-11,20:00,Linh,"4 hồ sơ nhịp 3 (ít nhất 3), CTG chỉ khi đủ hai điều kiện",ho-so/nhip-3/*.md#A|3,/ho-so,3. Nhịp 3
 2027-01-11,21:00,Quân,"Soát 8 mục từng hồ sơ, bài thiếu trả lại",,/pm,3. Nhịp 3
-2027-01-12,20:00,Huy,Phản biện các hồ sơ nhịp 3,ho-so/nhip-3/*.md#B|3,/phan-bien,3. Nhịp 3
-2027-01-12,20:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 3,ho-so/nhip-3/*.md#C|3,/data1,3. Nhịp 3
-2027-01-13,20:30,Tất cả,Họp chốt 2 mã nhịp 3 và cách bán nhịp 1,hop/2027-01-13-bien-ban.md,/hop,3. Nhịp 3
-2027-01-14,09:15,Huy,Mua 2 mã nhịp 3,data/lenh.csv|10,/lenh,3. Nhịp 3
+2027-01-12,18:00,Huy,Phản biện các hồ sơ nhịp 3,ho-so/nhip-3/*.md#B|3,/phan-bien,3. Nhịp 3
+2027-01-12,18:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 3,ho-so/nhip-3/*.md#C|3,/data1,3. Nhịp 3
+2027-01-12,20:30,Tất cả,Họp chốt 2 mã nhịp 3 và cách bán nhịp 1,hop/2027-01-12-bien-ban.md,/hop,3. Nhịp 3
+2027-01-13,09:15,Huy,Mua 2 mã nhịp 3,data/lenh.csv|10,/lenh,3. Nhịp 3
 2027-01-15,14:30,Huy,Bán hết nhịp 1,,/lenh,3. Nhịp 3
 2027-01-15,17:00,Hưng,Đối chiếu sổ lệnh và tiền mặt với tài khoản game,ket-qua/doi-chieu-tuan-3.md,/data1,3. Nhịp 3
 2027-01-15,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 3,data/khau-vi.csv|20,/khau-vi,3. Nhịp 3

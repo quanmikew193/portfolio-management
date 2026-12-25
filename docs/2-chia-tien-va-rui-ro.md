@@ -69,10 +69,10 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 
 **Máy báo "GIÁ CŨ"?** Nghĩa là không lấy được giá của phiên hôm nay. Phương mở bảng điện, đọc giá các mã đó và chạy lại. Không bao giờ hiểu "không lấy được giá" thành "không phải làm gì".
 
-Không ai được họp lại để xem có nên cắt không. Muốn đổi luật thì đổi ở cuộc họp thứ Tư, cho các lệnh **sau** đó.
+Không ai được họp lại để xem có nên cắt không. Muốn đổi luật thì đổi ở cuộc họp gần nhất, cho các lệnh **sau** đó.
 
 **Các tình huống khó**
-- **Chưa bán được** (mới mua, chưa đủ ngày): ghi "chờ cắt", bán ngay phiên đầu tiên được phép. Vì thế nhóm mua vào thứ Năm: tới thứ Hai tuần sau (nhịp 1 là thứ Ba, do nghỉ 1/1) đã có thể bán.
+- **Chưa bán được** (mới mua, chưa đủ ngày): ghi "chờ cắt", bán ngay phiên đầu tiên được phép. Nhịp 2 và 3 mua thứ Tư nên chiều thứ Sáu đã bán được, không kẹt qua cuối tuần. Nhịp 1 mua 31/12, do nghỉ 1/1 nên chiều thứ Ba 5/1 mới bán được.
 - **Nằm sàn, không ai mua:** đặt sẵn lệnh giá sàn từ đầu phiên sau, mỗi phiên một lần cho tới khi khớp.
 - **Rơi qua −7% rồi hồi lên trên trước 14:15:** không cắt. Nhóm chỉ xét một lần mỗi ngày để không bị nhiễu trong phiên.
 - **Tin xấu làm sai luận điểm (mục A7) khi giá mới −3%:** vẫn bán. Điểm cắt là mức tối đa, không phải điều kiện bắt buộc phải chờ.
@@ -119,4 +119,4 @@ Nếu tháng tệ nhất của rổ vượt 11,5% (gần như chắc chắn, vì
 
 ## 2.10 Muốn đổi một con số trong luật
 
-Nêu ở cuộc họp thứ Tư, có lý do và số liệu. Quân chốt, sửa `luat.toml`, ghi vào `data/quyet-dinh.csv`. Không ai đổi luật trong phiên, và không đổi cho mã đang lỗ. Mỗi lần đổi là một đoạn cho phần khẩu vị rủi ro (14 điểm).
+Nêu ở cuộc họp gần nhất, có lý do và số liệu. Quân chốt, sửa `luat.toml`, ghi vào `data/quyet-dinh.csv`. Không ai đổi luật trong phiên, và không đổi cho mã đang lỗ. Mỗi lần đổi là một đoạn cho phần khẩu vị rủi ro (14 điểm).

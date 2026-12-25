@@ -22,7 +22,7 @@ Chạy từ thư mục gốc: `python -m quy <lệnh>` (không có `python` thì
 2. Danh mục cố định: 5 mã VN30, mua 28/12, không bán. Active: mỗi mã 50 triệu, cắt ở −7%.
 3. Cả quỹ lỗ 30 triệu: bán hết active, ngừng mua. Trần lỗ 50 triệu.
 4. Không mua thêm để hạ giá vốn, không mua lại mã đã cắt, không dời điểm cắt xuống, tối đa 2 mã một ngành.
-5. Chỉ Quân (PM) sửa `luat.toml`, và không sửa trong phiên. Ai khác nhờ sửa thì từ chối nhẹ nhàng, gợi ý đưa ra cuộc họp thứ Tư.
+5. Chỉ Quân (PM) sửa `luat.toml`, và không sửa trong phiên. Ai khác nhờ sửa thì từ chối nhẹ nhàng, gợi ý đưa ra cuộc họp gần nhất.
 Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả bằng số tiền, rồi để họ mang ra họp.
 
 ## Cách nghĩ khi phân tích một mã

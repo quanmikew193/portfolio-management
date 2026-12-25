@@ -34,13 +34,13 @@ Mua công ty lớn đang bị bán rẻ vì cả thị trường sợ. Chia ba n
 | | Cố định | Nhịp 1 | Nhịp 2 | Nhịp 3 |
 |---|---|---|---|---|
 | **Tiền** | 200 triệu | 100 triệu | 100 triệu | 100 triệu |
-| **Mua** | 28/12, 5 mã VN30 | 31/12, 2 mã | 7/1, 2 mã | 14/1, 2 mã |
+| **Mua** | 28/12, 5 mã VN30 | 31/12, 2 mã | 6/1, 2 mã | 13/1, 2 mã |
 | **Kiểu mã** | Rẻ, chắc, ít biến động | Đi lại, ăn uống đang khỏe hơn VN-Index | Mã lớn bị bán quá tay, có sự kiện có ngày | Như nhịp 2 |
 | **Bán** | Không được bán | Muộn nhất 15/1 | Muộn nhất 28/1 | Muộn nhất 28/1 |
 
 - **Không** ngân hàng, bất động sản. Không mua thêm để hạ giá vốn. Tối đa 2 mã một ngành.
 - **Không có mã đạt thì giữ tiền mặt.** Mã nào cũng phải có lý do, có người kiểm tra lại và được cả nhóm chốt.
-- Mọi con số nằm trong [luat.toml](luat.toml). Chỉ đổi ở cuộc họp thứ Tư.
+- Mọi con số nằm trong [luat.toml](luat.toml). Chỉ đổi ở cuộc họp của nhóm.
 
 Vì sao như vậy: [1. Chiến lược](docs/1-chien-luoc.md) · [2. Chia tiền và rủi ro](docs/2-chia-tien-va-rui-ro.md)
 
@@ -57,9 +57,9 @@ flowchart LR
   A["Lọc<br/>400 mã còn 10"] --> B["A. Hồ sơ<br/>Linh"]
   B --> C["B. Phản biện<br/>Huy"]
   B --> D["C. Số liệu<br/>Hưng, Phương"]
-  C --> E{"D. Họp thứ Tư<br/>Quân quyết"}
+  C --> E{"D. Họp chốt<br/>Quân quyết"}
   D --> E
-  E -->|mua| F["Lệnh thứ Năm<br/>Huy"]
+  E -->|mua| F["Lệnh sáng hôm sau<br/>Huy"]
   E -->|bỏ| G["Tiền mặt"]
   F --> H["14:15 mỗi phiên<br/>Phương canh"]
 ```

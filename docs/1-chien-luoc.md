@@ -88,13 +88,15 @@ Sách giáo khoa giả định giá phản ánh thông tin và nhà đầu tư l
 | | Cố định | Nhịp 1: Sóng Tết | Nhịp 2: Ngược số đông | Nhịp 3: Ngược số đông |
 |---|---|---|---|---|
 | Tiền | 200 triệu | 100 triệu | 100 triệu | 100 triệu |
-| Ngày mua | Thứ Hai 28/12 | Thứ Năm 31/12 | Thứ Năm 7/1 | Thứ Năm 14/1 |
+| Ngày mua | Thứ Hai 28/12 | Thứ Năm 31/12 | Thứ Tư 6/1 | Thứ Tư 13/1 |
 | Mua gì | 5 mã VN30: rẻ, lãi không giảm, nợ thấp, ít biến động; 2–3 mã có chuyện Tết | 2 mã đi lại hoặc ăn uống **đang khỏe hơn VN-Index** | 2 mã lớn bị bán quá tay, quý 4 dự báo tốt | 2 mã tương tự, hoặc CTG nếu đủ điều kiện |
 | Bán | Không được bán | Muộn nhất thứ Sáu 15/1 | Khi tin ra, chạm giá bán, hoặc chạm điểm cắt; muộn nhất 28/1 | Như nhịp 2 |
-| Vì sao lúc đó | Đề bắt buộc | Phiên cuối năm; nhóm đi lại và ăn uống giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần | Đủ thời gian viết hồ sơ sau kỳ nghỉ, còn 15 phiên để giá phản ứng | Ước lãi cả năm bắt đầu ra nhiều; vẫn còn 10 phiên |
+| Vì sao lúc đó | Đề bắt buộc | Phiên cuối năm; nhóm đi lại và ăn uống giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần | Đủ thời gian viết hồ sơ sau kỳ nghỉ, còn 16 phiên để giá phản ứng | Ước lãi cả năm bắt đầu ra nhiều; vẫn còn 11 phiên |
 | Bỏ nhịp này khi | Không bỏ được | Không có mã nào vừa khỏe hơn VN-Index vừa có lý do riêng | VN-Index hồi lên, còn cách đỉnh dưới 15%; hoặc không hồ sơ nào đủ 8 mục | Đã chạm mốc dừng; hoặc không hồ sơ nào đạt |
 
 **Không có mã đạt thì giữ tiền**, bỏ nhịp đó.
+
+**Vì sao nhịp 2 và 3 mua thứ Tư.** Mua xong phải chờ hai phiên mới bán được. Mua thứ Tư thì chiều thứ Sáu đã bán được. Mua thứ Năm thì phải chờ tới chiều thứ Hai, cuối tuần có tin xấu cũng không làm gì được. Đo trên giá cũ, mua thứ Năm hay lỗ từ 7% trước khi kịp bán gần gấp đôi mua thứ Tư ([bằng chứng](10-bang-chung.md), mục 10.4). Nhịp 1 giữ 31/12 vì mua sớm hơn một ngày cũng vẫn vướng kỳ nghỉ 1/1.
 
 > ⚠️ **Hai luật chạm nhau:** mỗi ngành tối đa 2 mã, tính cả cố định lẫn active. Nếu phần cố định đã có 2 mã thực phẩm và đồ uống (ví dụ hai trong số SAB, VNM, MSN, MCH) thì nhịp 1 chỉ còn được mua mã đi lại. Chọn 5 mã cố định là đã chọn một phần của nhịp 1.
 
@@ -119,7 +121,7 @@ VCB và BID đang rẻ nhất 3 năm tính theo P/B mà giá vẫn giảm, vì c
 Nhóm hiểu là người muốn bán CTG phần lớn đã bán, và đang có người mua vào. Nhưng đáy chưa chắc đã xong: ngày 24/12 CTG vừa xuống 27.800, thấp hơn đáy tháng 7. Vì vậy CTG chỉ được xét ở nhịp 3, khi **đủ cả hai**:
 
 1. Lợi nhuận sơ bộ 2026 tăng từ khoảng 20% trở lên (năm ngoái công bố ngày 9/1).
-2. Giá không yếu hơn VN-Index trong 20 phiên trước 14/1.
+2. Giá không yếu hơn VN-Index trong 20 phiên trước 13/1.
 
 Phía thuận: [nợ xấu 1,2%, dự phòng bằng 160% nợ xấu](https://vnbusiness.vn/vietinbank-tiep-tuc-phat-hanh-trai-phieu-du-kien-rot-them-4000-ty-dong-vao-bat-dong-san.html). Phía nghịch: [nợ nhóm 2 tăng 17,9%](https://elibook.vn/?p=124398) và [một công ty chứng khoán dự báo lãi trước thuế quý 4 giảm 6%](https://24hmoney.vn/posts/-c55a2867659.html). Thiếu một điều kiện thì không đưa ra họp.
 
@@ -131,7 +133,7 @@ Vì vậy "bán khi tin ra" phải hiểu là **tin ra sớm hơn báo cáo**: �
 
 Ba việc phải làm khác đi:
 - Hồ sơ nhịp 2 và 3 phải ghi **ngày** của sự kiện sớm, lấy từ lịch công bố tháng 1 năm ngoái của chính công ty (`/ho-so` tự lấy).
-- Có mã ra tin **trước** 7/1. Khi đó phải chọn: bỏ mã, hay mua sau tin và chấp nhận mất phần đầu.
+- Có mã ra tin **trước** 6/1. Khi đó phải chọn: bỏ mã, hay mua sau tin và chấp nhận mất phần đầu.
 - Mã nào chỉ trông vào báo cáo quý 4 cuối tháng 1 thì **loại**, dù rẻ tới đâu.
 
 ## 1.8 Điều gì làm chiến lược này sai

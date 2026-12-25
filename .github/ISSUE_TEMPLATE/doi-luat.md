@@ -1,6 +1,6 @@
 ---
 name: Đề nghị đổi luật
-about: Nêu ở đây, bàn ở cuộc họp thứ Tư. Không đổi trong phiên.
+about: Nêu ở đây, bàn ở cuộc họp gần nhất. Không đổi trong phiên.
 title: "Đổi luật: "
 labels: doi-luat
 ---

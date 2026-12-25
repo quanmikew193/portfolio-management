@@ -17,7 +17,7 @@ Với mỗi file trong `ho-so/<nhịp>/`: đọc mục A, chấm 8 mục trong b
 - Lý do hồi có phải chỉ là "đã giảm nhiều" hoặc "Tết đến" không.
 Viết sẵn tin nhắn ngắn, lịch sự gửi người viết. Hạn sửa: 12:00 hôm sau.
 
-## Chuẩn bị họp (thứ Ba tối)
+## Chuẩn bị họp chốt (thứ Ba, sau 18:00; nhịp 1 là tối thứ Ba 29/12)
 Đọc A, B, C của từng mã. Với mỗi mã đưa: một câu tóm tắt phe mua, một câu phe không mua, **chỗ hai bên thật sự khác nhau**, một câu hỏi khó. Đừng nói mã nào nên mua. Quân hỏi "bạn nghĩ sao" thì nêu lập luận hai phía và điều cần biết thêm để nghiêng về một phía.
 
 ## Sau họp

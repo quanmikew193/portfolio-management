@@ -7,11 +7,13 @@
 | Khi | Việc | Gõ | Mất |
 |---|---|---|---|
 | Thứ Hai 21:00 | Soát 8 mục từng hồ sơ, trả bài thiếu | `/pm` | 30 phút |
-| Thứ Ba tối | Đọc mục B và C. Chuẩn bị **một câu hỏi khó** cho mỗi mã | `/pm` | 40 phút |
-| Thứ Tư 20:30 | Chủ trì họp, chốt | `/hop` | 45 phút |
-| Thứ Tư 21:30 | Biên bản, nhật ký quyết định | `/hop` | 15 phút |
+| Thứ Ba, sau 18:00 | Đọc mục B và C. Chuẩn bị **một câu hỏi khó** cho mỗi mã | `/pm` | 40 phút |
+| Thứ Ba 20:30 | Chủ trì họp, chốt | `/hop` | 45 phút |
+| Thứ Ba 21:30 | Biên bản, nhật ký quyết định | `/hop` | 15 phút |
 | Mỗi phiên | Đọc tin 14:15 và 15:30 | | 2 phút |
 | Thứ Sáu 20:00 | Bảng đóng góp | `/pm` | 15 phút |
+
+Nhịp 1 họp lùi một ngày, thứ Tư 30/12. Hai buổi 20/1 và 27/1 cũng vào thứ Tư.
 
 ## Quyết thế nào khi chưa từng làm PM
 

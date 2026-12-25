@@ -38,6 +38,8 @@ Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp v
 | 33.467 lần mua ở điều kiện của nhóm, cắt khi đóng cửa dưới −7% | 38% bị chạm trong 21 phiên; giá bán trung bình −9,0%; 5% tệ nhất −12,5% |
 | 5% kịch bản xấu nhất của một mã bị bán quá tay | Không cắt: −19,5%. Có cắt: −11,2% |
 | Cả kế hoạch, mã bốc thăm, thị trường yếu từ 2018: có lúc lỗ quá 50 triệu | Không cắt lỗ: 7,9% số lần. Có cắt và có mốc dừng: 1,6% tới 3%, tùy cách thử. Tệ nhất −86 triệu |
+| 34 mã lớn, 2017 tới 12/2026: mua giá mở cửa, tới cuối phiên đầu tiên được bán (T+2) đã lỗ từ 7% | Mua thứ Ba 2,8% số lần, thứ Tư 3,1%, thứ Năm 5,8%. Lúc thị trường yếu: 4,0%, 4,3% và 8,6%. Phần lớn các tuần thứ Năm vẫn bình thường; khác biệt nằm ở những thứ Hai giảm mạnh |
+| Cũng 34 mã đó, giữ tối đa 15 phiên, cắt −7%, trừ phí | Trung bình mua thứ Tư +0,3%, thứ Năm −0,1%. Lúc thị trường yếu: +1,1% và −0,1% |
 | Tháng 3/2020 | Một rổ VN30 kiểu của nhóm mất khoảng 27% trong một tháng |
 
 ## 10.5 Chạm giá bán trước hay chạm điểm cắt trước

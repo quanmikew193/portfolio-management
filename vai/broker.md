@@ -11,8 +11,8 @@
 | Chủ nhật 27/12, 16:00 | Phản biện 7 hồ sơ cố định | `/phan-bien` |
 | Thứ Hai 28/12, 9:15–14:30 | Mua 5 mã cố định | `/lenh` |
 | Thứ Hai 28/12, 20:00 | 4 hồ sơ nhịp 1 | `/loc tet`, `/ho-so` |
-| Thứ Ba 5/1 và 12/1, 20:00 | Phản biện hồ sơ nhịp 2, 3 | `/phan-bien` |
-| 31/12, 7/1, 14/1 | Đặt lệnh mua | `/lenh` |
+| Thứ Ba 5/1 và 12/1, 18:00 | Phản biện hồ sơ nhịp 2, 3 | `/phan-bien` |
+| 31/12, 6/1, 13/1 | Đặt lệnh mua | `/lenh` |
 | 15/1 và 28/1 | Bán hết nhịp 1; bán hết active | `/lenh` |
 | Mỗi phiên 8:45 và 15:00 | Tin sáng; chụp màn hình | `/broker` |
 
