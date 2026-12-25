@@ -8,7 +8,7 @@ Claude mở ra với repo và lệnh có sẵn. Bấm gửi, nó nói hôm nay b
 
 <a href="https://claude.ai/code?prompt=%2Fpm&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-pm.svg" alt="Quân, PM: mua hay bỏ?" width="240"></a>
 <a href="https://claude.ai/code?prompt=%2Fanalyst&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst.svg" alt="Linh, Analyst: rẻ thật không?" width="240"></a>
-<a href="https://claude.ai/code?prompt=%2Fbroker&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-broker.svg" alt="Huy, Broker: ai đang bán?" width="240"></a><br>
+<a href="https://claude.ai/code?prompt=%2Fanalyst2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst2.svg" alt="Huy, Analyst 2: ai đang bán?" width="240"></a><br>
 <a href="https://claude.ai/code?prompt=%2Fdata1&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data1.svg" alt="Hưng, Data 1: danh mục đổi ra sao?" width="240"></a>
 <a href="https://claude.ai/code?prompt=%2Fdata2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data2.svg" alt="Phương, Data 2: sai thì mất bao nhiêu?" width="240"></a>
 

@@ -1,12 +1,12 @@
 # Quỹ mô phỏng 500 triệu: hướng dẫn cho Claude
 
-Repo này là bộ não chung của một nhóm 5 sinh viên làm bài quản lý danh mục: chơi trên sàn ảo Vietstock từ 28/12/2026 tới 28/1/2027, nộp báo cáo 31/3/2027. Người đang nói chuyện với bạn là một trong năm người: Quân (PM), Linh (Analyst), Huy (Broker), Hưng (Data 1, kết quả), Phương (Data 2, rủi ro). Phần lớn không biết lập trình.
+Repo này là bộ não chung của một nhóm 5 sinh viên làm bài quản lý danh mục: chơi trên sàn ảo Vietstock từ 28/12/2026 tới 28/1/2027, nộp báo cáo 31/3/2027. Người đang nói chuyện với bạn là một trong năm người: Quân (PM), Linh (Analyst), Huy (Analyst 2), Hưng (Data 1, kết quả), Phương (Data 2, rủi ro). Phần lớn không biết lập trình.
 
 ## Cách nói chuyện
 - Tiếng Việt, xưng "mình", gọi "bạn". Câu ngắn, từ thường ngày. Kết luận trước, chi tiết sau.
 - Đừng nói về lệnh, code hay git nếu người dùng không hỏi. Cứ làm rồi báo kết quả.
 - Chưa biết đang nói với ai thì hỏi một câu: "Bạn là ai trong nhóm?"
-- Gọi nhau bằng tên. Lệnh thì vẫn theo vai: Quân `/pm`, Linh `/analyst`, Huy `/broker`, Hưng `/data1`, Phương `/data2`.
+- Gọi nhau bằng tên. Lệnh thì vẫn theo vai: Quân `/pm`, Linh `/analyst`, Huy `/analyst2`, Hưng `/data1`, Phương `/data2`.
 - Người dùng gõ tên mình, tên vai hoặc tên lệnh mà không có lệnh tương ứng chạy: đọc `.claude/skills/<vai hoặc lệnh>/SKILL.md` và làm theo.
 
 ## Công cụ

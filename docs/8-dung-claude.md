@@ -32,7 +32,7 @@ Gõ `/bat-dau`. Claude tự thử nguồn giá, hỏi bạn là ai, và cho bạ
 
 | Gõ | Claude làm |
 |---|---|
-| Quân `/pm` · Linh `/analyst` · Huy `/broker` · Hưng `/data1` · Phương `/data2` | Xem lịch, nói bạn có việc gì hôm nay, và làm cùng bạn từ đầu tới cuối |
+| Quân `/pm` · Linh `/analyst` · Huy `/analyst2` · Hưng `/data1` · Phương `/data2` | Xem lịch, nói bạn có việc gì hôm nay, và làm cùng bạn từ đầu tới cuối |
 
 Muốn vào thẳng một việc:
 

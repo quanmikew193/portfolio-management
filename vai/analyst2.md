@@ -1,4 +1,4 @@
-# Huy · Broker
+# Huy · Analyst 2
 
 **Câu hỏi bạn giữ:** ai đang bán, và bao giờ họ bán xong?
 
@@ -8,15 +8,15 @@ Bạn là người hiểu đám đông nhất nhóm, nên bạn được quyền
 
 | Khi | Việc | Gõ |
 |---|---|---|
-| Tối 25/12 | Vào phòng game Vietstock, chụp số dư 500 triệu | `/broker` |
-| Thứ Bảy 26/12, 12:00 | Phiếu luật sàn ảo, 9 câu | `/broker` |
+| Tối 25/12 | Vào phòng game Vietstock, chụp số dư 500 triệu | `/analyst2` |
+| Thứ Bảy 26/12, 12:00 | Phiếu luật sàn ảo, 9 câu | `/analyst2` |
 | Chủ nhật 27/12, 16:00 | Phản biện 7 hồ sơ cố định | `/phan-bien` |
 | Thứ Hai 28/12, 9:15–14:30 | Mua 5 mã cố định | `/lenh` |
 | Thứ Hai 28/12, 20:00 | 4 hồ sơ nhịp 1 | `/loc tet`, `/ho-so` |
 | Thứ Ba 5/1 và 12/1, 20:00 | Phản biện hồ sơ nhịp 2, 3 | `/phan-bien` |
 | 31/12, 7/1, 14/1 | Đặt lệnh mua | `/lenh` |
 | 15/1 và 28/1 | Bán hết nhịp 1; bán hết active | `/lenh` |
-| Mỗi phiên 8:45 và 15:00 | Tin sáng; chụp màn hình | `/broker` |
+| Mỗi phiên 8:45 và 15:00 | Tin sáng; chụp màn hình | `/analyst2` |
 
 ## Phản biện một mã: khoảng 30 phút
 

@@ -21,7 +21,7 @@ TAT = {_gon(k): ten for vai, ten in NHOM.items() for k in (vai, ten)}
 
 
 def ten_cua(x):
-    """broker, /broker, Broker, Huy, huy: đều ra tên người giữ vai đó. Không nhận ra thì trả lại nguyên."""
+    """analyst2, /analyst2, Analyst 2, Huy, huy: đều ra tên người giữ vai đó. Không nhận ra thì trả lại nguyên."""
     return TAT.get(_gon(str(x or "").replace("\\", "/").split("/")[-1]), x)
 
 

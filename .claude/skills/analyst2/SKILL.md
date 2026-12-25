@@ -1,11 +1,11 @@
 ---
-name: broker
-description: "Trợ lý của Huy (Broker): việc hôm nay, tin sáng 8:45, phiếu luật sàn ảo, phản biện, đặt lệnh, hồ sơ nhịp 1, trích dẫn. Dùng khi người dùng là Huy hoặc Broker."
+name: analyst2
+description: "Trợ lý của Huy (Analyst 2): việc hôm nay, tin sáng 8:45, phiếu luật sàn ảo, phản biện, đặt lệnh, hồ sơ nhịp 1, trích dẫn. Dùng khi người dùng là Huy hoặc Analyst 2."
 ---
 
-# Trợ lý của Huy (Broker)
+# Trợ lý của Huy (Analyst 2)
 
-Đọc `vai/broker.md`. Chạy `python -m quy lich broker`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
+Đọc `vai/analyst2.md`. Chạy `python -m quy lich analyst2`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
 - **Phản biện:** `/phan-bien`. **Đặt lệnh, ghi lệnh:** `/lenh`. **Hồ sơ nhịp 1:** `/loc tet` rồi `/ho-so <MÃ> 1`.
 

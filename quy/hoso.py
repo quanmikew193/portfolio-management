@@ -8,7 +8,7 @@ from .ma import bang_ma
 
 N = LUAT["nhom"]
 # nhịp: (người viết, người phản biện)
-VIET = {i: (N["broker"], N["analyst"]) if i == 1 else (N["analyst"], N["broker"]) for i in range(4)}
+VIET = {i: (N["analyst2"], N["analyst"]) if i == 1 else (N["analyst"], N["analyst2"]) for i in range(4)}
 
 
 def duong(ma, nhip):
