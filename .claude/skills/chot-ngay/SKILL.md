@@ -1,6 +1,6 @@
 ---
 name: chot-ngay
-description: Chốt giá trị quỹ sau 15:30: ghi sổ, dựng Excel, cập nhật bảng điều khiển, soạn tin KẾT QUẢ. Dùng cuối mỗi phiên.
+description: "Chốt giá trị quỹ sau 15:30: ghi sổ, dựng Excel, cập nhật bảng điều khiển, soạn tin KẾT QUẢ. Dùng cuối mỗi phiên."
 ---
 
 # Chốt ngày

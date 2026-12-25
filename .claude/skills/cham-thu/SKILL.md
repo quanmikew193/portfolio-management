@@ -1,6 +1,6 @@
 ---
 name: cham-thu
-description: Chấm thử một phần hoặc cả báo cáo theo đúng thang điểm của thầy, chỉ ra ba chỗ đáng sửa nhất. Dùng khi soát chéo hoặc trước khi nộp.
+description: "Chấm thử một phần hoặc cả báo cáo theo đúng thang điểm của thầy, chỉ ra ba chỗ đáng sửa nhất. Dùng khi soát chéo hoặc trước khi nộp."
 argument-hint: "đường dẫn file"
 ---
 

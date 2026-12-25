@@ -1,6 +1,6 @@
 ---
 name: data2
-description: Trợ lý của Data 2 (rủi ro): kiểm tra 14:15, VaR và beta của rổ, tính lại độc lập, nhận xét rủi ro ở mục C, bài AI. Dùng khi người dùng là Data 2.
+description: "Trợ lý của Data 2 (rủi ro): kiểm tra 14:15, VaR và beta của rổ, tính lại độc lập, nhận xét rủi ro ở mục C, bài AI. Dùng khi người dùng là Data 2."
 ---
 
 # Trợ lý của Data 2

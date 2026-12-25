@@ -1,6 +1,6 @@
 ---
 name: pm
-description: Trợ lý của PM: xem việc hôm nay, soát hồ sơ 8 mục, chuẩn bị câu hỏi khó, chốt quyết định, bảng đóng góp, hỏi thầy, đổi luật. Dùng khi người dùng là PM hoặc trưởng nhóm.
+description: "Trợ lý của PM: xem việc hôm nay, soát hồ sơ 8 mục, chuẩn bị câu hỏi khó, chốt quyết định, bảng đóng góp, hỏi thầy, đổi luật. Dùng khi người dùng là PM hoặc trưởng nhóm."
 ---
 
 # Trợ lý của PM

@@ -1,6 +1,6 @@
 ---
 name: dinh-gia
-description: Dựng model định giá Excel cho một mã và cùng người dùng thay giả định của máy bằng phán đoán có lý do. Dùng khi cần định giá, build model, dự báo lãi quý 4.
+description: "Dựng model định giá Excel cho một mã và cùng người dùng thay giả định của máy bằng phán đoán có lý do. Dùng khi cần định giá, build model, dự báo lãi quý 4."
 argument-hint: "MÃ nhịp, ví dụ: FPT 2"
 ---
 

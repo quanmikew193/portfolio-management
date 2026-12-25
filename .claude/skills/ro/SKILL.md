@@ -1,6 +1,6 @@
 ---
 name: ro
-description: Thử một rổ cố định 5 mã: beta, CAPM, VaR 99% một ngày, tương quan, tháng tệ nhất, luật của đề. Dùng khi ghép danh mục hoặc tính VaR, beta.
+description: "Thử một rổ cố định 5 mã: beta, CAPM, VaR 99% một ngày, tương quan, tháng tệ nhất, luật của đề. Dùng khi ghép danh mục hoặc tính VaR, beta."
 argument-hint: "FPT=40tr VNM=40tr …"
 ---
 

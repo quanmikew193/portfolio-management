@@ -1,6 +1,6 @@
 ---
 name: broker
-description: Trợ lý của Broker: việc hôm nay, tin sáng 8:45, phiếu luật sàn ảo, phản biện, đặt lệnh, hồ sơ nhịp 1, trích dẫn. Dùng khi người dùng là Broker.
+description: "Trợ lý của Broker: việc hôm nay, tin sáng 8:45, phiếu luật sàn ảo, phản biện, đặt lệnh, hồ sơ nhịp 1, trích dẫn. Dùng khi người dùng là Broker."
 ---
 
 # Trợ lý của Broker

@@ -1,6 +1,6 @@
 ---
 name: ghi-ai
-description: Lưu bằng chứng dùng AI cho phần active và làm bài 13 điểm: hỏi một khía cạnh, kiểm chứng số, phản biện, đánh giá theo khung lý thuyết. Dùng khi cần lưu đoạn chat hoặc làm phần AI tool.
+description: "Lưu bằng chứng dùng AI cho phần active và làm bài 13 điểm: hỏi một khía cạnh, kiểm chứng số, phản biện, đánh giá theo khung lý thuyết. Dùng khi cần lưu đoạn chat hoặc làm phần AI tool."
 argument-hint: "MÃ khía-cạnh"
 ---
 

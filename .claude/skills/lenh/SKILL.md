@@ -1,6 +1,6 @@
 ---
 name: lenh
-description: Trước và sau khi đặt lệnh trên sàn ảo: kiểm tra luật, tính khối lượng, ghi sổ lệnh, soạn tin KHỚP. Dùng khi mua, bán, cắt lỗ, nhận cổ tức.
+description: "Trước và sau khi đặt lệnh trên sàn ảo: kiểm tra luật, tính khối lượng, ghi sổ lệnh, soạn tin KHỚP. Dùng khi mua, bán, cắt lỗ, nhận cổ tức."
 argument-hint: "MUA FPT … hoặc để trống"
 ---
 

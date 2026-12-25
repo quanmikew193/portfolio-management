@@ -1,6 +1,6 @@
 ---
 name: loc
-description: Chạy bộ lọc cổ phiếu và cùng người dùng đi từ danh sách máy ra xuống còn 4 mã đáng viết hồ sơ. Dùng khi cần tìm mã, stock screening.
+description: "Chạy bộ lọc cổ phiếu và cùng người dùng đi từ danh sách máy ra xuống còn 4 mã đáng viết hồ sơ. Dùng khi cần tìm mã, stock screening."
 argument-hint: "co-dinh | tet | nguoc-dong"
 ---
 

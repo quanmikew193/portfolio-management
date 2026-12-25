@@ -1,6 +1,6 @@
 ---
 name: khau-vi
-description: Chấm khẩu vị rủi ro hằng tuần trong 2 phút, dùng cho phần 14 điểm. Dùng vào thứ Sáu hoặc khi người dùng nói muốn liều hơn, cẩn thận hơn.
+description: "Chấm khẩu vị rủi ro hằng tuần trong 2 phút, dùng cho phần 14 điểm. Dùng vào thứ Sáu hoặc khi người dùng nói muốn liều hơn, cẩn thận hơn."
 ---
 
 # Khẩu vị rủi ro, 2 phút

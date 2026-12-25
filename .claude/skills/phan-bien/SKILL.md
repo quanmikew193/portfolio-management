@@ -1,6 +1,6 @@
 ---
 name: phan-bien
-description: Phản biện một mã: kéo dòng tiền, đóng vai phe ngược lại, giúp người dùng viết mục B sắc bén. Dùng khi cần critique, tìm lý do không mua.
+description: "Phản biện một mã: kéo dòng tiền, đóng vai phe ngược lại, giúp người dùng viết mục B sắc bén. Dùng khi cần critique, tìm lý do không mua."
 argument-hint: "MÃ nhịp, ví dụ: FPT 2"
 ---
 

@@ -192,3 +192,18 @@ class GiaCu(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LenhClaude(unittest.TestCase):
+    """Phần đầu file lệnh hỏng thì cả nhóm gõ lệnh không chạy."""
+
+    def test_phan_dau_doc_duoc(self):
+        tep = sorted((GOC / ".claude" / "skills").glob("*/SKILL.md"))
+        self.assertGreaterEqual(len(tep), 20)
+        for p in tep:
+            dau = p.read_text(encoding="utf-8").split("---\n")[1].strip().split("\n")
+            o = dict(x.split(": ", 1) for x in dau)
+            self.assertEqual(o["name"], p.parent.name)
+            for k in ("description", "argument-hint"):
+                if k in o:
+                    self.assertTrue(o[k].startswith('"') and o[k].endswith('"'), f"{p.parent.name}: {k} phải nằm trong ngoặc kép")

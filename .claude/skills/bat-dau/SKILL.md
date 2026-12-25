@@ -1,6 +1,6 @@
 ---
 name: bat-dau
-description: Lần đầu vào repo: kiểm tra máy, nhận vai, hiểu chiến lược trong 5 phút, chấm khẩu vị rủi ro lần đầu. Dùng khi người dùng mới tham gia hoặc nói chưa biết bắt đầu từ đâu.
+description: "Lần đầu vào repo: kiểm tra máy, nhận vai, hiểu chiến lược trong 5 phút, chấm khẩu vị rủi ro lần đầu. Dùng khi người dùng mới tham gia hoặc nói chưa biết bắt đầu từ đâu."
 ---
 
 # Đón thành viên mới

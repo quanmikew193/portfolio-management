@@ -6,11 +6,11 @@ Bộ não chung của nhóm: chiến lược, luật, bộ lọc, model, hồ s�
 
 Claude mở ra với repo và lệnh có sẵn. Bấm gửi, nó nói hôm nay bạn có việc gì và làm cùng bạn.
 
-<a href="https://claude.ai/code?prompt=%2Fpm&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-pm.svg" alt="PM: mua hay bỏ?" width="196"></a>
-<a href="https://claude.ai/code?prompt=%2Fanalyst&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst.svg" alt="Analyst: rẻ thật không?" width="196"></a>
-<a href="https://claude.ai/code?prompt=%2Fbroker&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-broker.svg" alt="Broker: ai đang bán?" width="196"></a>
-<a href="https://claude.ai/code?prompt=%2Fdata1&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data1.svg" alt="Data 1, kết quả: danh mục đổi ra sao?" width="196"></a>
-<a href="https://claude.ai/code?prompt=%2Fdata2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data2.svg" alt="Data 2, rủi ro: sai thì mất bao nhiêu?" width="196"></a>
+<a href="https://claude.ai/code?prompt=%2Fpm&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-pm.svg" alt="PM: mua hay bỏ?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fanalyst&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-analyst.svg" alt="Analyst: rẻ thật không?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fbroker&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-broker.svg" alt="Broker: ai đang bán?" width="240"></a><br>
+<a href="https://claude.ai/code?prompt=%2Fdata1&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data1.svg" alt="Data 1, kết quả: danh mục đổi ra sao?" width="240"></a>
+<a href="https://claude.ai/code?prompt=%2Fdata2&repositories=quanmikew193/quy-500-trieu"><img src="assets/nut-data2.svg" alt="Data 2, rủi ro: sai thì mất bao nhiêu?" width="240"></a>
 
 **Lần đầu vào?** Làm [bốn bước cài đặt](docs/8-dung-claude.md#81-bắt-đầu-trong-10-phút) (khoảng 10 phút, không cần biết lập trình), rồi [gõ `/bat-dau`](https://claude.ai/code?prompt=%2Fbat-dau&repositories=quanmikew193/quy-500-trieu).
 
@@ -66,6 +66,7 @@ Cả bốn mục A, B, C, D nằm trong một file. Xem một [hồ sơ mẫu đ
 | Viết báo cáo | [docs/9](docs/9-bao-cao.md) |
 | Con số này ở đâu ra | [docs/10](docs/10-bang-chung.md) |
 | Hồ sơ từng mã | [ho-so](ho-so/) |
+| Việc của cả nhóm, theo sáu giai đoạn, tích được | [Issues](https://github.com/quanmikew193/quy-500-trieu/issues) |
 | Biên bản, quyết định | [hop](hop/), [data/quyet-dinh.csv](data/quyet-dinh.csv) |
 
 ## Không dùng được lệnh?

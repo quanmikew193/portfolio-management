@@ -1,6 +1,6 @@
 ---
 name: ho-so
-description: Tạo và cùng người dùng viết hồ sơ một mã (mục A, 8 phần) với số liệu thật và nguồn. Dùng khi viết hồ sơ hoặc memo về một cổ phiếu.
+description: "Tạo và cùng người dùng viết hồ sơ một mã (mục A, 8 phần) với số liệu thật và nguồn. Dùng khi viết hồ sơ hoặc memo về một cổ phiếu."
 argument-hint: "MÃ nhịp, ví dụ: FPT 2"
 ---
 

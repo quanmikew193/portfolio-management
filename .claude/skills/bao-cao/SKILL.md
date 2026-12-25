@@ -1,6 +1,6 @@
 ---
 name: bao-cao
-description: Góp ý phần báo cáo của từng người: dàn ý, tìm bằng chứng trong repo, chỉ lỗ hổng. Không viết hộ. Dùng ở giai đoạn viết báo cáo.
+description: "Góp ý phần báo cáo của từng người: dàn ý, tìm bằng chứng trong repo, chỉ lỗ hổng. Không viết hộ. Dùng ở giai đoạn viết báo cáo."
 argument-hint: "phần, ví dụ: rui-ro"
 ---
 

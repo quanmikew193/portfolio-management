@@ -1,6 +1,6 @@
 ---
 name: analyst
-description: Trợ lý của Analyst: việc hôm nay, lọc mã, viết hồ sơ, định giá, phản biện nhịp 1, ghi chú giữ hay bán khi có tin lãi quý 4. Dùng khi người dùng là Analyst.
+description: "Trợ lý của Analyst: việc hôm nay, lọc mã, viết hồ sơ, định giá, phản biện nhịp 1, ghi chú giữ hay bán khi có tin lãi quý 4. Dùng khi người dùng là Analyst."
 ---
 
 # Trợ lý của Analyst

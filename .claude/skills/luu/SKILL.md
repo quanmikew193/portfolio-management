@@ -1,6 +1,6 @@
 ---
 name: luu
-description: Lưu việc vừa làm lên GitHub để cả nhóm thấy. Dùng khi người dùng nói lưu, gửi lên, đẩy lên, hoặc xong một việc.
+description: "Lưu việc vừa làm lên GitHub để cả nhóm thấy. Dùng khi người dùng nói lưu, gửi lên, đẩy lên, hoặc xong một việc."
 ---
 
 # Lưu cho cả nhóm

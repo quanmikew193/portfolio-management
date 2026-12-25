@@ -1,6 +1,6 @@
 ---
 name: rui-ro
-description: Kiểm tra rủi ro lúc 14:15 mỗi phiên: điểm cắt từng mã, cầu dao cả quỹ, hạn bán, và soạn tin RỦI RO. Dùng khi hỏi có phải cắt lỗ không, quỹ lỗ bao nhiêu.
+description: "Kiểm tra rủi ro lúc 14:15 mỗi phiên: điểm cắt từng mã, cầu dao cả quỹ, hạn bán, và soạn tin RỦI RO. Dùng khi hỏi có phải cắt lỗ không, quỹ lỗ bao nhiêu."
 ---
 
 # Kiểm tra 14:15

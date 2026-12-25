@@ -1,6 +1,6 @@
 ---
 name: data1
-description: Trợ lý của Data 1 (kết quả): kiểm tra giá, mục C của hồ sơ, chốt ngày, khóa đầu vào CAPM, đối chiếu tài khoản, khóa Excel. Dùng khi người dùng là Data 1.
+description: "Trợ lý của Data 1 (kết quả): kiểm tra giá, mục C của hồ sơ, chốt ngày, khóa đầu vào CAPM, đối chiếu tài khoản, khóa Excel. Dùng khi người dùng là Data 1."
 ---
 
 # Trợ lý của Data 1

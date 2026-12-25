@@ -1,6 +1,6 @@
 ---
 name: hop
-description: Trước họp: dựng chương trình 45 phút. Trong họp: hỏi đủ 7 câu, giữ giờ. Sau họp: biên bản, quyết định, lệnh. Dùng khi chuẩn bị hoặc ghi cuộc họp nhóm.
+description: "Trước họp: dựng chương trình 45 phút. Trong họp: hỏi đủ 7 câu, giữ giờ. Sau họp: biên bản, quyết định, lệnh. Dùng khi chuẩn bị hoặc ghi cuộc họp nhóm."
 ---
 
 # Họp nhóm
