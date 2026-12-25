@@ -24,12 +24,26 @@ def rui_ro(tay=None, luc=None):
     return chu + ("\n\nĐã dựng model/rui-ro.xlsx." if tao(lenh, kq, luc) else "")
 
 
+def backtest_tuan():
+    """Sáng thứ Bảy: thử lại hai bộ lọc với ngưỡng đang dùng. Không tính vào số lần thử vì không đổi gì."""
+    from .backtest import lam
+    chu = "\n\n---\n\n".join(lam(x, thi=True, ghi=False)[0] for x in ("nguoc-dong", "tet"))
+    t = GOC / "ket-qua" / "backtest-gan-nhat.md"
+    t.write_text(chu + "\n", encoding="utf-8")
+    return "Đã thử lại hai bộ lọc: ket-qua/backtest-gan-nhat.md"
+
+
 def chay(luc=None):
     from .bang import tao as bang
     luc = luc or bay_gio()
     n, gio, ra = luc.date(), f"{luc:%H:%M}", []
     if not (la_phien(n) and LUAT["lich"]["bat_dau"] <= n <= LUAT["lich"]["ket_thuc"]):
         ra.append(f"{ng(n)} không phải phiên giao dịch của nhóm, chỉ cập nhật bảng điều khiển.")
+        if n.weekday() == 5 and gio < "12:00":
+            try:
+                ra.append(backtest_tuan())
+            except (Exception, SystemExit) as e:
+                ra.append(f"Chưa thử lại được bộ lọc: {e}")
     elif gio < "09:20":
         ra.append("Chưa tới giờ giao dịch, chỉ cập nhật bảng điều khiển.")
     elif gio < "15:10":

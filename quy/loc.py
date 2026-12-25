@@ -128,7 +128,7 @@ def loc_nguoc_dong():
         x["nn20"] = sum(v for _, v in (nn.get(m) or [])[-20:]) / 1e9
         x["y"], re_ca_pb = y.get(m) or ("", True)
         x["dat"] = [x["dg"] is not None and x["dg"] < x["dg_giua"] and re_ca_pb, x["g9"] is not None and x["g9"] >= 0,
-                    nganh[m] == CK or x["tien_rong"] is None or x["tien_rong"] > -L["no_rong_toi_da"], x["hang"] <= 30]
+                    nganh[m] == CK or x["tien_rong"] is None or x["tien_rong"] > -L["no_rong_toi_da"], x["hang"] <= L["hang_toi_da"]]
         # quý 4 năm ngoái ra trước ngày bán muộn nhất thì năm nay nhiều khả năng cũng kịp
         x["kip"] = bool(x["q4"]) and x["q4"][5:] < f"{L['han_bao_cao_q4']:%m-%d}"
     xep = sorted(ds, key=lambda m: (-sum(d[m]["dat"]), d[m]["hang"]))
@@ -143,7 +143,7 @@ def loc_nguoc_dong():
                      f"{dau(x['dat'][3])} hạng {x['hang']}", so(x["gtgd"]), (f"{x['q4'][8:]}/{x['q4'][5:7]}" if x["q4"] else "không rõ"),
                      pt(x["p5"]), so(x["nn20"], 0, True), so(x["gia"]), x["y"]])
     kip = [m for m in xep if d[m]["kip"]]
-    yeu = vni["duoi_dinh"] <= -0.15
+    yeu = vni["duoi_dinh"] <= L["thi_truong_yeu"]
     chu = f"""# Lọc ngược số đông (nhịp 2 và 3), giá đóng cửa {dt.date.fromisoformat(ngay):%d/%m/%Y}
 
 VN-Index {so(vni['diem'], 2)}, thấp hơn đỉnh một năm {pt(-vni['duoi_dinh'], 1, False)}. {'Thị trường đang đủ yếu để dùng bộ lọc này (ngưỡng 15%).' if yeu else '**Thị trường chưa giảm đủ 15% so với đỉnh: lợi thế của bộ lọc này biến mất, nên giữ tiền mặt.**'}

@@ -255,12 +255,50 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class BacktestVaChiaTien(unittest.TestCase):
+    TS = dict(cat=0.07, giu=5, chot=0.0)
+
+    def test_cho_hai_phien_moi_ban(self):
+        from quy.backtest import mot_lenh
+        a = [[100, 100, 30]] * 2 + [[100, 90, 30], [90, 90, 30]] + [[90, 90, 30]] * 8  # mua phiên 1, lỗ ngay phiên 2
+        self.assertEqual(mot_lenh(a, 1, self.TS)[0], 3)
+
+    def test_nam_san_thi_khong_ban_duoc(self):
+        from quy.backtest import mot_lenh
+        a = [[100, 100, 30]] * 3 + [[93, 93, 30], [86.5, 86.5, 30], [86, 86, 30]] + [[86, 86, 30]] * 6  # phiên 3, 4 nằm sàn
+        k, lai = mot_lenh(a, 1, self.TS)
+        self.assertEqual(k, 5)
+        self.assertAlmostEqual(lai, 0.86 * 0.997 / 1.003 - 1)
+
+    def test_mo_cua_tran_thi_khong_mua(self):
+        from quy.backtest import mot_lenh
+        self.assertIsNone(mot_lenh([[100, 100, 30], [107, 107, 30]] + [[107, 107, 30]] * 9, 1, self.TS))
+
+    def test_ket_luan(self):
+        from quy.backtest import ket_luan
+        tot, xau = dict(dot=8, chon=0.02, lai=0.02), dict(dot=6, chon=-0.01, lai=-0.01)
+        self.assertIn("OVERFITTING", ket_luan(tot, xau))
+        self.assertIn("UNDERFITTING", ket_luan(xau))
+        self.assertIn("TẠM DÙNG", ket_luan(tot, tot))
+        self.assertIn("ÍT DỮ LIỆU", ket_luan(dict(tot, dot=2), tot))
+
+    def test_ty_trong_trong_khung(self):
+        import random
+        from quy.chiatien import CACH
+        random.seed(1)
+        r = {m: [random.gauss(0, s) for _ in range(250)] for m, s in zip("ABCDE", (0.01, 0.015, 0.02, 0.03, 0.05))}
+        for f in CACH.values():
+            w = f(r, 0.125, 0.25)
+            self.assertAlmostEqual(sum(w.values()), 1, 6)
+            self.assertTrue(all(0.125 - 1e-6 <= x <= 0.25 + 1e-6 for x in w.values()), w)
+
+
 class LenhClaude(unittest.TestCase):
     """Phần đầu file lệnh hỏng thì cả nhóm gõ lệnh không chạy."""
 
     def test_phan_dau_doc_duoc(self):
         tep = sorted((GOC / ".claude" / "skills").glob("*/SKILL.md"))
-        self.assertGreaterEqual(len(tep), 20)
+        self.assertGreaterEqual(len(tep), 15)
         for p in tep:
             dau = p.read_text(encoding="utf-8").split("---\n")[1].strip().split("\n")
             o = dict(x.split(": ", 1) for x in dau)

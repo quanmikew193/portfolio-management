@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 23:18 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 23:39 thứ Sáu 25/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 | ⬜ | 21:00 thứ Bảy 26/12 | Linh | 7 hồ sơ mã cố định: 5 mã chính, 2 mã dự bị | `ho-so/co-dinh/*.md` | `/ho-so` |
 | ⬜ | 16:00 Chủ nhật 27/12 | Huy | Phản biện đủ 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/phan-bien` |
 | ⬜ | 16:00 Chủ nhật 27/12 | Hưng | Điền số liệu chung cho 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/data1` |
-| ⬜ | 16:00 Chủ nhật 27/12 | Phương | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/ro` |
+| ⬜ | 16:00 Chủ nhật 27/12 | Phương | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/chia-tien` |
 | ▫️ | 18:00 Chủ nhật 27/12 | Quân | Đọc hết hồ sơ, chuẩn bị một câu hỏi khó cho mỗi mã | – | `/pm` |
 | ⬜ | 20:30 Chủ nhật 27/12 | Tất cả | Họp chốt 5 mã cố định và khối lượng từng mã | `hop/2026-12-27-bien-ban.md` | `/hop` |
 | ⬜ | 09:15 thứ Hai 28/12 | Huy | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |

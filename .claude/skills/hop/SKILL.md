@@ -5,7 +5,7 @@ description: "Trước họp: dựng chương trình 45 phút. Trong họp: hỏ
 
 # Họp nhóm
 
-Buổi đầu tiên 25/12/2026 đã có sẵn kế hoạch: `hop/2026-12-25-khoi-dong.md`. Các buổi sau theo `docs/7-nhip-lam-viec.md` mục 7.5.
+Theo `docs/7-nhip-lam-viec.md` mục 7.5.
 
 ## Trước họp
 1. `python -m quy lich` xem hồ sơ nào chưa đủ mục B, C. Thiếu thì soạn tin nhắc đúng người.

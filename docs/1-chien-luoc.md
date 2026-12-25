@@ -2,7 +2,7 @@
 
 > **Một câu:** mua công ty lớn đang bị bán rẻ vì cả thị trường sợ, chia ba nhịp, sai thì cắt ở 7%, có tin tốt và giá đã tăng thì bán.
 
-Bản 30 phút: [lời nói](../hop/2026-12-25-khoi-dong.md) và [14 slide](../hop/2026-12-25-slide.pdf). Tên trong báo cáo: **contrarian value**, chọn cổ phiếu giá rẻ (value) và mua lúc số đông đang bán.
+Tên trong báo cáo: **contrarian value**, chọn cổ phiếu giá rẻ (value) và mua lúc số đông đang bán.
 
 ## 1.1 Chiến lược là gì
 
@@ -30,7 +30,7 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Lãi suất như hiện tại thì không có lý do gì trộn value với growth | Từ đầu 2026 tới 24/12, không tính ngân hàng: mã P/E thấp giảm 21%, mã P/E cao giảm 37% (trung vị). Nhưng xét từng quý chỉ hơn 5 trên 11 lần | **Theo value.** Lợi ích chính là đỡ rơi, không phải ăn nhanh |
 | Đánh theo mùa, đi trước thị trường ở nhóm hưởng lợi Tết: bia, hàng thiết yếu, hàng không | Trong đúng khung 28/12 tới 28/1, rổ Tết **thua** VN-Index 8 trên 9 mùa (mục 1.11). Sóng mạnh nhất là 13–28/12, trước khi nhóm được mua | Tết chỉ giữ **nhịp 1**, 100 triệu, bán muộn nhất 15/1, cộng 2–3 mã có chuyện Tết trong phần cố định |
 | Khẩu vị rủi ro cao, kể cả khi môi trường không thuận | Liều ở phần không bán được là tự trói tay | Rủi ro cao **dồn vào 300 triệu active**; phần cố định giữ chắc |
-| Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Lúc bình thường chỉ 45% | **Nhịp 2 và 3**: chỉ mã lớn, chỉ khi thị trường yếu, và phải có lý do riêng để hồi |
+| Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Đó là trước phí và chưa cắt lỗ; tính đủ thì chưa thắng ([10.2](10-bang-chung.md)). Lúc bình thường chỉ 45% | **Nhịp 2 và 3**: chỉ mã lớn, chỉ khi thị trường yếu, và phải có lý do riêng để hồi |
 | Bất động sản đóng băng thì nợ xấu ngân hàng tăng; chủ đầu tư ngừng vay; tài sản bảo đảm cũng là nhà đất, phải hạ giá sâu mới bán được | Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm). Từ 20/11 tới 24/12: VCB −12,3%, BID −9,5%, CTG −7,6%, VN-Index −7,0% | **Không ngân hàng, không bất động sản** |
 | CTG thì sao | Trong 10 năm, khoảng 14–28/1 CTG hơn VN-Index 8 lần, tốt nhất nhóm ngân hàng; nhưng lần tệ nhất mất 11% | Ngoại lệ duy nhất, **chỉ ở nhịp 3**, khi đủ hai điều kiện ở mục 1.6 |
 | Lỗ tối đa 10% | 6 mã active cùng bị cắt mất khoảng 27 triệu | **Trần lỗ 50 triệu**, mốc dừng ở −30 triệu, cắt mỗi mã ở −7% |

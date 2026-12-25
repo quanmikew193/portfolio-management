@@ -22,7 +22,7 @@ Trang hướng dẫn gốc: [bắt đầu trên web](https://code.claude.com/doc
 Hợp khi bạn hay mở file Excel.
 
 1. Cài [Claude desktop](https://claude.com/download), [Git](https://git-scm.com/downloads) và [Python 3.11 trở lên](https://www.python.org/downloads/) (Windows: nhớ tích *Add python.exe to PATH*).
-2. Mở ứng dụng, sang tab **Code**, chọn **Local**, chọn một thư mục trống và nhắn: *"Tải repo quanmikew193/quy-500-trieu về thư mục này"*.
+2. Mở ứng dụng, sang tab **Code**, chọn **Local**, chọn một thư mục trống và nhắn: *"Tải repo quanmikew193/portfolio-management về thư mục này"*.
 3. Mở thư mục vừa tải trong tab Code, gõ `/bat-dau`.
 
 ### Kiểm tra
@@ -42,14 +42,15 @@ Muốn vào thẳng một việc:
 | `/ho-so FPT 2` | Viết hồ sơ nhịp 2 | `ho-so/nhip-2/FPT.md`, có sẵn số liệu |
 | `/dinh-gia FPT 2` | Định giá | File Excel trong `ho-so/dinh-gia/` |
 | `/phan-bien FPT 2` | Phản biện | Mục B của hồ sơ |
-| `/ro FPT=40tr VNM=40tr …` | Ghép rổ cố định | Beta, VaR, CAPM, tương quan |
+| `/chia-tien` | Đã chọn mã, cần biết mua bao nhiêu | Số cổ phiếu, VaR, beta, tương quan |
+| `/model` | Hưng, Phương dựng model | Backtest, chống overfitting, tự động hóa |
 | `/lenh` | Trước và sau khi đặt lệnh | Kiểm tra luật, ghi sổ |
 | `/rui-ro` | 14:15 | Tin RỦI RO |
 | `/chot-ngay` | 15:30 | Tin KẾT QUẢ, Excel, bảng điều khiển |
 | `/hop` | Trước và trong cuộc họp | Chương trình, biên bản |
 | `/khau-vi` | Thứ Sáu | Điểm khẩu vị rủi ro |
 | `/ghi-ai` | Khi dùng AI cho phần active | Bằng chứng cho 13 điểm |
-| `/bao-cao`, `/cham-thu` | Tháng 2 và 3 | Góp ý, chấm theo thang điểm của thầy |
+| `/bao-cao` | Tháng 2 và 3 | Góp ý, chấm theo thang điểm của thầy |
 | `/luu` | Xong việc | Đẩy lên repo cho cả nhóm thấy |
 
 ## 8.3 Hỏi thế nào để nhận câu trả lời dùng được

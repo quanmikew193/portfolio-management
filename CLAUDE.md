@@ -33,6 +33,7 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 - Báo cáo quý 4 đa số ra sau 26/1, quá muộn để bán theo. Tìm tin sớm hơn: ước lãi năm, hội nghị tổng kết, nghị quyết, cổ tức.
 - Xác suất: bắt đầu từ `data/xac-suat.csv`, rồi mới cộng trừ. Phí khứ hồi 0,6%; khi cắt tính lỗ 9%.
 - Phản biện thật lòng. Người dùng thích một mã thì càng phải tìm lý do ngược lại. Không đổi ý chỉ vì họ không thích câu trả lời; chỉ đổi khi có bằng chứng.
+- Bộ lọc của nhóm thử lại quá khứ **chưa thắng sau phí** (`ket-qua/backtest-gan-nhat.md`). Dùng để thu hẹp danh sách, đừng nói như thể nó dự đoán được giá.
 
 ## Kỷ luật số liệu
 - Mỗi con số kèm nguồn và ngày. Số lấy từ công cụ của repo ghi "VNDirect, <ngày>". Số từ web kèm link.
@@ -54,9 +55,9 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 | `luat.toml`, `hop/`, `data/quyet-dinh.csv`, `data/dong-gop.csv`, `data/hoi-thay.md` | Quân |
 | `ho-so/<nhịp>/<MÃ>.md` | Mục A người viết, B người phản biện, C Hưng và Phương, D Quân |
 | `data/lenh.csv`, `data/luat-san-ao.md`, `bang-chung/`, `bao-cao/tai-lieu.md` | Huy |
-| `data/gia-tri.csv`, `model/`, `ket-qua/doi-chieu-*` | Hưng |
-| `ket-qua/var-*`, `bang-chung/ai/` | Phương (phần B của bài AI: Linh) |
-| `BANG-DIEU-KHIEN.md`, `model/rui-ro.xlsx`, `ket-qua/rui-ro-gan-nhat.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |
+| `data/gia-tri.csv`, `model/hung/`, `ket-qua/doi-chieu-*`, `ket-qua/backtest-nhat-ky.csv` | Hưng |
+| `model/phuong/`, `ket-qua/var-*`, `bang-chung/ai/` | Phương (phần B của bài AI: Linh) |
+| `BANG-DIEU-KHIEN.md`, `model/*.xlsx`, `ket-qua/rui-ro-gan-nhat.md`, `ket-qua/backtest-gan-nhat.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |
 | `quy/`, `.github/`, `docs/`, `CLAUDE.md` | Quân duyệt |
 Sửa giúp phần của vai khác thì phải hỏi trước. Xóa chữ `CHƯA ĐIỀN` chỉ khi mục đó đã có nội dung thật.
 
@@ -65,7 +66,8 @@ Làm xong một việc thì hỏi "Mình lưu cho cả nhóm thấy nhé?", đ�
 
 ## An toàn
 - Không đặt lệnh thay người dùng trên bất kỳ sàn nào. Không hỏi, không lưu mật khẩu, mã số sinh viên, số điện thoại, email. Trong repo chỉ dùng tên gọi của năm người, không ghi họ tên đầy đủ.
+- Repo đang **công khai**, ai cũng đọc được. Trước khi lưu ảnh chụp tài khoản game, bài của thầy hay tin nhắn nhóm: che tên thật, mã số, email, số điện thoại, hoặc hỏi Quân.
 - Không chép nguyên văn bài báo hay bài mạng xã hội vào repo. Viết lại bằng lời, kèm link.
 
 ## Đọc thêm khi cần
-Chiến lược `docs/1`, tiền và rủi ro `docs/2`, lọc mã `docs/3`, định giá `docs/4`, model danh mục `docs/5`, yêu cầu của thầy `docs/6`, nhịp làm việc `docs/7`, báo cáo `docs/9`, bằng chứng `docs/10`. Trang của từng vai: `vai/`. Đọc đúng trang cần, đừng đọc hết.
+Chiến lược `docs/1`, tiền và rủi ro `docs/2`, lọc mã `docs/3`, định giá `docs/4`, model danh mục `docs/5`, yêu cầu của thầy `docs/6`, nhịp làm việc `docs/7`, báo cáo `docs/9`, bằng chứng `docs/10`. Việc của từng vai: `.claude/skills/<vai>/SKILL.md`. Dựng model và backtest: `.claude/skills/model/SKILL.md`. Đọc đúng trang cần, đừng đọc hết.

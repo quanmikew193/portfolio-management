@@ -100,10 +100,10 @@ Bằng cách **chọn**, vì sau 28/12 không còn làm gì được nữa:
 
 | Công cụ | Dùng để | Xem ở đâu |
 |---|---|---|
-| Beta rổ | Rổ nhạy với thị trường tới đâu. Nhóm muốn dưới 1, vì phần liều đã ở active | `/ro`, Excel tờ 4 |
-| VaR 99% một ngày | Một ngày xấu mất bao nhiêu | `/ro`, Excel tờ 5 |
-| Tương quan từng cặp | Năm mã có thật là năm mã không, hay chỉ là một cược viết năm lần | `/ro` |
-| Tháng tệ nhất từ 2024 | Rổ từng mất bao nhiêu trong 21 phiên; so với mức 11,5% cho phép | `/ro` |
+| Beta rổ | Rổ nhạy với thị trường tới đâu. Nhóm muốn dưới 1, vì phần liều đã ở active | `/chia-tien`, Excel tờ 4 |
+| VaR 99% một ngày | Một ngày xấu mất bao nhiêu | `/chia-tien`, Excel tờ 5 |
+| Tương quan từng cặp | Năm mã có thật là năm mã không, hay chỉ là một cược viết năm lần | `/chia-tien` |
+| Tháng tệ nhất từ 2024 | Rổ từng mất bao nhiêu trong 21 phiên; so với mức 11,5% cho phép | `/chia-tien` |
 | Kịch bản VN-Index giảm | Chỉ số giảm bao nhiêu thì vỡ trần 50 triệu | Excel tờ 10 |
 
 Nếu tháng tệ nhất của rổ vượt 11,5% (gần như chắc chắn, vì đầu tháng 4/2025 cả thị trường rơi mạnh), nhóm phải **nói ra** trong báo cáo: trong một cú sập như vậy, trần 50 triệu sẽ vỡ, và đây là rủi ro hệ thống mà đa dạng hóa không xóa được.

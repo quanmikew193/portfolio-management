@@ -67,6 +67,8 @@ nganh_cam          = ["8300", "8600"]  # ngân hàng, bất động sản
 ngoai_le           = ["CTG"]       # chỉ ở nhịp 3 và chỉ khi đủ hai điều kiện ở docs/1-chien-luoc.md mục 1.6
 thanh_khoan        = 20            # tỷ đồng khớp lệnh mỗi phiên, trung bình 20 phiên
 giam_60_phien      = -0.20         # bộ lọc ngược số đông
+thi_truong_yeu     = -0.15         # chỉ mua nhịp 2, 3 khi VN-Index thấp hơn đỉnh một năm từ chừng này
+hang_toi_da        = 30            # chỉ ưu tiên chừng này mã thanh khoản lớn nhất
 han_bao_cao_q4     = 2027-01-26    # muốn công ty ra báo cáo trước ngày này
 no_rong_toi_da     = 1.0           # nợ vay trừ tiền mặt, chia vốn chủ
 
@@ -80,4 +82,4 @@ nguon_phan_bu      = "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafi
 so_ngay            = 31            # 28/12 tới 28/1
 
 [github]
-repo               = "quy-500-trieu"
+repo               = "portfolio-management"

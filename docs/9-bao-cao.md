@@ -47,7 +47,7 @@ Tối đa 15.000 từ. Nhóm viết khoảng 14.300 để còn chỗ cho bảng 
 | 2/2 | Mỗi người **một trang** khi còn nhớ: ba quyết định đáng nhớ nhất, một lần sai, khẩu vị đổi ra sao |
 | 17/2 | Dàn ý: mỗi mục một câu kết luận, kèm tên bảng hoặc hình sẽ dùng |
 | 28/2 | Nháp đầu |
-| 7/3 | Soát chéo: người đọc chấm theo thang điểm, ghi **ba chỗ phải sửa**, dùng `/cham-thu` để có góc nhìn thứ ba |
+| 7/3 | Soát chéo: người đọc chấm theo thang điểm, ghi **ba chỗ phải sửa**, dùng `/bao-cao` để có góc nhìn thứ ba |
 | 12/3 | Sửa xong |
 | 15/3 | Quân ghép, sửa giọng văn cho thống nhất |
 | 21/3 | Định dạng, soát trích dẫn |

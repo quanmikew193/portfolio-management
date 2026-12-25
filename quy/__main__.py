@@ -20,7 +20,11 @@ DANH_SACH = """Cách gọi: python -m quy <lệnh> [tham số]
     ho-so FPT 2                         tạo hồ sơ (0 = cố định, 1 2 3 = nhịp)
     dinh-gia FPT 2                      model định giá Excel
 
+    backtest nguoc-dong | tet [giam=-0.25 ...] [--luoi] [--thi]
+                                        thử chiến lược trên quá khứ; --luoi: đổi từng ngưỡng; --thi: mở đoạn 2024 tới nay
+
   Danh mục và lệnh
+    chia-tien MÃ MÃ ... [--co-dinh]     chia tiền cho các mã đã chọn, ra số cổ phiếu
     ro FPT=800 VNM=40tr ...             thử rổ cố định: beta, CAPM, VaR, tương quan
     thu-lenh FPT 1000 47100 2 [--ghi]   kiểm tra trước khi mua; --ghi: chép vào hồ sơ
     ghi-lenh MUA FPT 1000 47100 2 "lý do" [ảnh bằng chứng] [giờ] [ngày]
@@ -108,6 +112,13 @@ def main(a):
     if l == "dinh-gia":
         from .dinhgia import tao
         return tao(a[0], nhip_(a[1]) if len(a) > 1 else 2)[1]
+    if l == "backtest":
+        from .backtest import lam
+        cho = [x for x in a if not x.startswith("--")]
+        return lam(cho[0] if cho else "", cho[1:], luoi="--luoi" in a, thi="--thi" in a)[0]
+    if l == "chia-tien":
+        from .chiatien import lam
+        return lam([x for x in a if not x.startswith("--")], co_dinh="--co-dinh" in a)[0]
     if l == "ro":
         from .ro import doc_ro, in_ro
         return in_ro(doc_ro(a))

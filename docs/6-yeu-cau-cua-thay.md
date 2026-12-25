@@ -52,7 +52,7 @@
 2. Mỗi mã **nửa trang**: rẻ so với chính nó ra sao, lãi 9 tháng, một rủi ro lớn nhất, vai trò trong rổ.
 3. Kỹ thuật: một câu mỗi mã, đang khỏe hay yếu hơn VN-Index, và nó ảnh hưởng tới lúc mua thế nào.
 4. Vĩ mô: chỉ ba yếu tố, mỗi yếu tố kèm chữ "vì vậy nhóm…". Lãi suất → value. Bất động sản → không ngân hàng. Vay ký quỹ kỷ lục → chia ba nhịp.
-5. **Vì sao tỷ trọng như vậy:** mã biến động mạnh cầm ít hơn; không quá 2 mã một ngành; so với hai rổ khác đã thử (kết quả `/ro` tối 27/12).
+5. **Vì sao tỷ trọng như vậy:** mã biến động mạnh cầm ít hơn; không quá 2 mã một ngành; so với hai rổ khác đã thử (kết quả `/chia-tien` tối 27/12).
 6. CAPM: ba cách chọn đầu vào, chọn cách A và nói vì sao.
 
 **Bài điểm cao khác ở chỗ:** nói rõ mã nào đã bị loại và vì sao. Thầy dặn trong đề: phải cân bằng, chọn lọc, không nhồi vĩ mô nếu không chỉ ra nó giúp chọn mã thế nào.

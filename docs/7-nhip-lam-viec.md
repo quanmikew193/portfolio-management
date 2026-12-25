@@ -12,7 +12,7 @@ Linh và Huy chọn cổ phiếu, đặt lệnh. Hưng và Phương làm hai mod
 | **Hưng** · Data 1, kết quả | Model danh mục: quỹ đang lãi hay lỗ, vì mã nào | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
 | **Phương** · Data 2, rủi ro | Model rủi ro: nếu sai thì mất bao nhiêu, mã nào phải cắt | VaR, tương quan, kiểm tra điểm cắt | Báo mã phải cắt, tính lại số của Hưng, bắt lỗi AI |
 
-**Hưng và Phương giúp nhau:** Hưng đưa số cho Phương tính rủi ro, Phương tính lại để bắt lỗi giúp Hưng. Ai bận thì người kia chạy thay, nhưng số nào cũng phải có hai người xem. Trang riêng của từng người nằm trong thư mục [vai](../vai/).
+**Hưng và Phương giúp nhau:** Hưng đưa số cho Phương tính rủi ro, Phương tính lại để bắt lỗi giúp Hưng. Ai bận thì người kia chạy thay, nhưng số nào cũng phải có hai người xem. Trang riêng của từng người nằm trong thư mục `.claude/skills/`.
 
 **Ai viết, ai phản biện**
 

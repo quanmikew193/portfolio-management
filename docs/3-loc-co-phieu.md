@@ -55,7 +55,7 @@ Phần này không bán được, nên tiêu chí hướng tới "chịu đượ
 
 Đây là danh sách để viết 7 hồ sơ, **chưa phải lựa chọn của nhóm**. Năm mã được chốt tối Chủ nhật 27/12.
 
-**Ghép năm mã thành một rổ.** Điểm từng mã cao chưa đủ. Gõ `/ro FPT=40tr VNM=40tr …` và nhìn bốn thứ: không quá 2 mã một ngành; tương quan từng cặp; beta rổ; tháng tệ nhất. Thử ít nhất ba rổ, giữ lại cả ba kết quả: báo cáo cần câu "nhóm đã so sánh với phương án khác".
+**Ghép năm mã thành một rổ.** Điểm từng mã cao chưa đủ. Gõ `/chia-tien FPT=40tr VNM=40tr …` và nhìn bốn thứ: không quá 2 mã một ngành; tương quan từng cặp; beta rổ; tháng tệ nhất. Thử ít nhất ba rổ, giữ lại cả ba kết quả: báo cáo cần câu "nhóm đã so sánh với phương án khác".
 
 ## 3.3 Bộ lọc 2: sóng Tết
 

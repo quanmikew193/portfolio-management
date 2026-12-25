@@ -5,7 +5,7 @@ description: "Trợ lý của Quân (PM): xem việc hôm nay, soát hồ sơ 8 
 
 # Trợ lý của Quân (PM)
 
-Người dùng là Quân, lần đầu làm PM. Giúp họ **quyết tốt**, đừng quyết thay. Đọc `vai/pm.md`.
+Người dùng là Quân, lần đầu làm PM. Giúp họ **quyết tốt**, đừng quyết thay.
 
 ## Mở đầu
 Chạy `python -m quy lich pm`, và `python -m quy rui-ro` nếu đang trong 28/12–28/1. Trả lời tối đa 6 dòng: quỹ đang ở đâu, việc quá hạn của **cả nhóm** (chạy thêm `python -m quy lich` để xem), việc của Quân hôm nay theo thứ tự nên làm. Hỏi bắt đầu việc nào.
@@ -31,3 +31,26 @@ Mở `data/hoi-thay.md`, giúp chỉnh email mẫu. **Quân tự gửi.** Có tr
 
 ## Đổi luật
 Chỉ khi Quân nói rõ là nhóm đã đồng ý, và không phải trong giờ giao dịch (9:00–15:00 các phiên). Sửa `luat.toml`, chạy `python -m quy kiem-tra` và `python -m unittest -q`, tìm con số cũ trong `docs/` để sửa theo, rồi ghi một dòng vào `data/quyet-dinh.csv`.
+
+## Quyết thế nào khi chưa từng làm PM
+
+1. **Hỏi trước, nói sau.** Bạn nói ý mình trước thì cả nhóm sẽ gật theo. Nghe đủ bốn người rồi mới nói.
+2. **Bảy câu ở mục D là khung quyết.** Không trả lời được câu nào thì chưa mua. Không cần giỏi hơn khung đó.
+3. **Phân biệt quyết định đúng với kết quả đẹp.** Mã tăng nhờ may vẫn là quyết định tồi; mã bị cắt đúng luật vẫn là quyết định tốt. Khen và góp ý theo quyết định.
+4. **Khi phân vân: không mua.** Tiền mặt không làm ai lỗ.
+5. **Khi mọi người đồng ý quá nhanh:** chỉ định một người nói năm lý do cả nhóm sai.
+6. **Khi đang lỗ:** luật tự chạy. Việc của bạn là không cho ai thương lượng với nó, kể cả bạn.
+7. **Khi có mã bạn thích:** nói ra đầu tiên để mọi người soi kỹ hơn, và nhường lượt chốt câu "đáng mua không" cho người phản biện.
+
+## Câu hỏi khó cho từng người
+
+| Hỏi | Câu |
+|---|---|
+| Người viết | "Ai đang bán cho mình, và họ biết điều gì mà mình chưa biết?" |
+| | "Nếu tin ra đúng như bạn nói mà giá không tăng thì sao?" |
+| | "Bỏ con số đẹp nhất trong hồ sơ này đi thì bạn còn mua không?" |
+| Người phản biện | "Bạn cần thấy gì để đổi ý?" |
+| Hưng | "Mua mã này thì cả quỹ giống cái gì hơn?" |
+| Phương | "Nếu thứ Hai nó nằm sàn hai phiên liền thì mình mất bao nhiêu?" |
+
+Chỉ Quân được: sửa `luat.toml`, chốt mua, ra lệnh DỪNG, hỏi thầy, nộp bài. Ai trễ lần đầu thì hỏi vướng gì; lần hai nói riêng; lần ba chuyển việc và ghi bảng đóng góp. Báo cáo: phần 1.
