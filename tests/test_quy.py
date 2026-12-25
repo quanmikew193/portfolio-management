@@ -151,5 +151,44 @@ class LichViec(unittest.TestCase):
         self.assertTrue((pathlib.Path(GOC) / "mau" / "ho-so.md").exists())
 
 
+class GiaCu(unittest.TestCase):
+    """Lỗi nguy hiểm nhất: báo 'không phải làm gì' dựa trên giá hôm qua."""
+    LUC = dt.datetime(2027, 1, 12, 14, 15)
+    DS = CO_DINH + [lenh(D(2027, 1, 7), "active", 2, "PVT", "MUA", 2400, 20000)]
+
+    def chay(self, ngay, gio, gia_pvt=20500, tay=None):
+        song = {m: dict(gia=g, ngay=ngay, luc=gio, nguon="VNDirect") for m, g in dict(FPT=47000, VNM=60000, SAB=48000, MWG=75000, GAS=67000, PVT=gia_pvt).items()}
+        with mock.patch.object(nguon, "gia_song", lambda mas: {m: dict(song[m]) for m in mas}):
+            return d.rui_ro(self.DS, luc=self.LUC, tay=tay)[0]
+
+    def test_gia_hom_nay(self):
+        x = self.chay("2027-01-12", "14:13")
+        self.assertIn("không phải làm gì", x)
+        self.assertNotIn("GIÁ CŨ", x)
+
+    def test_gia_hom_qua_thi_khong_ket_luan(self):
+        x = self.chay("2027-01-11", "14:45")
+        self.assertIn("CHƯA BIẾT", x)
+        self.assertNotIn("không phải làm gì", x)
+
+    def test_gia_cham_30_phut(self):
+        self.assertIn("CHƯA BIẾT", self.chay("2027-01-12", "13:40"))
+
+    def test_nhap_tay_sua_duoc(self):
+        tay = dict(FPT=47000, VNM=60000, SAB=48000, MWG=75000, GAS=67000, PVT=18500)
+        x = self.chay("2027-01-11", "14:45", tay=tay)
+        self.assertNotIn("CHƯA BIẾT", x)
+        self.assertIn("CẮT PVT", x)
+
+    def test_phut_khop_lenh_bo_gio_nghi_trua(self):
+        self.assertEqual(d.phut_khop_lenh("11:29", "13:05"), 6)
+        self.assertEqual(d.phut_khop_lenh("14:29", "15:30"), 16)
+
+    def test_truoc_gio_mo_cua_va_ngay_nghi(self):
+        kq = dict(PVT=dict(gia=1, ngay="2027-01-11", luc="14:45", nguon=""))
+        self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 12, 8, 30)), [])
+        self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 16, 14, 15)), [])
+        self.assertEqual(d.gia_cu(kq, dt.datetime(2027, 1, 12, 9, 30)), ["PVT"])
+
 if __name__ == "__main__":
     unittest.main()

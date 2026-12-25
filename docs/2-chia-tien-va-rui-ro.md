@@ -67,6 +67,8 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 | 14:50 | Broker | Dán tin KHỚP, ghi lệnh bằng `/lenh`, chụp màn hình |
 | 20:00 | PM | Ghi một dòng vào nhật ký quyết định: cắt mã gì, vì sao sai |
 
+**Máy báo "GIÁ CŨ"?** Nghĩa là không lấy được giá của phiên hôm nay. Data 2 mở bảng điện, đọc giá các mã đó và chạy lại. Không bao giờ hiểu "không lấy được giá" thành "không phải làm gì".
+
 Không ai được họp lại để xem có nên cắt không. Muốn đổi luật thì đổi ở cuộc họp thứ Tư, cho các lệnh **sau** đó.
 
 **Các tình huống khó**

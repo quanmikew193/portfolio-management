@@ -22,6 +22,7 @@ Bạn là phanh của nhóm. Bạn báo CẮT thì PM cũng không cãi.
 2. Có chữ **CẮT** hoặc **DỪNG**: gắn tên Broker, gọi điện ngay. 5 phút không trả lời thì Data 1 đặt lệnh.
 3. 14:45 kiểm tra đã khớp chưa. Chưa khớp thì ghi rõ lý do và đặt lại đầu phiên sau.
 4. Có mã 🟠 gần điểm cắt: nhắc Broker canh, chưa bán.
+5. Có chữ **GIÁ CŨ**: mở [bảng điện](https://iboard.ssi.com.vn), đọc giá cho Claude, chạy lại. Chưa có giá thật thì chưa được dán tin.
 
 Bận lúc 14:15 thì đổi với Data 1 **trước 12:00**. Không ngày nào được trống.
 

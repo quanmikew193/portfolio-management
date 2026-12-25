@@ -1,5 +1,6 @@
-"""Lấy dữ liệu công khai từ VNDirect và bảng giá SSI. Không cần tài khoản, không cần cài thêm gì.
+"""Lấy dữ liệu công khai từ VNDirect, SSI và DNSE. Không cần tài khoản, không cần cài thêm gì.
 
+SSI chỉ mở cho máy ở Việt Nam, nên giá trong phiên lấy từ cả ba nguồn rồi chọn bản mới nhất.
 Mất mạng hoặc bị chặn thì các hàm giá đọc bản đã lưu trong data/gia.
 """
 import concurrent.futures as cf
@@ -17,13 +18,15 @@ from .luat import DATA, GOC, LUAT, hom_nay
 
 VND = "https://api-finfo.vndirect.com.vn/v4/"
 SSI = "https://iboard-query.ssi.com.vn/stock/"
+DNSE = "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock"
+VN = dt.timezone(dt.timedelta(hours=7))
 CACHE = GOC / ".cache"
 
 HUONG_DAN_MANG = """Không lấy được dữ liệu từ mạng.
 - Đang dùng Claude trên web: vào phần môi trường (Environment) > Network access > Limited,
   thêm hai dòng này vào Allowed domains rồi mở phiên mới:
       api-finfo.vndirect.com.vn
-      iboard-query.ssi.com.vn
+      services.entrade.com.vn
 - Đang dùng trên máy: kiểm tra mạng rồi chạy lại sau một phút."""
 
 
@@ -135,15 +138,41 @@ def khop_ngay(mas, tu=None):
     return ngay[dau:], {m: v[dau:] for m, v in kq.items()}
 
 
+def _ssi(m):
+    x = tai(SSI + m, giu=20, lan=1, cho=6)["data"]
+    n = str(x["tradingDate"])
+    return dict(gia=float(x["matchedPrice"] or 0), ngay=f"{n[:4]}-{n[4:6]}-{n[6:8]}", luc="", nguon="SSI")
+
+
+def _vndirect(m):
+    x = tai(VND + f"stock_intraday_latest?q=code:{m}&size=1&sort=time:desc", giu=20, lan=2, cho=8)["data"][0]
+    return dict(gia=round(x["last"] * 1000), ngay=x["tradingDate"], luc=x["time"][:5], nguon="VNDirect")
+
+
+def _dnse(m):
+    n = int(time.time()) // 60 * 60 + 60
+    x = tai(f"{DNSE}?from={n - 6 * 86400}&to={n}&symbol={m}&resolution=1", giu=20, lan=1, cho=8)
+    l = dt.datetime.fromtimestamp(x["t"][-1], VN)
+    return dict(gia=round(x["c"][-1] * 1000), ngay=str(l.date()), luc=f"{l:%H:%M}", nguon="DNSE")
+
+
 def gia_song(mas):
-    """Giá đang khớp trên bảng SSI: {mã: {gia, tham_chieu, tran, san, gtgd, khoi_luong}} (đồng)."""
-    def mot(m):
-        x = tai(SSI + m, giu=20)["data"]
-        gia = x.get("matchedPrice") or x.get("refPrice")
-        return dict(gia=float(gia), tham_chieu=float(x["refPrice"]), tran=float(x["ceiling"]), san=float(x["floor"]),
-                    gtgd=float(x.get("nmTotalTradedValue") or 0), khoi_luong=float(x.get("nmTotalTradedQty") or 0),
-                    ngay=x.get("tradingDate"))
-    return {m: v for m, v in nhieu(mot, mas).items() if v}
+    """Giá khớp mới nhất của từng mã: {mã: {gia (đồng), ngay, luc, nguon}}. Mã không nguồn nào có thì bỏ trống.
+    Cùng ngày thì tin SSI trước (giá tức thời), rồi tới bản có giờ mới hơn."""
+    def thu(ham_ma):
+        ham, m = ham_ma
+        try:
+            x = ham(m)
+            return x if x["gia"] > 0 else None
+        except Exception:
+            return None
+    viec = [(h, m) for m in mas for h in (_ssi, _vndirect, _dnse)]
+    kq = {}
+    with cf.ThreadPoolExecutor(12) as p:
+        for (_, m), x in zip(viec, p.map(thu, viec)):
+            if x and (m not in kq or (x["ngay"], x["luc"] or "99") > (kq[m]["ngay"], kq[m]["luc"] or "99")):
+                kq[m] = x
+    return kq
 
 
 def ca_san(so_ngay=130):

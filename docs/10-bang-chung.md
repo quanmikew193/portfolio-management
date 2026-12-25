@@ -72,7 +72,8 @@ Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên tron
 | Dữ liệu | Nguồn |
 |---|---|
 | Giá, chỉ số tài chính, báo cáo quý, khối ngoại, tự doanh, công bố thông tin | VNDirect, `api-finfo.vndirect.com.vn` |
-| Danh sách VN30, giá trong phiên | SSI iBoard |
+| Giá trong phiên | Bản mới nhất trong ba nguồn: SSI iBoard (chỉ chạy từ Việt Nam), VNDirect, DNSE. Giá không phải của hôm nay thì `/rui-ro` từ chối kết luận |
+| Danh sách VN30 | SSI iBoard, bản lưu ngày 25/12/2026 ở `data/vn30.csv` |
 | Danh mục các quỹ | [Digi Invest](https://digiinvest.vn/p/danh-muc-quy/#/cophieu/?ky=2026-11) |
 | Lợi suất trái phiếu 10 năm | [4,51%, tuần tới 18/12](https://thoibaotaichinhvietnam.vn/giao-dich-trai-phieu-chinh-phu-tang-gan-60-trong-tuan-ap-cuoi-nam-208827.html); một nguồn khác ghi [4,39%](https://thitruongtaichinhtiente.vn/kho-bac-nha-nuoc-sap-hoan-thanh-ke-hoach-phat-hanh-trai-phieu-chinh-phu-nam-2026-87878.html). Chênh lệch chỉ đổi kỳ vọng một tháng 0,01 điểm % |
 | Phần bù rủi ro, phần bù vỡ nợ Việt Nam | [Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html), 5/1/2026: 8,13% và 2,56% |

@@ -9,7 +9,7 @@ DANH_SACH = """Cách gọi: python -m quy <lệnh> [tham số]
 
   Hằng ngày
     lich [vai]                          việc của mình: pm, analyst, broker, data1, data2
-    rui-ro                              14:15, kiểm tra điểm cắt và cầu dao
+    rui-ro [FPT=45.200 ...]             14:15, kiểm tra điểm cắt và cầu dao; thêm giá tự đọc nếu máy báo giá cũ
     chot [2026-12-28]                   15:30, ghi giá trị quỹ cuối ngày
     bang                                cập nhật bảng điều khiển của nhóm
 
@@ -60,12 +60,12 @@ def cai_dat():
     from . import nguon
     ok = lambda b: "✅" if b else "❌"
     ra = [f"{ok(sys.version_info >= (3, 11))} Python {sys.version.split()[0]} (cần từ 3.11)", f"{ok(iu.find_spec('openpyxl'))} openpyxl (chỉ cần cho Excel; thiếu thì chạy: python -m pip install openpyxl)"]
-    for ten, f in (("VNDirect (giá, báo cáo)", lambda: nguon.gia_lich_su("VNINDEX", giu=0)[-1]), ("SSI (giá trong phiên)", lambda: nguon.gia_song(["FPT"])["FPT"])):
+    for ten, f in (("VNDirect (giá, báo cáo)", lambda: nguon.gia_lich_su("VNINDEX", giu=0)[-1]), ("Giá trong phiên", lambda: nguon.gia_song(["FPT"])["FPT"])):
         try:
             x = f()
-            ra.append(f"✅ {ten}: {x.get('ngay', '')} {x.get('dong_cua', x.get('gia', ''))}")
+            ra.append(f"✅ {ten}: " + (f"{x['ngay']} {x['luc']} FPT {x['gia']:.0f}, nguồn {x['nguon']}" if "gia" in x else f"{x['ngay']} VN-Index {x['dong_cua']}"))
         except Exception as e:
-            ra.append(f"❌ {ten}: {str(e).splitlines()[0]}")
+            ra.append(f"❌ {ten}: " + ("chưa mở mạng cho api-finfo.vndirect.com.vn và services.entrade.com.vn" if isinstance(e, KeyError) else str(e).splitlines()[0]))
     return "\n".join(ra)
 
 
@@ -137,7 +137,7 @@ def main(a):
         return f"Đã ghi vào data/lenh.csv: {chieu} {so(sl)} {ma} giá {so(g)}, phí {so(x['phi'])} đồng.\nTiền mặt còn {so(d.tien_mat(d.doc_lenh()))} đồng." + ("\n\n❌ Lệnh này vướng luật:\n" + "\n".join("- " + e for e in moi) if moi else "\n✅ Đúng luật.")
     if l == "rui-ro":
         from .danhmuc import rui_ro
-        return rui_ro()[0]
+        return rui_ro(tay={x.split("=")[0].upper(): gia_(x.split("=")[1]) for x in a if "=" in x})[0]
     if l == "chot":
         from .danhmuc import chot
         return chot(dt.date.fromisoformat(a[0]) if a else None)

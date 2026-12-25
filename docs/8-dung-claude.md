@@ -12,7 +12,7 @@ Không phải cài gì. Claude chạy trên máy của Anthropic, đọc repo v�
 3. **Mở mạng cho Claude lấy giá**, làm một lần: ở màn hình tạo phiên mới, mở bộ chọn môi trường dưới khung chat, rê chuột vào **Default**, bấm biểu tượng cài đặt. Chọn **Network access**, để **Limited**, giữ dấu tích **Allow package managers**, rồi thêm hai dòng này vào **Allowed domains** và lưu:
    ```
    api-finfo.vndirect.com.vn
-   iboard-query.ssi.com.vn
+   services.entrade.com.vn
    ```
 4. Quay lại [README](../README.md), bấm nút của vai mình. Khung chat đã có sẵn lệnh và repo, chỉ việc gửi.
 

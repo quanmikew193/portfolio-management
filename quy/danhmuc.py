@@ -71,24 +71,44 @@ def tien_mat(lenh):
     return t
 
 
-def gia_cho(mas):
-    """Giá để định giá danh mục: bảng SSI trước, không được thì giá đóng cửa gần nhất."""
+def gia_kem_gio(mas):
+    """{mã: {gia, ngay, luc, nguon}}: giá khớp mới nhất; không được thì giá đóng cửa gần nhất."""
     mas = sorted(set(mas))
-    if not mas:
-        return {}, "chưa có mã nào"
-    try:
-        s = ng_.gia_song(mas)
-        if len(s) == len(mas):
-            return {m: s[m]["gia"] for m in mas}, "bảng giá SSI"
-    except ng_.KhongCoMang:
-        pass
-    kq = {}
+    kq = ng_.gia_song(mas) if mas else {}
     for m in mas:
-        try:
-            kq[m] = ng_.gia_lich_su(m)[-1]["dong_cua"]
-        except (ng_.KhongCoMang, IndexError):
-            kq[m] = ng_.doc_gia(m)[-1]["dong_cua"]
-    return kq, "giá đóng cửa gần nhất"
+        if m not in kq:
+            try:
+                x = ng_.gia_lich_su(m)[-1]
+            except (ng_.KhongCoMang, IndexError):
+                x = ng_.doc_gia(m)[-1]
+            kq[m] = dict(gia=x["dong_cua"], ngay=x["ngay"], luc="14:45", nguon="giá đóng cửa")
+    return kq
+
+
+def mo_ta_gia(kq):
+    nhom = {}
+    for m, x in sorted(kq.items()):
+        nhom.setdefault(f"{x['nguon']}{' lúc ' + x['luc'] if x['luc'] else ''} ngày {ng(dt.date.fromisoformat(x['ngay']))}", []).append(m)
+    return "; ".join(f"{', '.join(v)}: {k}" for k, v in nhom.items()) or "chưa có mã nào"
+
+
+def gia_cho(mas):
+    kq = gia_kem_gio(mas)
+    return {m: x["gia"] for m, x in kq.items()}, mo_ta_gia(kq)
+
+
+def phut_khop_lenh(tu, den):
+    """Số phút có khớp lệnh giữa hai giờ 'HH:MM' trong ngày (9:15 tới 11:30 và 13:00 tới 14:45)."""
+    s = lambda x: int(x[:2]) * 60 + int(x[3:5])
+    a, b = s(tu), s(den)
+    return sum(max(0, min(b, c) - max(a, d)) for d, c in ((555, 690), (780, 885)))
+
+
+def gia_cu(kq, luc):
+    """Mã nào chưa có giá của phiên hôm nay, hoặc giá chậm quá 20 phút. Trước 9:15 và ngày nghỉ thì giá phiên trước là đúng."""
+    if not la_phien(luc.date()) or f"{luc:%H:%M}" < "09:20":
+        return []
+    return [m for m, x in sorted(kq.items()) if x["ngay"] != str(luc.date()) or (x["luc"] and phut_khop_lenh(x["luc"], f"{luc:%H:%M}") > 20)]
 
 
 def tinh_trang(lenh, gia):
@@ -221,14 +241,19 @@ def thu_lenh(ma, sl, gia, phan="active", nhip=0):
 
 
 # ---------------------------------------------------------------- kiểm tra 14:15
-def rui_ro(lenh=None, gia=None, luc=None):
+def rui_ro(lenh=None, gia=None, luc=None, tay=None):
+    """gia: dùng thẳng các giá này (để thử). tay: giá người dùng đọc từ bảng điện, thay cho giá lấy trên mạng."""
     lenh = doc_lenh() if lenh is None else lenh
     luc = luc or bay_gio()
     if not lenh:
         return "RỦI RO: quỹ chưa có lệnh nào, 500 triệu tiền mặt.", []
-    nguon = "giá nhập tay"
+    nguon, cu = "giá nhập tay", []
     if gia is None:
-        gia, nguon = gia_cho({k[2] for k, v in vi_the(lenh).items() if v["sl"] > 0})
+        kq = gia_kem_gio({k[2] for k, v in vi_the(lenh).items() if v["sl"] > 0})
+        for m, g in (tay or {}).items():
+            if m in kq:
+                kq[m] = dict(gia=g, ngay=str(luc.date()), luc=f"{luc:%H:%M}", nguon="đọc từ bảng điện")
+        gia, nguon, cu = {m: x["gia"] for m, x in kq.items()}, mo_ta_gia(kq), gia_cu(kq, luc)
     t = tinh_trang(lenh, gia)
     hd, dong = [], []
     for (phan, nhip, ma), v in sorted(t["mo"].items(), key=lambda kv: (kv[0][0] != "active", kv[0][1], kv[0][2])):
@@ -254,14 +279,22 @@ def rui_ro(lenh=None, gia=None, luc=None):
             hd.append(f"BÁN HẾT {ma}: hạn cuối của nhịp {nhip} là {ng(han)}")
         elif (han - luc.date()).days <= 3:
             tt += f" ⏰ hạn bán {ng(han)}"
+        if ma in cu:
+            tt = "⚪ GIÁ CŨ, chưa kết luận được"
         dong.append([ma, f"nhịp {nhip}", so(v["sl"]), so(v["gia_mua"]), so(g), pt(lai), f"{so(v['cat'])} ({'còn ' + pt(cach, 1, False) if cach > 0 else 'đã thủng'})", tt or "🟢"])
     if t["lai"] <= -R["cau_dao"]:
         hd.insert(0, f"DỪNG: cả quỹ lỗ {tr(-t['lai'])} triệu, chạm cầu dao {tr(R['cau_dao'], 0)} triệu. Bán hết active, hủy các nhịp sau, họp trong 24 giờ")
     dung = max(0, -t["lai"]) / R["lo_toi_da"]
     vach = "█" * round(dung * 20) + "░" * (20 - round(min(dung, 1) * 20))
+    if cu:
+        hd.insert(0, f"CHƯA BIẾT: giá của {', '.join(cu)} đang cũ, phải nhìn bảng điện")
     lenh_dan = " · ".join(hd) if hd else "không phải làm gì"
+    canh = f"""
+> ⚠️ **Giá của {', '.join(cu)} không phải giá lúc này. CHƯA ĐƯỢC KẾT LUẬN.**
+> Mở bảng điện, đọc giá rồi chạy lại: `python -m quy rui-ro {' '.join(m + '=...' for m in cu)}`
+""" if cu else ""
     chu = f"""# Rủi ro lúc {luc:%H:%M} ngày {ng(luc.date())}
-
+{canh}
 **Cả quỹ {tr(t['tong'])} triệu ({tr(t['lai'], 1, True)} triệu, {pt(t['lai'] / V['tong'])}).** Cố định {tr(t['co_dinh'])}, active {tr(t['active'])}, tiền mặt {tr(t['tien'])} triệu.
 
 Ngân sách lỗ 50 triệu: `{vach}` đã dùng {pt(dung, 0, False)}. Còn {tr(R['cau_dao'] + min(0, t['lai']))} triệu tới cầu dao. Nếu mọi mã active cùng bị cắt: {tr(t['xau'], 1, True)} triệu.
