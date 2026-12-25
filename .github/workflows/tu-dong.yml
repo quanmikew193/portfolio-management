@@ -25,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      - name: Nguồn giá còn chạy không
+        run: python -m quy cai-dat | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Giá, chốt ngày, Excel (chỉ trong kỳ giao dịch, sau 15:00)
         run: |
           hom_nay=$(date +%F); gio=$(date +%H)
