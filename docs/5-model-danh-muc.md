@@ -99,8 +99,8 @@ Lệch với tài khoản game thì **số của game thắng**, rồi tìm lý 
 
 | Model | Máy tự làm | Người vẫn phải làm |
 |---|---|---|
-| Danh mục (`model/danh-muc-500tr.xlsx`) | 15:50 mỗi phiên: lấy giá, ghi giá trị quỹ, dựng lại file | Huy ghi lệnh đã khớp. Hưng so với tài khoản game mỗi thứ Sáu |
-| Rủi ro (`model/rui-ro.xlsx`) | 13:50, 14:05, 14:20: lấy giá, xét điểm cắt, mốc dừng, hạn bán; có mã phải bán thì mở thẻ 🔴. 15:50 dựng lại theo giá đóng cửa | Phương kiểm tra lại lúc 14:15, gọi Huy. Huy đặt lệnh |
+| Danh mục (`model/danh-muc-500tr.xlsx`) | 15:50 mỗi phiên: lấy giá, ghi giá trị quỹ, dựng lại file | Quân ghi lệnh đã khớp. Hưng so với tài khoản game mỗi thứ Sáu |
+| Rủi ro (`model/rui-ro.xlsx`) | 13:50, 14:05, 14:20: lấy giá, xét điểm cắt, mốc dừng, hạn bán; có mã phải bán thì mở thẻ 🔴. 15:50 dựng lại theo giá đóng cửa | Phương kiểm tra lại lúc 14:15, gọi Quân. Quân đặt lệnh |
 | Định giá (`ho-so/dinh-gia/`) | `/dinh-gia` lấy 12 quý báo cáo, P/E, P/B, tính ba kịch bản | Linh và Huy điền ô ĐIỀN: hệ số, chiết khấu, giá mua, giá bán, xác suất, kèm lý do |
 
 Giờ GitHub chạy có thể trễ 5 tới 20 phút, có hôm bỏ một lượt. Vì vậy máy chỉ giúp nhắc, không thay việc canh 14:15.

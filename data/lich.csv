@@ -12,7 +12,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2026-12-27,16:00,Phương,"Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất",ket-qua/ro-de-xuat.md,/chia-tien,0. Chuẩn bị
 2026-12-27,18:00,Quân,"Đọc hết hồ sơ, chuẩn bị một câu hỏi khó cho mỗi mã",,/pm,0. Chuẩn bị
 2026-12-27,20:30,Tất cả,Họp chốt 5 mã cố định và khối lượng từng mã,hop/2026-12-27-bien-ban.md,/hop,0. Chuẩn bị
-2026-12-28,09:15,Huy,"Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp",data/lenh.csv|5,/lenh,0. Chuẩn bị
+2026-12-28,09:15,Quân,"Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp",data/lenh.csv|5,/lenh,0. Chuẩn bị
 2026-12-28,15:30,Hưng,"Chốt ngày đầu tiên, chụp danh mục",data/gia-tri.csv|1,/chot-ngay,0. Chuẩn bị
 2026-12-28,20:00,Phương,"Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp",ket-qua/var-28-12.md,/chia-tien,0. Chuẩn bị
 2026-12-28,20:00,Huy,4 hồ sơ nhịp 1 từ bộ lọc Tết (ít nhất 3),ho-so/nhip-1/*.md#A|3,/ho-so,1. Nhịp 1
@@ -22,7 +22,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2026-12-29,20:00,Phương,"Bài AI 13 điểm: hỏi AI một khía cạnh của mã đứng đầu, kiểm chứng ít nhất 2 con số",bang-chung/ai/*.md|1,/ghi-ai,1. Nhịp 1
 2026-12-30,20:00,Hưng,Khóa lãi suất phi rủi ro và phần bù rủi ro trong luat.toml (Quân duyệt),,/data1,1. Nhịp 1
 2026-12-30,20:30,Tất cả,Họp chốt 2 mã nhịp 1 (45 phút),hop/2026-12-30-bien-ban.md,/hop,1. Nhịp 1
-2026-12-31,09:15,Huy,"Mua 2 mã nhịp 1, mỗi mã 50 triệu",data/lenh.csv|6,/lenh,1. Nhịp 1
+2026-12-31,09:15,Quân,"Mua 2 mã nhịp 1, mỗi mã 50 triệu",data/lenh.csv|6,/lenh,1. Nhịp 1
 2026-12-31,15:30,Phương,Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi,,/rui-ro,1. Nhịp 1
 2027-01-02,17:00,Hưng,Đối chiếu sổ lệnh và tiền mặt với tài khoản game,ket-qua/doi-chieu-tuan-1.md,/data1,1. Nhịp 1
 2027-01-02,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 1,data/khau-vi.csv|10,/khau-vi,1. Nhịp 1
@@ -33,7 +33,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-01-05,18:00,Huy,"Phản biện các hồ sơ nhịp 2: ai đang bán, bao giờ bán xong",ho-so/nhip-2/*.md#B|3,/phan-bien,2. Nhịp 2
 2027-01-05,18:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 2,ho-so/nhip-2/*.md#C|3,/data1,2. Nhịp 2
 2027-01-05,20:30,Tất cả,Họp chốt 2 mã nhịp 2,hop/2027-01-05-bien-ban.md,/hop,2. Nhịp 2
-2027-01-06,09:15,Huy,Mua 2 mã nhịp 2,data/lenh.csv|8,/lenh,2. Nhịp 2
+2027-01-06,09:15,Quân,Mua 2 mã nhịp 2,data/lenh.csv|8,/lenh,2. Nhịp 2
 2027-01-06,15:30,Phương,Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi,,/rui-ro,2. Nhịp 2
 2027-01-08,17:00,Hưng,Đối chiếu sổ lệnh và tiền mặt với tài khoản game,ket-qua/doi-chieu-tuan-2.md,/data1,2. Nhịp 2
 2027-01-08,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 2,data/khau-vi.csv|15,/khau-vi,2. Nhịp 2
@@ -43,8 +43,8 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-01-12,18:00,Huy,Phản biện các hồ sơ nhịp 3,ho-so/nhip-3/*.md#B|3,/phan-bien,3. Nhịp 3
 2027-01-12,18:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 3,ho-so/nhip-3/*.md#C|3,/data1,3. Nhịp 3
 2027-01-12,20:30,Tất cả,Họp chốt 2 mã nhịp 3 và cách bán nhịp 1,hop/2027-01-12-bien-ban.md,/hop,3. Nhịp 3
-2027-01-13,09:15,Huy,Mua 2 mã nhịp 3,data/lenh.csv|10,/lenh,3. Nhịp 3
-2027-01-15,14:30,Huy,Bán hết nhịp 1,,/lenh,3. Nhịp 3
+2027-01-13,09:15,Quân,Mua 2 mã nhịp 3,data/lenh.csv|10,/lenh,3. Nhịp 3
+2027-01-15,14:30,Quân,Bán hết nhịp 1,,/lenh,3. Nhịp 3
 2027-01-15,17:00,Hưng,Đối chiếu sổ lệnh và tiền mặt với tài khoản game,ket-qua/doi-chieu-tuan-3.md,/data1,3. Nhịp 3
 2027-01-15,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 3,data/khau-vi.csv|20,/khau-vi,3. Nhịp 3
 2027-01-15,20:00,Quân,Cập nhật bảng đóng góp tuần 3,data/dong-gop.csv|15,/pm,3. Nhịp 3
@@ -52,7 +52,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-01-20,20:30,Tất cả,"Họp ngắn 20 phút: mã nào bán sớm, tin nào còn chờ",hop/2027-01-20-bien-ban.md,/hop,4. Bán và đóng sổ
 2027-01-22,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 4,data/khau-vi.csv|25,/khau-vi,4. Bán và đóng sổ
 2027-01-27,20:30,Tất cả,Họp chốt lệnh bán cuối,hop/2027-01-27-bien-ban.md,/hop,4. Bán và đóng sổ
-2027-01-28,14:30,Huy,"Bán hết active, chụp màn hình cuối cùng",,/lenh,4. Bán và đóng sổ
+2027-01-28,14:30,Quân,"Bán hết active, chụp màn hình cuối cùng",,/lenh,4. Bán và đóng sổ
 2027-01-28,15:30,Hưng,Chốt ngày cuối,data/gia-tri.csv|23,/chot-ngay,4. Bán và đóng sổ
 2027-01-29,18:00,Tất cả,Chấm khẩu vị rủi ro lần cuối,data/khau-vi.csv|30,/khau-vi,4. Bán và đóng sổ
 2027-01-31,20:00,Hưng,"Khóa file Excel nộp thầy, Phương tính lại độc lập",ket-qua/khoa-excel.md,/data1,4. Bán và đóng sổ
@@ -68,6 +68,6 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-03-29,20:00,Quân,"Nộp Word, Excel và phiếu đánh giá chéo, chụp xác nhận",bang-chung/nop-bai/*,/pm,5. Báo cáo
 2027-03-31,23:59,Quân,Hạn cuối của thầy: trễ mỗi giờ mất 1 điểm,,/pm,5. Báo cáo
 hang-ngay,08:45,Huy,"Tin sáng: tin của mã đang giữ, sự kiện hôm nay, một dòng mỗi mã",,/broker,
-hang-ngay,14:15,Phương,"Kiểm tra rủi ro, dán tin RỦI RO vào nhóm; có chữ CẮT thì gọi Huy",,/rui-ro,
+hang-ngay,14:15,Phương,"Kiểm tra rủi ro, dán tin RỦI RO vào nhóm; có chữ CẮT thì gọi Quân",,/rui-ro,
 hang-ngay,15:00,Huy,Chụp màn hình danh mục và lệnh trong ngày,bang-chung/gia-tri/*,/broker,
 hang-ngay,15:30,Hưng,"Chốt ngày, dán tin KẾT QUẢ vào nhóm",data/gia-tri.csv,/chot-ngay,

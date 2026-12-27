@@ -52,7 +52,7 @@ def tao(lenh, kq, luc, tep=None, vi_du=False):
     tieu_de(e, "Luật của nhóm", "Đọc từ luat.toml. Chỉ Quân đổi, và đổi ở luat.toml.")
     dau_bang(e, 4, 1, ["Mục", "Giá trị", "Ghi chú"], 24)
     for i, (m, x, f, g) in enumerate([("Vốn ban đầu (đồng)", V["tong"], SO0, "Đề bài"), ("Mốc dừng: cả quỹ lỗ tới đây (đồng)", R["cau_dao"], SO0, "Bán hết active, ngừng mua"), ("Lỗ tối đa (đồng)", R["lo_toi_da"], SO0, "10% vốn"),
-                                      ("Cắt lỗ mỗi mã active", R["cat_lo"], PT1, "So với giá mua"), ("Lỗ thật khi cắt", 0.09, PT1, "Lúc bán được giá thường đã trượt thêm"), ("Gần điểm cắt", R["gan_cat"], PT1, "Còn cách chừng này thì báo trước cho Huy"),
+                                      ("Cắt lỗ mỗi mã active", R["cat_lo"], PT1, "So với giá mua"), ("Lỗ thật khi cắt", 0.09, PT1, "Lúc bán được giá thường đã trượt thêm"), ("Gần điểm cắt", R["gan_cat"], PT1, "Còn cách chừng này thì báo trước cho Quân"),
                                       ("Xác suất VaR", R["var_xac_suat"], PT1, "Đề: 99%, một ngày"), ("Ngày xem", luc.date(), NGAY, f"Lúc {luc:%H:%M}")], 5):
         o(e, (i, 1), m)
         o(e, (i, 2), x, f, nhap=True)
@@ -73,7 +73,7 @@ def tao(lenh, kq, luc, tep=None, vi_du=False):
     tieu_de(a, "Model rủi ro: hôm nay phải bán mã nào?" + (" — SỐ CHẠY THỬ" if vi_du else ""), f"Máy tự lấy lệnh, giá và luật lúc {luc:%H:%M} ngày {luc:%d/%m/%Y}. Không phải gõ gì. Muốn thử thì đổi số ở ô vàng.")
     _bang_ket(a, 4, 9, "Kết luận", [
         ("Quỹ có phải dừng không?", f'=IF({co_cu}>0,"CHƯA BIẾT",IF(B9<=-{MOC},"DỪNG","CHƯA"))', None, True, False, "DỪNG: cả quỹ đã lỗ 30 triệu, bán hết active, ngừng mua"),
-        ("Mã phải bán hôm nay", khong(gom("CẮT", "HẾT HẠN")), None, True, False, "Nhắn Huy bán hết trước 14:45"),
+        ("Mã phải bán hôm nay", khong(gom("CẮT", "HẾT HẠN")), None, True, False, "Nhắn Quân bán hết trước 14:45"),
         ("Mã phải đọc lại giá", f'=IF({co_cu}=0,"Không có",{co_cu}&" mã")', None, True, False, "Giá đang cũ: mở bảng điện, đọc giá, chạy lại"),
         ("Cả quỹ đang có (đồng)", f'=SUM({het("H")})+B13', SO0, True, False, "Cố định, active và tiền mặt"),
         ("Lãi lỗ cả quỹ (đồng)", f"=B8-{VON}", SO0, True, False, "So với 500 triệu ban đầu"),

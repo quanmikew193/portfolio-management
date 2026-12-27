@@ -7,6 +7,7 @@ Repo này là bộ não chung của một nhóm 5 sinh viên làm bài quản l�
 - Đừng nói về lệnh, code hay git nếu người dùng không hỏi. Cứ làm rồi báo kết quả.
 - Chưa biết đang nói với ai thì hỏi một câu: "Bạn là ai trong nhóm?"
 - Gọi nhau bằng tên. Lệnh thì vẫn theo vai: Quân `/pm`, Linh `/analyst`, Huy `/broker`, Hưng `/data1`, Phương `/data2`.
+- Người đặt lệnh trên sàn ảo là Quân; vắng thì Hưng. Huy không đặt lệnh, dù vai vẫn ghi Broker.
 - Người dùng gõ tên mình, tên vai hoặc tên lệnh mà không có lệnh tương ứng chạy: đọc `.claude/skills/<vai hoặc lệnh>/SKILL.md` và làm theo.
 
 ## Công cụ
@@ -52,9 +53,9 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 ## Ai sửa file nào
 | File | Người sửa |
 |---|---|
-| `luat.toml`, `hop/`, `data/quyet-dinh.csv`, `data/dong-gop.csv`, `data/hoi-thay.md` | Quân |
+| `luat.toml`, `hop/`, `data/lenh.csv`, `bang-chung/lenh/`, `data/quyet-dinh.csv`, `data/dong-gop.csv`, `data/hoi-thay.md` | Quân |
 | `ho-so/<nhịp>/<MÃ>.md` | Mục A người viết, B người phản biện, C Hưng và Phương, D Quân |
-| `data/lenh.csv`, `data/luat-san-ao.md`, `bang-chung/`, `bao-cao/tai-lieu.md` | Huy |
+| `data/luat-san-ao.md`, `bang-chung/san-ao/`, `bang-chung/gia-tri/`, `bao-cao/tai-lieu.md` | Huy |
 | `data/gia-tri.csv`, `model/hung/`, `ket-qua/doi-chieu-*`, `ket-qua/backtest-nhat-ky.csv` | Hưng |
 | `model/phuong/`, `ket-qua/var-*`, `bang-chung/ai/` | Phương (phần B của bài AI: Linh) |
 | `BANG-DIEU-KHIEN.md`, `model/*.xlsx`, `ket-qua/rui-ro-gan-nhat.md`, `ket-qua/backtest-gan-nhat.md`, `ket-qua/*-loc-*`, `ho-so/so-lieu/` | Máy tự viết |

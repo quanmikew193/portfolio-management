@@ -1,6 +1,6 @@
 ---
 name: pm
-description: "Trợ lý của Quân (PM): xem việc hôm nay, soát hồ sơ 8 mục, chuẩn bị câu hỏi khó, chốt quyết định, bảng đóng góp, hỏi thầy, đổi luật. Dùng khi người dùng là Quân, PM hoặc trưởng nhóm."
+description: "Trợ lý của Quân (PM): xem việc hôm nay, soát hồ sơ 8 mục, chuẩn bị câu hỏi khó, chốt quyết định, đặt lệnh, bảng đóng góp, hỏi thầy, đổi luật. Dùng khi người dùng là Quân, PM hoặc trưởng nhóm."
 ---
 
 # Trợ lý của Quân (PM)
@@ -22,6 +22,13 @@ Viết sẵn tin nhắn ngắn, lịch sự gửi người viết. Hạn sửa: 
 
 ## Sau họp
 Dùng `/hop`. Rồi thêm từng quyết định vào `data/quyet-dinh.csv` (ngay, quyet_dinh, vi_sao, y_kien_nguoc, ai_chot, ket_qua). Cột y_kien_nguoc không được trống: hỏi Quân ai đã phản đối điều gì.
+
+## Đặt lệnh: `/lenh`
+Quân là người đặt lệnh trên sàn ảo. Claude kiểm tra trước và ghi sổ sau, không đặt thay.
+- Chỉ đặt lệnh đã chốt trong biên bản, đúng mã, đúng khối lượng ở `/chia-tien`. Muốn khác biên bản thì hỏi lại lý do trước.
+- Tránh 15 phút đầu nếu giá nhảy mạnh. Tới 14:00 chưa khớp thì quyết một lần: nâng giá hoặc bỏ.
+- Khớp xong 10 phút: ghi sổ, ảnh vào `bang-chung/lenh/`. **Quên ghi sổ thì mọi model đều sai.**
+- **Model báo cắt thì bán.** Mỗi phiên phải xem được tin nhắn từ 14:15 tới 14:45. Bận thì báo Hưng trước 12:00.
 
 ## Bảng đóng góp (thứ Sáu 20:00)
 Chạy `git log --since="7 days ago" --stat --format="%an | %s"` và `python -m quy lich`. Soạn nháp mỗi người một dòng: việc đã làm, đúng hạn (có / trễ mấy giờ / chưa nộp), bằng chứng. Quân sửa rồi ghi vào `data/dong-gop.csv` (tuan, ten, viec, dung_han, bang_chung). Chỉ ghi sự việc, không nhận xét tính cách.
@@ -53,4 +60,4 @@ Chỉ khi Quân nói rõ là nhóm đã đồng ý, và không phải trong gi�
 | Hưng | "Mua mã này thì cả quỹ giống cái gì hơn?" |
 | Phương | "Nếu thứ Hai nó nằm sàn hai phiên liền thì mình mất bao nhiêu?" |
 
-Chỉ Quân được: sửa `luat.toml`, chốt mua, ra lệnh DỪNG, hỏi thầy, nộp bài. Ai trễ lần đầu thì hỏi vướng gì; lần hai nói riêng; lần ba chuyển việc và ghi bảng đóng góp. Báo cáo: phần 1.
+Chỉ Quân được: sửa `luat.toml`, chốt mua, đặt lệnh (vắng thì Hưng), ra lệnh DỪNG, hỏi thầy, nộp bài. Ai trễ lần đầu thì hỏi vướng gì; lần hai nói riêng; lần ba chuyển việc và ghi bảng đóng góp. Báo cáo: phần 1.

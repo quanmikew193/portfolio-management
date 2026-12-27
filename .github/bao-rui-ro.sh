@@ -14,5 +14,5 @@ tieu="${tieu:0:200}"
 da_bao=$(gh issue list --label rui-ro --state all --limit 100 --json title -q '.[].title')
 if [[ $'\n'"$da_bao"$'\n' == *$'\n'"$tieu"$'\n'* ]]; then echo "Đã báo rồi: $tieu"; exit 0; fi
 gh label create rui-ro --color B3261E --description "Máy báo: có mã phải bán" --force
-{ cat "$tep"; printf '\n---\nMáy tự báo. Phương gõ `/rui-ro` xem lại một lần rồi gọi Huy. Bán xong thì đóng thẻ này.\n'; } > /tmp/bao-rui-ro.md
+{ cat "$tep"; printf '\n---\nMáy tự báo. Phương gõ `/rui-ro` xem lại một lần rồi gọi Quân. Bán xong thì đóng thẻ này.\n'; } > /tmp/bao-rui-ro.md
 gh issue create --label rui-ro --title "$tieu" --body-file /tmp/bao-rui-ro.md

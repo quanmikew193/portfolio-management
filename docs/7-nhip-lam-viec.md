@@ -1,14 +1,14 @@
 # 7. Nhịp làm việc
 
-Linh và Huy chọn cổ phiếu, đặt lệnh. Hưng và Phương làm hai model. Quân theo dõi chung. Claude làm phần nặng, mỗi người tự quyết và tự chịu trách nhiệm phần của mình.
+Linh và Huy chọn cổ phiếu. Hưng và Phương làm hai model. Quân theo dõi chung và đặt lệnh. Claude làm phần nặng, mỗi người tự quyết và tự chịu trách nhiệm phần của mình.
 
 ## 7.1 Ai làm gì
 
 | Ai | Việc chính | Claude làm | Bạn làm |
 |---|---|---|---|
-| **Quân** · PM | Theo dõi mọi người, hỗ trợ chiến lược, chốt mua hay không | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản | Hỏi, nghe, quyết, giữ luật |
+| **Quân** · PM | Theo dõi mọi người, hỗ trợ chiến lược, chốt mua hay không, đặt lệnh | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản, kiểm tra lệnh và ghi sổ | Hỏi, nghe, quyết, giữ luật, canh giá, đặt lệnh |
 | **Linh** · Analyst | Tìm cổ phiếu theo chiến lược, viết lý do | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
-| **Huy** · Analyst & Broker | Kiểm tra lại mã Linh tìm, tìm mã nhịp Tết, đặt lệnh | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, canh giá, đặt lệnh |
+| **Huy** · Analyst & Broker | Kiểm tra lại mã Linh tìm, tìm mã nhịp Tết | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, soát lệnh trước khi Quân đặt |
 | **Hưng** · Data 1, kết quả | Model danh mục: quỹ đang lãi hay lỗ, vì mã nào | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
 | **Phương** · Data 2, rủi ro | Model rủi ro: nếu sai thì mất bao nhiêu, mã nào phải cắt | VaR, tương quan, kiểm tra điểm cắt | Báo mã phải cắt, tính lại số của Hưng, bắt lỗi AI |
 
@@ -48,9 +48,9 @@ Cả hành trình nằm trong **một file**: `ho-so/nhip-2/FPT.md`. Mục A c�
 | Thứ Hai 21:00 | Quân | Soát 8 mục, trả bài thiếu | Người viết sửa trước 12:00 thứ Ba |
 | Thứ Ba 18:00 | Người phản biện | Nộp mục B | Có một lý do KHÔNG mua đủ mạnh |
 | Thứ Ba 18:00 | Hưng, Phương | Nộp mục C | Có số và **một câu nhận xét** của mỗi người |
-| **Thứ Ba 20:30** | Cả nhóm | Họp 45 phút, chốt 2 mã | Huy đọc lại lệnh cho Quân xác nhận |
+| **Thứ Ba 20:30** | Cả nhóm | Họp 45 phút, chốt 2 mã | Quân đọc lại lệnh, Huy soát |
 | Thứ Ba 21:30 | Quân | Biên bản, nhật ký quyết định | Đẩy lên repo |
-| Thứ Tư 9:15–14:30 | Huy | Mua, chụp màn hình, ghi lệnh | Tin KHỚP trong nhóm |
+| Thứ Tư 9:15–14:30 | Quân | Mua, chụp màn hình, ghi lệnh | Tin KHỚP trong nhóm |
 | Thứ Tư 15:30 | Phương | Kiểm tra điểm cắt đã vào bảng theo dõi | |
 | Thứ Sáu 17:00 | Hưng | Đối chiếu sổ lệnh với tài khoản game | Lệch 0 đồng, hoặc biết vì sao lệch |
 | Thứ Sáu 18:00 | Cả nhóm | Chấm khẩu vị rủi ro, 2 phút, chấm riêng | `/khau-vi` |
@@ -69,7 +69,7 @@ Tuần đầu nghỉ thứ Sáu 1/1 nên ba việc của thứ Sáu dời sang t
 | 15:00 | Huy | Chụp màn hình tài khoản | 2 phút |
 | 15:30 | Hưng | `/chot-ngay`, dán tin KẾT QUẢ | 5 phút |
 
-Quân và Linh không phải làm gì hằng ngày, ngoài đọc hai tin 14:15 và 15:30 trong nhóm.
+Linh không phải làm gì hằng ngày, ngoài đọc hai tin 14:15 và 15:30 trong nhóm. Quân cũng vậy, nhưng phải xem được tin nhắn từ 14:15 tới 14:45: có chữ **CẮT** là bán ngay.
 
 ## 7.5 Cuộc họp chốt: 45 phút, không hơn
 
@@ -78,7 +78,7 @@ Quân và Linh không phải làm gì hằng ngày, ngoài đọc hai tin 14:15 
 | 0–3 | Quân | Quỹ đang ở đâu, còn bao nhiêu ngân sách lỗ, tối nay chốt gì |
 | 3–35 | Mỗi mã 8 phút | Người viết 2 phút: vì sao mua, sự kiện ngày nào. Người phản biện 2 phút: vì sao KHÔNG. Hưng một phút, Phương một phút. Hỏi đáp 2 phút |
 | 35–43 | Quân | Hỏi 7 câu ở mục D, rồi chốt: mua mã nào, giá tối đa, khối lượng |
-| 43–45 | Huy | Đọc lại lệnh, Quân nói "đúng" |
+| 43–45 | Quân | Đọc lại lệnh, Huy soát và nói "đúng" |
 
 **Luật của cuộc họp**
 - Ai cũng đã đọc hồ sơ. Không đọc hồ sơ trong giờ họp.
@@ -91,9 +91,9 @@ Quân và Linh không phải làm gì hằng ngày, ngoài đọc hai tin 14:15 
 
 | Vắng | Người thay |
 |---|---|
-| Quân | Người phản biện của nhịp đó chốt lệnh |
+| Quân | Người phản biện của nhịp đó chốt, Hưng đặt lệnh |
 | Linh | Quân viết hoặc phản biện |
-| Huy | Hưng đặt lệnh, Quân phản biện |
+| Huy | Quân phản biện |
 | Hưng | Phương | 
 | Phương | Hưng |
 
@@ -108,7 +108,7 @@ TIN 8:45 6/1 | FPT: không có tin mới | VJC: báo sản lượng bay tháng 1
 MUA nhịp 2 | ABC 1.200 cp, tối đa 40.000 | cắt 37.200 | bán 43.800 | trước 14:30
 KHỚP 10:12 | MUA ABC 1.200 cp giá 39.900 | phí 143.640đ | ảnh: bang-chung/lenh/2027-01-06-ABC.png
 RỦI RO 14:15 12/1 | Quỹ 487,0tr (−13,0tr) | Còn 17,0tr tới mốc dừng | Việc cần làm: CẮT ABC
-CẮT ABC | bán hết 1.200 cp trước 14:45 | Huy xác nhận trong 5 phút
+CẮT ABC | bán hết 1.200 cp trước 14:45 | Quân xác nhận trong 5 phút
 DỪNG | quỹ lỗ 30,4tr | bán hết active | Quân xác nhận
 KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (−2,6%) | VN-Index −3,4%
 ```
@@ -121,7 +121,7 @@ KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (�
 | Giá ngày mua cao hơn giá tối đa | Không đuổi. 14:00 Quân quyết một lần: nâng giá hoặc bỏ |
 | Có tin lớn sau cuộc họp, trước giờ mua | Huy báo ngay. Quân giữ hoặc hủy lệnh, không tự đổi sang mã khác |
 | Tin quan trọng của mã đang giữ | Trong 2 giờ người viết hồ sơ trả lời một câu: luận điểm còn đúng không? Sai thì bán |
-| Sàn ảo lỗi, không đặt được lệnh | Chụp màn hình, thử lại sau 15 phút, tới 14:20 vẫn lỗi thì gọi Quân |
+| Sàn ảo lỗi, không đặt được lệnh | Chụp màn hình, thử lại sau 15 phút, tới 14:20 vẫn lỗi thì báo cả nhóm |
 | Claude hoặc nguồn giá hỏng | Tính tay theo [3.7](3-loc-co-phieu.md). Giá xem ở bảng điện |
 | Hai người cãi nhau không dứt | Mỗi người viết một câu: "tôi đổi ý nếu thấy…". Tìm đúng dữ liệu đó. Không có dữ liệu thì Quân chốt |
 

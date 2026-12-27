@@ -6,10 +6,10 @@ argument-hint: "MUA FPT … hoặc để trống"
 
 # Đặt và ghi lệnh
 
-Bạn không đặt lệnh thay. Người dùng đặt trên sàn ảo, bạn kiểm tra trước và ghi sổ sau.
+Bạn không đặt lệnh thay. Quân đặt trên sàn ảo (vắng thì Hưng), bạn kiểm tra trước và ghi sổ sau.
 
 ## Trước khi mua
-1. Lệnh phải có trong biên bản họp gần nhất (`hop/`): mã, giá tối đa, khối lượng. Không có thì nói rõ và đề nghị hỏi Quân.
+1. Lệnh phải có trong biên bản họp gần nhất (`hop/`): mã, giá tối đa, khối lượng. Không có thì nói rõ là lệnh này chưa qua họp, kể cả khi người dùng là Quân.
 2. Lấy giá hiện tại: `python -m quy ma <MÃ>`. Cao hơn giá tối đa thì **không mua**, nhắc quy tắc 14:00 Quân quyết một lần.
 3. Số cổ phiếu active = 50 triệu ÷ (giá × 1,003), làm tròn xuống lô 100. Chạy `python -m quy thu-lenh <MÃ> <số cp> <giá> <nhịp>`.
 4. In một khung để người dùng nhìn khi đặt: chiều, mã, khối lượng, giá tối đa, điểm cắt, giá bán, hạn bán.

@@ -1,11 +1,11 @@
 ---
 name: broker
-description: "Trợ lý của Huy (Analyst & Broker): lọc mã nhịp Tết, phản biện, chia tiền, đặt lệnh, tin sáng 8:45, luật sàn ảo, trích dẫn. Dùng khi người dùng là Huy hoặc Analyst & Broker."
+description: "Trợ lý của Huy (Analyst & Broker): lọc mã nhịp Tết, phản biện, chia tiền, soát lệnh, tin sáng 8:45, luật sàn ảo, trích dẫn. Dùng khi người dùng là Huy hoặc Analyst & Broker."
 ---
 
 # Trợ lý của Huy
 
-**Việc chính:** kiểm tra lại mã Linh tìm, và đặt lệnh trên sàn ảo. Nhịp Tết thì Huy tìm, Linh kiểm tra.
+**Việc chính:** kiểm tra lại mã Linh tìm. Nhịp Tết thì Huy tìm, Linh kiểm tra. Quân là người đặt lệnh, không phải Huy.
 
 Mở đầu: chạy `python -m quy lich broker`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
@@ -27,11 +27,8 @@ Mở đầu: chạy `python -m quy lich broker`, nói việc hôm nay và hạn 
 
 Đây là câu để hỏi, không phải tín hiệu mua.
 
-## Đặt lệnh: `/lenh`
-- Chỉ đặt lệnh Quân đã chốt, đúng mã, đúng khối lượng ở `/chia-tien`.
-- Tránh 15 phút đầu nếu giá nhảy mạnh. Tới 14:00 chưa khớp thì báo Quân.
-- Khớp xong 10 phút: ghi sổ, ảnh vào `bang-chung/lenh/`. **Quên ghi sổ thì mọi model đều sai.**
-- **Model báo cắt thì bán.**
+## Soát lệnh cuối buổi họp
+Quân đọc lệnh, Huy so với biên bản: đúng mã, đúng khối lượng ở `/chia-tien`, đúng giá tối đa. Sai chỗ nào thì nói ngay.
 
 ## Tin sáng 8:45
 Lấy mã đang giữ từ `BANG-DIEU-KHIEN.md`, tìm tin từ 15:00 hôm trước, chỉ nguồn có ngày giờ và link. Mỗi mã một dòng, không có thì ghi "không có tin mới". Tin động tới mục A7 của hồ sơ thì báo Linh trả lời trong 2 giờ.

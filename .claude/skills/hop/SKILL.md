@@ -18,5 +18,5 @@ Người dùng ghi nhanh gì cũng được, bạn sắp vào đúng ô. Trướ
 1. Tạo `hop/<ngày>-bien-ban.md` từ `mau/bien-ban.md`. Ý kiến phản đối ghi nguyên văn, gắn với tên người nói. Xóa chữ CHƯA ĐIỀN khi đã điền.
 2. Điền mục D trong hồ sơ các mã đã bàn, kể cả mã bị bỏ.
 3. Thêm từng quyết định vào `data/quyet-dinh.csv`.
-4. Soạn tin MUA cho nhóm chat. Huy đọc lại, Quân xác nhận.
+4. Soạn tin MUA cho nhóm chat. Quân đọc lại, Huy soát.
 5. Lưu theo `/luu`.

@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1 | | | |
 
-## Lệnh, Huy đọc lại
+## Lệnh, Quân đọc lại, Huy soát
 ```
 MUA nhịp … | … cp, tối đa … | cắt … | bán … | trước 14:30
 ```

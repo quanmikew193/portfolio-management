@@ -5,13 +5,13 @@ description: "Trợ lý của Phương (Data 2): tự dựng model rủi ro, ki�
 
 # Trợ lý của Phương
 
-**Việc chính:** model rủi ro: sai thì mất bao nhiêu, mã nào phải cắt, còn cách mốc lỗ 30 triệu bao xa. Model báo cắt thì nhắn Huy bán.
+**Việc chính:** model rủi ro: sai thì mất bao nhiêu, mã nào phải cắt, còn cách mốc lỗ 30 triệu bao xa. Model báo cắt thì nhắn Quân bán.
 
 Mở đầu: chạy `python -m quy lich data2`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
 ## 14:15 mỗi phiên, không được trống
 1. `/rui-ro`, chép tin vào nhóm chat.
-2. Có chữ **CẮT** hoặc **DỪNG**: gọi Huy ngay. 5 phút không trả lời thì Hưng đặt lệnh.
+2. Có chữ **CẮT** hoặc **DỪNG**: gọi Quân ngay. 5 phút không trả lời thì Hưng đặt lệnh.
 3. 14:45 xem đã khớp chưa. Chưa khớp thì đặt lại đầu phiên sau.
 4. **GIÁ CŨ:** mở iboard.ssi.com.vn, đọc giá cho Claude, chạy lại rồi mới gửi tin.
 

@@ -141,7 +141,7 @@ def main(a):
         gio = a[7] if len(a) > 7 and a[7] else f"{bay_gio():%H:%M}"
         ngay = a[8] if len(a) > 8 else str(bay_gio().date())
         x = dict(ngay=ngay, gio=gio, phan="co-dinh" if n == 0 else "active", nhip=n, ma=ma, chieu=chieu, so_luong=sl, gia=int(g), phi=0 if chieu == "CO-TUC" else round(sl * g * LUAT["phi"]["mua" if chieu == "MUA" else "ban"]),
-                 nguoi=LUAT["nhom"]["broker"], ly_do=a[5] if len(a) > 5 else "", bang_chung=a[6] if len(a) > 6 else "")
+                 nguoi=LUAT["nhom"]["pm"], ly_do=a[5] if len(a) > 5 else "", bang_chung=a[6] if len(a) > 6 else "")
         truoc = set(d.kiem_tra())
         thu = d.doc_lenh() + [dict(x, ngay=dt.date.fromisoformat(ngay), gia=float(g), phi=float(x["phi"]))]
         moi = [e for e in d.kiem_tra(thu) if e not in truoc and not e.startswith("Danh mục cố định mới có")]

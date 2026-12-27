@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 19:41 Chủ nhật 27/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 20:20 Chủ nhật 27/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 ## Sắp tới
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
-| ⬜ | 09:15 thứ Hai 28/12 | Huy | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
+| ⬜ | 09:15 thứ Hai 28/12 | Quân | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
 | ⬜ | 15:30 thứ Hai 28/12 | Hưng | Chốt ngày đầu tiên, chụp danh mục | `data/gia-tri.csv` | `/chot-ngay` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
 | ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 từ bộ lọc Tết (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |

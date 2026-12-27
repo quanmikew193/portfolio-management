@@ -17,10 +17,10 @@ Claude mở ra, nói hôm nay bạn có việc gì và làm cùng bạn. Lần �
 | Ai | Việc | Gõ |
 |---|---|---|
 | **Linh** | Lọc mã, viết lý do, định giá, chia tiền | `/analyst` → `/loc` → `/ho-so` → `/dinh-gia` → `/chia-tien` |
-| **Huy** | Kiểm tra lại mã của Linh, đặt lệnh. Nhịp Tết thì tự tìm mã | `/broker` → `/phan-bien` → `/lenh` |
+| **Huy** | Kiểm tra lại mã của Linh. Nhịp Tết thì tự tìm mã | `/broker` → `/phan-bien` |
 | **Hưng** | Tự dựng model danh mục, thử và cải thiện bộ lọc | `/data1` → `/model` → `/chot-ngay` |
 | **Phương** | Tự dựng model rủi ro, báo mã phải cắt | `/data2` → `/model` → `/rui-ro` |
-| **Quân** | Theo dõi, gỡ vướng, chốt mua | `/pm` → `/hop` |
+| **Quân** | Theo dõi, gỡ vướng, chốt mua, đặt lệnh | `/pm` → `/hop` → `/lenh` |
 
 Xong việc gì thì gõ `/luu`.
 
