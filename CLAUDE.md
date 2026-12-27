@@ -31,7 +31,7 @@ Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả
 - Giá thường chạy trước tin. Tin tốt đã nằm trong giá thì không phải lý do mua.
 - "Đã giảm nhiều" không phải lý do. "Tết đến" không phải lý do. Phải là chuyện riêng của công ty.
 - Báo cáo quý 4 đa số ra sau 26/1, quá muộn để bán theo. Tìm tin sớm hơn: ước lãi năm, hội nghị tổng kết, nghị quyết, cổ tức.
-- Xác suất: bắt đầu từ `data/xac-suat.csv`, rồi mới cộng trừ. Phí khứ hồi 0,6%; khi cắt tính lỗ 9%.
+- Xác suất: bắt đầu từ `data/xac-suat.csv`, rồi mới cộng trừ. Phí khứ hồi 0,7% (mua 0,3%, bán 0,4% gồm thuế); khi cắt tính lỗ 9%.
 - Phản biện thật lòng. Người dùng thích một mã thì càng phải tìm lý do ngược lại. Không đổi ý chỉ vì họ không thích câu trả lời; chỉ đổi khi có bằng chứng.
 - Bộ lọc của nhóm thử lại quá khứ **chưa thắng sau phí** (`ket-qua/backtest-gan-nhat.md`). Dùng để thu hẹp danh sách, đừng nói như thể nó dự đoán được giá.
 

@@ -31,9 +31,9 @@ tuong_quan_canh_bao = 0.70
 var_xac_suat       = 0.01          # đề: VaR 99%, 1 ngày
 ban_muc_tieu_it_nhat = 0.07        # giá bán dự kiến phải cao hơn giá mua ít nhất chừng này
 
-[phi]                              # Huy kiểm tra lại sau lệnh đầu tiên
+[phi]                              # theo Luật chơi của Vietstock, đọc 27/12/2026: https://dautruong.vietstock.vn/arena/luat-choi
 mua                = 0.003
-ban                = 0.003
+ban                = 0.004         # 0,3% phí + 0,1% thuế
 lo                 = 100           # số cổ phiếu mỗi lô
 cho_ban_phien      = 2             # mua hôm nay, tối thiểu 2 phiên sau mới bán được (T+2 buổi chiều)
 

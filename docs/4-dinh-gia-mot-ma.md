@@ -72,13 +72,13 @@ P/E nào?
 | Nhịp 2, 3: thị trường yếu, mã giảm từ 20% | 10 phiên | 47% | 31% | 34% | 33% |
 | Nhịp 2, 3: như trên | 15 phiên | 54% | 35% | 42% | 39% |
 
-Đọc bảng này kỹ: lợi thế có thật nhưng **mỏng**, và phí ăn mất 0,6 điểm %. Nhóm chỉ thắng nếu chọn mã tốt hơn mức trung bình.
+Đọc bảng này kỹ: lợi thế có thật nhưng **mỏng**, và phí mua cộng phí bán ăn mất 0,7 điểm %. Nhóm chỉ thắng nếu chọn mã tốt hơn mức trung bình.
 
 **Tính tay một lần cho hiểu.** Mua 47.100, bán 51.810 (+10%), cắt −7% (thực mất khoảng 9%), giữ 15 phiên, xác suất như quá khứ:
 
-> 42% × 10% − 39% × 9% + 19% × 0% − 0,6% = **+0,09%**
+> 42% × 10% − 39% × 9% + 19% × 0% − 0,7% = **−0,01%**
 
-Gần bằng không. Vậy câu duy nhất đáng hỏi người viết hồ sơ là: *điều gì ở mã này làm con số 42% của bạn cao hơn quá khứ?*
+Bằng không: chọn mã chỉ ở mức trung bình thì không có lãi. Vậy câu duy nhất đáng hỏi người viết hồ sơ là: *điều gì ở mã này làm con số 42% của bạn cao hơn quá khứ?*
 
 ## 4.5 Tờ 5: Lãi có thật không
 

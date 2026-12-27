@@ -18,7 +18,7 @@ VN30 = ["FPT", "VNM", "SAB", "MWG", "HPG", "VJC", "MSN", "GAS", "BSR", "GVR", "V
 
 
 def lenh(ngay, phan, nhip, ma, chieu, sl, gia, ly_do="có lý do"):
-    phi = 0 if chieu == "CO-TUC" else round(sl * gia * 0.003)
+    phi = 0 if chieu == "CO-TUC" else round(sl * gia * LUAT["phi"]["mua" if chieu == "MUA" else "ban"])
     return dict(ngay=ngay, gio="10:00", phan=phan, nhip=nhip, ma=ma, chieu=chieu, so_luong=sl, gia=float(gia), phi=float(phi), nguoi=LUAT["nhom"]["broker"], ly_do=ly_do, bang_chung="")
 
 
@@ -268,7 +268,7 @@ class BacktestVaChiaTien(unittest.TestCase):
         a = [[100, 100, 30]] * 3 + [[93, 93, 30], [86.5, 86.5, 30], [86, 86, 30]] + [[86, 86, 30]] * 6  # phiên 3, 4 nằm sàn
         k, lai = mot_lenh(a, 1, self.TS)
         self.assertEqual(k, 5)
-        self.assertAlmostEqual(lai, 0.86 * 0.997 / 1.003 - 1)
+        self.assertAlmostEqual(lai, 0.86 * (1 - LUAT["phi"]["ban"]) / (1 + LUAT["phi"]["mua"]) - 1)
 
     def test_mo_cua_tran_thi_khong_mua(self):
         from quy.backtest import mot_lenh

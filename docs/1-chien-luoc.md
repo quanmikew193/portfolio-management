@@ -34,7 +34,7 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Bất động sản đóng băng thì nợ xấu ngân hàng tăng; chủ đầu tư ngừng vay; tài sản bảo đảm cũng là nhà đất, phải hạ giá sâu mới bán được | Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm). Từ 20/11 tới 24/12: VCB −12,3%, BID −9,5%, CTG −7,6%, VN-Index −7,0% | **Không ngân hàng, không bất động sản** |
 | CTG thì sao | Trong 10 năm, khoảng 14–28/1 CTG hơn VN-Index 8 lần, tốt nhất nhóm ngân hàng; nhưng lần tệ nhất mất 11% | Ngoại lệ duy nhất, **chỉ ở nhịp 3**, khi đủ hai điều kiện ở mục 1.6 |
 | Lỗ tối đa 10% | 6 mã active cùng bị cắt mất khoảng 27 triệu | **Trần lỗ 50 triệu**, mốc dừng ở −30 triệu, cắt mỗi mã ở −7% |
-| Phải áp dụng kỹ thuật thực chiến, danh mục phải chất lượng và phải có lãi | Chạy lịch này với mã bốc thăm qua 9 mùa: trung bình −0,6% sau phí | Kế hoạch không tự sinh lãi. Lãi đến từ **chọn mã và bán đúng lúc**, nên mỗi mã phải qua đủ hồ sơ, phản biện, số liệu |
+| Phải áp dụng kỹ thuật thực chiến, danh mục phải chất lượng và phải có lãi | Chạy lịch này với mã bốc thăm qua 9 mùa: trung bình −1,0% sau phí | Kế hoạch không tự sinh lãi. Lãi đến từ **chọn mã và bán đúng lúc**, nên mỗi mã phải qua đủ hồ sơ, phản biện, số liệu |
 | Dùng AI để lọc cổ phiếu và hỗ trợ đầu tư | AI đọc nhanh và nhớ nhiều, nhưng có thể sai số liệu và rất dễ đồng ý với mình | Máy lọc, Claude phản biện, **người quyết** |
 | Xem quỹ lớn mua gì, mã nào chạy mạnh | Mua theo 10 mã quỹ gom nhiều nhất thua VN-Index trung bình 1,1 điểm % sau 20 phiên | Quỹ, khối ngoại, đồ thị chỉ để **tham khảo và phản biện** |
 | Không vội chọn mã, đây là công việc nhóm | | Mã nào cũng phải qua cuộc họp. Ai cũng được phản đối, Quân chốt |
@@ -152,8 +152,8 @@ Lịch sự kiện vĩ mô cần nhớ: [số liệu kinh tế quý 4 ra ngày 3
 ## 1.9 Kỳ vọng thật
 
 - Mục tiêu là **hơn VN-Index** và giữ lỗ dưới 50 triệu. Không ai được hứa chắc có lãi.
-- Lịch này với mã bốc thăm qua 9 mùa Tết: trung bình −0,6%. Đó là vạch xuất phát; nhóm phải tự tạo phần hơn.
-- Khoảng 3% số lần chạy thử vẫn có lúc lỗ quá 50 triệu, vì phần cố định không bán được. Trần lỗ là ngưỡng kiểm soát, không phải bảo đảm.
+- Lịch này với mã bốc thăm qua 9 mùa Tết: trung bình −1,0% sau phí. Đó là vạch xuất phát; nhóm phải tự tạo phần hơn.
+- Khoảng 3% tới 4% số lần chạy thử vẫn có lúc lỗ quá 50 triệu, vì phần cố định không bán được. Trần lỗ là ngưỡng kiểm soát, không phải bảo đảm.
 
 ## 1.10 Có nên mua theo quỹ lớn và khối ngoại
 

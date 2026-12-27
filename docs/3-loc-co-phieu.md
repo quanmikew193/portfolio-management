@@ -69,7 +69,7 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 
 **Cột phải nhìn kỹ là "Từ giữa tháng 12".** Sóng Tết mạnh nhất rơi vào 13–28/12. Mã đã chạy nhiều trong khoảng đó thì phần còn lại càng ít.
 
-**Nói thẳng với cả nhóm:** riêng điều kiện "khỏe hơn VN-Index" gần như không cho lợi thế. Trên 16.500 lần từ 2018, sau 10 phiên có 26% chạm +7% trước, 23% chạm −7% trước, lãi trung bình 0,3%, thấp hơn phí 0,6%. Vì vậy hồ sơ nhịp 1 **bắt buộc** có một chuyện riêng của công ty trong 31/12–15/1: đơn hàng, sản lượng bay, chốt cổ tức, kết quả tháng 12. Chỉ viết "Tết đến" thì Quân trả lại.
+**Nói thẳng với cả nhóm:** riêng điều kiện "khỏe hơn VN-Index" gần như không cho lợi thế. Trên 16.500 lần từ 2018, sau 10 phiên có 26% chạm +7% trước, 23% chạm −7% trước, lãi trung bình 0,3%, thấp hơn phí 0,7%. Vì vậy hồ sơ nhịp 1 **bắt buộc** có một chuyện riêng của công ty trong 31/12–15/1: đơn hàng, sản lượng bay, chốt cổ tức, kết quả tháng 12. Chỉ viết "Tết đến" thì Quân trả lại.
 
 ## 3.4 Bộ lọc 3: ngược số đông
 

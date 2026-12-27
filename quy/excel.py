@@ -15,7 +15,7 @@ from openpyxl.workbook.defined_name import DefinedName
 from . import nguon as ng_
 from .danhmuc import doc_gia_tri, doc_lenh, goc_vnindex, vi_the
 from .kieu import NGAY, PT1, PT2, SO0, SO1, SO2, dau_bang, ghi_chu, o, rong, tieu_de
-from .luat import DATA, GOC, LUAT, cac_phien, hom_nay
+from .luat import DATA, GOC, LUAT, cac_phien, hom_nay, pt
 from .ro import rf_nam
 
 TEP = GOC / "model" / "danh-muc-500tr.xlsx"
@@ -76,7 +76,7 @@ def tao(tep=None):
           ("Lỗ thực tế khi cắt (Realised loss at stop)", "Lo_cat_thuc", 0.09, PT1, "Đo trên 33.467 lần chạm −7% từ 2018, gồm trượt giá"), ("Xác suất VaR (VaR tail)", "p_VaR", R["var_xac_suat"], PT1, "99%, một ngày, theo đề"),
           ("Lợi suất trái phiếu 10 năm (10-year government bond yield)", "Loi_suat_TP", C["loi_suat_10_nam"], PT2, f"{C['ngay_loi_suat']:%d/%m/%Y}: {C['nguon_loi_suat']}"), ("Phần bù vỡ nợ quốc gia (Country default spread)", "Chenh_vo_no", C["chenh_vo_no"], PT2, C["nguon_phan_bu"]),
           ("Lãi suất phi rủi ro Rf (Risk-free rate)", "Rf", "=Loi_suat_TP-Chenh_vo_no", PT2, "Trừ phần bù vỡ nợ, vì phần bù rủi ro Việt Nam bên dưới đã tính rủi ro quốc gia"), ("Phần bù rủi ro thị trường (Equity risk premium)", "ERP", C["phan_bu_rui_ro"], PT2, C["nguon_phan_bu"]),
-          ("Lợi nhuận thị trường kỳ vọng E(Rm)", "E_Rm", "=Rf+ERP", PT2, "Một năm"), ("Số ngày nắm giữ (Holding days)", "So_ngay", C["so_ngay"], "0", "28/12/2026 tới 28/1/2027"), ("Phí mỗi chiều (Fee per side)", "Phi", LUAT["phi"]["mua"], PT2, "Theo game Vietstock, kiểm tra lại sau lệnh đầu")]
+          ("Lợi nhuận thị trường kỳ vọng E(Rm)", "E_Rm", "=Rf+ERP", PT2, "Một năm"), ("Số ngày nắm giữ (Holding days)", "So_ngay", C["so_ngay"], "0", "28/12/2026 tới 28/1/2027"), ("Phí mua (Buying fee)", "Phi", LUAT["phi"]["mua"], PT2, f"Theo Luật chơi của Vietstock. Phí bán {pt(LUAT['phi']['ban'], 1, False)}, đã gồm thuế")]
     for i, (a, ten, x, d, gc) in enumerate(ds):
         r = 5 + i
         o(ws, (r, 1), a)

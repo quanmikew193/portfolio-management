@@ -166,7 +166,7 @@ def tao(ma, nhip=2):
           ("Quá khứ: chạm điểm cắt trước", "=SUMIFS($L:$L,$G:$G,$B$9,$H:$H,$B$10,$I:$I,$B$11)", PT1, False, ""),
           ("Bạn tin: chạm giá bán trước (ĐIỀN)", "=B12", PT1, True, "Khác quá khứ thì viết lý do vào hồ sơ. Cao hơn quá 15 điểm % phải có bằng chứng mạnh"),
           ("Bạn tin: chạm điểm cắt trước (ĐIỀN)", "=B13", PT1, True, ""), ("Hết hạn mà chưa chạm gì: lãi giả định", 0, PT1, True, "Để 0% cho thận trọng"),
-          ("Phí mua và bán", f"={LUAT['phi']['mua'] + LUAT['phi']['ban']}", PT2, False, "Kiểm tra lại với game"),
+          ("Phí mua và bán", f"={LUAT['phi']['mua'] + LUAT['phi']['ban']}", PT2, False, f"Mua {pt(LUAT['phi']['mua'], 1, False)}, bán {pt(LUAT['phi']['ban'], 1, False)} gồm thuế, theo Luật chơi của Vietstock"),
           ("Lãi kỳ vọng sau phí", "=B14*B8+B15*(-0.09)+(1-B14-B15)*B16-B17", PT2, False, "Khi cắt tính lỗ 9% (đo thực tế trên 33.467 lần chạm), không phải 7%"),
           ("Được bao nhiêu khi đúng, trên mất khi sai", "=B8/0.09", SO2, False, "Nên trên 1"), ("Số tiền (đồng)", LUAT["von"]["moi_ma_active"], SO0, True, "Mỗi mã active"),
           ("Số cổ phiếu", "=FLOOR(B20/(1+0.003)/B5,100)", SO0, False, "Làm tròn xuống lô 100"), ("Mất bao nhiêu nếu bị cắt (đồng)", "=B21*B5*0.09", SO0, False, "Ngân sách mỗi mã 4,5 triệu")]

@@ -38,7 +38,7 @@ Trước khi chạy, viết một thẻ bốn dòng vào `model/<tên>/y-tuong.m
 
 - Mua xong hai phiên sau mới bán được. Biên độ HOSE 7%: ngày nằm sàn coi như không bán được, mở cửa trần coi như không mua được.
 - Tín hiệu lấy giá đóng cửa hôm nay thì mua sớm nhất là giá mở cửa hôm sau.
-- Phí 0,3% mỗi chiều. Giá phải là giá điều chỉnh cổ tức.
+- Phí mua 0,3%, bán 0,4% (gồm thuế). Giá phải là giá điều chỉnh cổ tức.
 - Báo cáo quý chỉ được dùng **từ ngày công bố**, không phải từ ngày cuối quý.
 - VN-Index bị vài mã rất lớn kéo. Vì vậy so thêm với **bốc thăm**: mua đều mọi mã đủ thanh khoản cùng ngày.
 - Dữ liệu chỉ có mã còn niêm yết, nên kết quả luôn đẹp hơn thật.

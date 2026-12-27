@@ -1,6 +1,6 @@
 # 10. Bằng chứng đứng sau từng con số
 
-Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp và trong báo cáo. Tất cả phép thử do nhóm chạy cùng Claude ngày 24–25/12/2026, bằng giá đóng cửa điều chỉnh từ VNDirect.
+Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp và trong báo cáo. Tất cả phép thử do nhóm chạy cùng Claude ngày 24–27/12/2026, bằng giá đóng cửa điều chỉnh từ VNDirect.
 
 ## 10.1 Giới hạn chung, phải nói trước
 
@@ -39,14 +39,14 @@ Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp v
 |---|---|
 | 33.467 lần mua ở điều kiện của nhóm, cắt khi đóng cửa dưới −7% | 38% bị chạm trong 21 phiên; giá bán trung bình −9,0%; 5% tệ nhất −12,5% |
 | 5% kịch bản xấu nhất của một mã bị bán quá tay | Không cắt: −19,5%. Có cắt: −11,2% |
-| Cả kế hoạch, mã bốc thăm, thị trường yếu từ 2018: có lúc lỗ quá 50 triệu | Không cắt lỗ: 7,9% số lần. Có cắt và có mốc dừng: 1,6% tới 3%, tùy cách thử. Tệ nhất −86 triệu |
+| Cả kế hoạch, mã bốc thăm, từ 2018, trừ phí của game: có lúc lỗ quá 50 triệu | Thị trường yếu, không cắt lỗ: 9,9% số lần. Có cắt và có mốc dừng: 1,5% tới 3%, tùy cách thử. Tính cả lúc bình thường: 4,3%, tệ nhất −86 triệu |
 | 34 mã lớn, 2017 tới 12/2026: mua giá mở cửa, tới cuối phiên đầu tiên được bán (T+2) đã lỗ từ 7% | Mua thứ Ba 2,8% số lần, thứ Tư 3,1%, thứ Năm 5,8%. Lúc thị trường yếu: 4,0%, 4,3% và 8,6%. Phần lớn các tuần thứ Năm vẫn bình thường; khác biệt nằm ở những thứ Hai giảm mạnh |
-| Cũng 34 mã đó, giữ tối đa 15 phiên, cắt −7%, trừ phí | Trung bình mua thứ Tư +0,3%, thứ Năm −0,1%. Lúc thị trường yếu: +1,1% và −0,1% |
+| Cũng 34 mã đó, giữ tối đa 15 phiên, cắt −7%, trừ phí | Trung bình mua thứ Tư +0,2%, thứ Năm −0,2%. Lúc thị trường yếu: +1,0% và −0,2% |
 | Tháng 3/2020 | Một rổ VN30 kiểu của nhóm mất khoảng 27% trong một tháng |
 
 ## 10.5 Chạm giá bán trước hay chạm điểm cắt trước
 
-HOSE, mã khớp từ 20 tỷ mỗi phiên, từ 2018, trước phí 0,6%. Bảng đầy đủ: [data/xac-suat.csv](../data/xac-suat.csv).
+HOSE, mã khớp từ 20 tỷ mỗi phiên, từ 2018, trước phí 0,7%. Bảng đầy đủ: [data/xac-suat.csv](../data/xac-suat.csv).
 
 | Tình huống | Số lần | Sau | Bán ở | Chạm bán trước | Chạm −7% trước | Lãi trung bình |
 |---|---|---|---|---|---|---|
@@ -61,7 +61,9 @@ HOSE, mã khớp từ 20 tỷ mỗi phiên, từ 2018, trước phí 0,6%. Bản
 
 ## 10.6 Cả lịch giao dịch, mã bốc thăm
 
-Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên trong từng nhóm hợp lệ, trừ phí: **trung bình −0,6%**. Nếu dồn cả active vào nhóm Tết: −1,2%.
+Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên trong từng nhóm hợp lệ, trừ phí của game: **trung bình −1,0%**, lãi 4 trên 9 mùa. Nếu dồn cả active vào nhóm Tết: −1,6%.
+
+Bản trước ghi −0,6% và −1,2% vì tính phí thấp hơn phí của game. Chạy lại ngày 27/12 với phí mua 0,3%, bán 0,4% và lịch mua thứ Tư.
 
 ## 10.7 Value, quỹ, ngành, CTG
 
@@ -91,6 +93,6 @@ Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên tron
 
 ## 10.9 Chưa kiểm chứng được
 
-- Luật của sàn ảo: phí, số ngày chờ bán, loại lệnh. Huy trả lời trước 12:00 thứ Bảy.
+- Ngày cổ phiếu về trong sàn ảo. [Luật](../data/luat-san-ao.md) ghi 11:30 của phiên thứ hai sau ngày mua, nhưng nhóm chưa nhìn tận mắt. Huy xem lúc 13:05 thứ Tư 30/12.
 - HOSE nghỉ 1/1/2027: nhóm chưa thấy thông báo chính thức. Huy kiểm tra.
 - [Mã từ HNX chuyển sang HOSE từ 28/12](https://thoibaotaichinhvietnam.vn/hose-cong-bo-quy-dinh-giao-dich-co-phieu-chuyen-san-tu-hnx-208415.html) có được tính là "thuộc VN-Index" theo đề không. Hỏi thầy, hoặc tránh các mã này.

@@ -53,7 +53,7 @@ Nhóm dùng dòng dưới. Lý do: đo trên 33.467 lần một mã HOSE chạm 
 
 - **Chặt hơn (−5%)** thì bị nhiễu hất ra. Một mã biến động 2% mỗi ngày, sau 10 phiên lệch khoảng 6% là chuyện bình thường.
 - **Lỏng hơn (−10%)** thì 6 mã cùng cắt mất khoảng 36 triệu tính cả trượt giá, vượt mốc dừng 30 triệu.
-- **Có cắt so với không cắt:** 5% kịch bản xấu nhất của một mã bị bán quá tay nhẹ đi từ −19,5% còn −11,2%. Trong các giai đoạn thị trường yếu, số lần cả quỹ có lúc lỗ quá 10% giảm từ 7,9% còn 1,6%.
+- **Có cắt so với không cắt:** 5% kịch bản xấu nhất của một mã bị bán quá tay nhẹ đi từ −19,5% còn −11,2%. Trong các giai đoạn thị trường yếu, số lần cả quỹ có lúc lỗ quá 10% giảm từ 9,9% còn 1,5%.
 - **Cái giá:** khoảng 38% số mã chạm −7% trong một tháng, có mã bị cắt rồi mới hồi. Đó là phí bảo hiểm, không phải sai lầm. Trong báo cáo, liệt kê đủ các lần này.
 
 ## 2.5 Thủ tục cắt lỗ, theo phút
