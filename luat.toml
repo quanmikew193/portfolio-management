@@ -44,22 +44,22 @@ nop_bai            = 2027-03-31
 ngay_nghi          = [2027-01-01]  # Huy đối chiếu thông báo của HOSE
 
 [nhip.1]
-ten                = "Sóng Tết"
+ten                = "Theo xu hướng"
 mua                = 2026-12-31
 ban_muon_nhat      = 2027-01-15
-bo_loc             = "tet"
+bo_loc             = "khung"         # Quân quyết 28/12: chỉ mua mã đang tăng, docs/3-loc-co-phieu.md mục 3.4
 
 [nhip.2]
-ten                = "Ngược số đông"
+ten                = "Theo xu hướng"
 mua                = 2027-01-06      # thứ Tư: chiều thứ Sáu đã bán được, không kẹt qua cuối tuần
 ban_muon_nhat      = 2027-01-28
-bo_loc             = "nguoc-dong"
+bo_loc             = "khung"
 
 [nhip.3]
-ten                = "Ngược số đông"
+ten                = "Theo xu hướng"
 mua                = 2027-01-13
 ban_muon_nhat      = 2027-01-28
-bo_loc             = "nguoc-dong"
+bo_loc             = "khung"
 
 [loc]
 gia_tu             = 2024-01-02    # phiên đầu tiên của năm 2024, đề yêu cầu
@@ -68,7 +68,7 @@ ngoai_le           = ["CTG"]       # chỉ ở nhịp 3 và chỉ khi đủ hai 
 theo_doi           = ["VIC"]       # Quân quyết 28/12: xếp riêng, không coi là bất động sản. Chỉ theo dõi, chưa mua
 thanh_khoan        = 20            # tỷ đồng khớp lệnh mỗi phiên, trung bình 20 phiên
 giam_60_phien      = -0.20         # bộ lọc ngược số đông
-thi_truong_yeu     = -0.15         # chỉ mua nhịp 2, 3 khi VN-Index thấp hơn đỉnh một năm từ chừng này
+thi_truong_yeu     = -0.15         # bộ lọc ngược số đông chỉ mở khi VN-Index thấp hơn đỉnh một năm từ chừng này
 hang_toi_da        = 30            # chỉ ưu tiên chừng này mã thanh khoản lớn nhất
 han_bao_cao_q4     = 2027-01-26    # muốn công ty ra báo cáo trước ngày này
 no_rong_toi_da     = 1.0           # nợ vay trừ tiền mặt, chia vốn chủ

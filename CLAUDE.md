@@ -27,7 +27,8 @@ Chạy từ thư mục gốc: `python -m quy <lệnh>` (không có `python` thì
 Người dùng muốn làm trái luật: nói rõ trái luật nào, hậu quả bằng số tiền, rồi để họ mang ra họp.
 
 ## Cách nghĩ khi phân tích một mã
-- Triết lý: value theo hướng ngược số đông. Rẻ là rẻ so với **chính nó 3 năm qua**. Hàng chu kỳ (dầu khí, thép, hóa chất) và lãi đột biến thì xem P/B.
+- **Phần active (Quân quyết 28/12):** chỉ mua mã đang có xu hướng tăng, theo khung ở `docs/3-loc-co-phieu.md` mục 3.4. Không đề xuất mã đang rơi, kể cả khi rẻ hay đạt điểm cao ở bộ lọc ngược số đông.
+- Triết lý chung: value theo hướng ngược số đông. Rẻ là rẻ so với **chính nó 3 năm qua**. Hàng chu kỳ (dầu khí, thép, hóa chất) và lãi đột biến thì xem P/B.
 - Hỏi theo thứ tự: ai đang bán và vì sao → rẻ thật không → lãi quý 4 → **sự kiện có ngày** trong thời gian giữ → sai thì sao.
 - Giá thường chạy trước tin. Tin tốt đã nằm trong giá thì không phải lý do mua.
 - "Đã giảm nhiều" không phải lý do. "Tết đến" không phải lý do. Phải là chuyện riêng của công ty.

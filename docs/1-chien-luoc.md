@@ -9,7 +9,7 @@ Tên trong báo cáo: **contrarian value**, chọn cổ phiếu giá rẻ (value
 | | Làm gì | Vì sao |
 |---|---|---|
 | **Mua gì** | Công ty lớn, đang có lãi, giá rẻ so với chính nó trong 3 năm qua. Không ngân hàng, bất động sản | Lãi suất cao thì cổ phiếu đắt (growth) giảm mạnh hơn: mục 1.4. Ngân hàng, bất động sản: mục 1.6 |
-| **Mua lúc nào** | Khi VN-Index thấp hơn đỉnh từ 15%, chia ba nhịp | Lúc sợ người ta bán cả mã tốt, mà không ai biết đáy ở đâu: mục 1.5 |
+| **Mua lúc nào** | Chia ba nhịp. Phần active chỉ mua mã **đang có xu hướng tăng**, không bắt đáy (Quân quyết 28/12) | Không ai biết đáy ở đâu: mục 1.5 |
 | **Bán lúc nào** | Có tin tốt và giá tới mức đã định; giảm 7%; hoặc hết ngày 28/1 | Chỉ có một tháng, sai thì phải dừng sớm: mục 1.7 và [trang 2](2-chia-tien-va-rui-ro.md) |
 
 **Đề của thầy ảnh hưởng tới chiến lược thế nào**
@@ -28,9 +28,10 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Quân nói | Đối chiếu số liệu | Luật của nhóm |
 |---|---|---|
 | Lãi suất như hiện tại thì không có lý do gì trộn value với growth | Từ đầu 2026 tới 24/12, không tính ngân hàng: mã P/E thấp giảm 21%, mã P/E cao giảm 37% (trung vị). Nhưng xét từng quý chỉ hơn 5 trên 11 lần | **Theo value.** Lợi ích chính là đỡ rơi, không phải ăn nhanh |
-| Đánh theo mùa, đi trước thị trường ở nhóm hưởng lợi Tết: bia, hàng thiết yếu, hàng không | Trong đúng khung 28/12 tới 28/1, rổ Tết **thua** VN-Index 8 trên 9 mùa (mục 1.11). Sóng mạnh nhất là 13–28/12, trước khi nhóm được mua | Tết chỉ giữ **nhịp 1**, 100 triệu, bán muộn nhất 15/1, cộng 2–3 mã có chuyện Tết trong phần cố định |
+| Đánh theo mùa, đi trước thị trường ở nhóm hưởng lợi Tết: bia, hàng thiết yếu, hàng không | Trong đúng khung 28/12 tới 28/1, rổ Tết **thua** VN-Index 8 trên 9 mùa (mục 1.11). Sóng mạnh nhất là 13–28/12, trước khi nhóm được mua | Chuyện Tết nằm ở 2–3 mã trong phần cố định. **Nhịp 1** từ 28/12 chọn theo xu hướng tăng, vẫn bán muộn nhất 15/1 |
 | Khẩu vị rủi ro cao, kể cả khi môi trường không thuận | Liều ở phần không bán được là tự trói tay | Rủi ro cao **dồn vào 300 triệu active**; phần cố định giữ chắc |
-| Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Đó là trước phí và chưa cắt lỗ; tính đủ thì chưa thắng ([10.2](10-bang-chung.md)). Lúc bình thường chỉ 45% | **Nhịp 2 và 3**: chỉ mã lớn, chỉ khi thị trường yếu, và phải có lý do riêng để hồi |
+| Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Đó là trước phí và chưa cắt lỗ; tính đủ thì chưa thắng ([10.2](10-bang-chung.md)). Lúc bình thường chỉ 45% | Luật cũ của nhịp 2 và 3, **bỏ từ 28/12** (dòng dưới) |
+| Ba nhịp active phải thấy xu hướng tăng về kỹ thuật mới mua, không nhảy vào bắt đáy nữa vì đã có FPT (28/12) | Claude thử trên giá 2018–2026: mã đạt khung ít bị cắt lỗ hơn mua bừa khoảng 3 điểm %, nhưng lãi trung bình không hơn | **Cả ba nhịp** theo khung ở [trang 3](3-loc-co-phieu.md), mục 3.4 |
 | Bất động sản đóng băng thì nợ xấu ngân hàng tăng; chủ đầu tư ngừng vay; tài sản bảo đảm cũng là nhà đất, phải hạ giá sâu mới bán được | Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm). Từ 20/11 tới 24/12: VCB −12,3%, BID −9,5%, CTG −7,6%, VN-Index −7,0% | **Không ngân hàng, không bất động sản** |
 | CTG thì sao | Trong 10 năm, khoảng 14–28/1 CTG hơn VN-Index 8 lần, tốt nhất nhóm ngân hàng; nhưng lần tệ nhất mất 11% | Ngoại lệ duy nhất, **chỉ ở nhịp 3**, khi đủ hai điều kiện ở mục 1.6 |
 | VIC không phải bất động sản, cũng không giống ngành nào: quyết định lớn của Nhà nước tác động thẳng vào nó, "BUY VIC = BUY NATION". Nhưng đang ở đỉnh nên không đu | 250 phiên tới 25/12: tương quan của VIC với từng mã trong 15 mã bất động sản khác trung bình 0,16, còn các mã đó với nhau 0,47. VIC cũng gần như không đi cùng phần còn lại của VN-Index (0,13) | **Xếp riêng, chỉ theo dõi, chưa mua**: mục 1.6 |
@@ -86,14 +87,14 @@ Sách giáo khoa giả định giá phản ánh thông tin và nhà đầu tư l
 - **Sai thì còn dừng kịp.** Nhịp đầu sai cả hai mã thì mất khoảng 9 triệu. Dồn 300 triệu vào một ngày mà sai thì mất khoảng 27 triệu.
 - **Không lãi hơn, nhưng lỗ ít hơn.** Thử 12 lần thị trường ở đáy: lãi trung bình gần bằng nhau. Lần tệ nhất, chia nhịp lỗ 6,0%, mua một lần lỗ 10,2%.
 
-| | Cố định | Nhịp 1: Sóng Tết | Nhịp 2: Ngược số đông | Nhịp 3: Ngược số đông |
+| | Cố định | Nhịp 1 | Nhịp 2 | Nhịp 3 |
 |---|---|---|---|---|
 | Tiền | 200 triệu | 100 triệu | 100 triệu | 100 triệu |
 | Ngày mua | Thứ Hai 28/12 | Thứ Năm 31/12 | Thứ Tư 6/1 | Thứ Tư 13/1 |
-| Mua gì | 5 mã VN30: rẻ, lãi không giảm, nợ thấp, ít biến động; 2–3 mã có chuyện Tết | 2 mã đi lại hoặc ăn uống **đang khỏe hơn VN-Index** | 2 mã lớn bị bán quá tay, quý 4 dự báo tốt | 2 mã tương tự, hoặc CTG nếu đủ điều kiện |
+| Mua gì | 5 mã VN30: rẻ, lãi không giảm, nợ thấp, ít biến động; 2–3 mã có chuyện Tết | Tối đa 2 mã **đang có xu hướng tăng**, theo [khung chọn mã](3-loc-co-phieu.md) mục 3.4 | Như nhịp 1 | Như nhịp 1, hoặc CTG nếu đủ điều kiện |
 | Bán | Không được bán | Muộn nhất thứ Sáu 15/1 | Khi tin ra, chạm giá bán, hoặc chạm điểm cắt; muộn nhất 28/1 | Như nhịp 2 |
 | Vì sao lúc đó | Đề bắt buộc | Phiên cuối năm; nhóm đi lại và ăn uống giữ ngang VN-Index tới khoảng 15/1 rồi hụt dần | Đủ thời gian viết hồ sơ sau kỳ nghỉ, còn 16 phiên để giá phản ứng | Ước lãi cả năm bắt đầu ra nhiều; vẫn còn 11 phiên |
-| Bỏ nhịp này khi | Không bỏ được | Không có mã nào vừa khỏe hơn VN-Index vừa có lý do riêng | VN-Index hồi lên, còn cách đỉnh dưới 15%; hoặc không hồ sơ nào đủ 8 mục | Đã chạm mốc dừng; hoặc không hồ sơ nào đạt |
+| Bỏ nhịp này khi | Không bỏ được | Không mã nào trong danh sách chờ đạt biểu đồ | Như nhịp 1 | Đã chạm mốc dừng; hoặc không mã nào đạt biểu đồ |
 
 **Không có mã đạt thì giữ tiền**, bỏ nhịp đó.
 
@@ -189,6 +190,6 @@ Trước Tết người dân mua sắm và đi lại nhiều, công ty bán đư
 
 **Vậy có nên chạy theo không? Không**, và lý do chính là dữ liệu: lúc nhóm được mua thì đã muộn, kể cả năm thị trường yếu như 2019 và 2023. Thị trường khó chỉ làm rủi ro lớn hơn. Cũng không phải vì dân ít mua sắm: bán lẻ và dịch vụ 11 tháng [tăng 13,9%](https://thoibaotaichinhvietnam.vn/infographics-ban-le-hang-hoa-va-doanh-thu-dich-vu-tieu-dung-11-thang-tang-13-9-207922.html), nhưng tin ai cũng biết thì giá đã tăng trước rồi.
 
-Nhóm chỉ để 100 triệu ở nhịp 1, nhiều nhất 2 mã đi lại hoặc ăn uống đang khỏe hơn VN-Index và có lý do riêng, bán trước 15/1. Không có mã ổn thì bỏ.
+Vì vậy nhịp 1 không chạy theo sóng Tết. Từ 28/12 cả ba nhịp chọn mã theo khung ở [trang 3](3-loc-co-phieu.md), mục 3.4.
 
 Cách đo từng con số và giới hạn của chúng: [10. Bằng chứng](10-bang-chung.md).

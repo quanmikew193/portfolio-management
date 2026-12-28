@@ -26,13 +26,13 @@ Xong việc gì thì gõ `/luu`.
 
 ## Chiến lược trong một phút
 
-Mua công ty lớn đang bị bán rẻ vì cả thị trường sợ. Chia ba nhịp vì không ai biết đáy ở đâu. Giảm 7% thì cắt.
+Phần cố định giữ công ty lớn cho chắc. Phần active chỉ mua mã đang có xu hướng tăng, không bắt đáy, chia ba nhịp. Giảm 7% thì cắt.
 
 | | Cố định | Nhịp 1 | Nhịp 2 | Nhịp 3 |
 |---|---|---|---|---|
 | **Tiền** | 200 triệu | 100 triệu | 100 triệu | 100 triệu |
 | **Mua** | 28/12, 5 mã VN30 | 31/12, 2 mã | 6/1, 2 mã | 13/1, 2 mã |
-| **Kiểu mã** | Rẻ, chắc, ít biến động | Đi lại, ăn uống đang khỏe hơn VN-Index | Mã lớn bị bán quá tay, có sự kiện có ngày | Như nhịp 2 |
+| **Kiểu mã** | Rẻ, chắc, ít biến động | Đang có xu hướng tăng, theo [khung chọn mã](docs/3-loc-co-phieu.md) mục 3.4 | Như nhịp 1 | Như nhịp 1 |
 | **Bán** | Không được bán | Muộn nhất 15/1 | Muộn nhất 28/1 | Muộn nhất 28/1 |
 
 - **Không** ngân hàng, bất động sản. Không mua thêm để hạ giá vốn. Tối đa 2 mã một ngành.

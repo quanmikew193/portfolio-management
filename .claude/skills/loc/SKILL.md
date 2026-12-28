@@ -8,7 +8,11 @@ argument-hint: "co-dinh | tet | nguoc-dong"
 
 Đọc `docs/3-loc-co-phieu.md` mục 3.5 và 3.6 trước.
 
-1. Chọn bộ lọc: `co-dinh` (rổ cố định), `tet` (nhịp 1), `nguoc-dong` (nhịp 2, 3). Không rõ thì chạy `python -m quy lich` xem đang ở nhịp nào.
+**Phần active, cả ba nhịp:** làm theo khung ở `docs/3-loc-co-phieu.md` mục 3.4 (danh sách chờ 6 mã, rồi nhìn biểu đồ). Hỏi người dùng mã họ đang nghĩ tới, cùng họ đi từng điều kiện, nói rõ đạt hay chưa. Hai bộ lọc `tet` và `nguoc-dong` từ 28/12 chỉ để tham khảo: mã trong `nguoc-dong` là mã đang rơi, đừng đề xuất mua.
+
+Các bước dưới đây dùng khi chạy bộ lọc:
+
+1. Chọn bộ lọc: `co-dinh` (rổ cố định), `tet`, `nguoc-dong`. Không rõ thì chạy `python -m quy lich` xem đang ở nhịp nào.
 2. Chạy `python -m quy loc <bộ lọc>`. Kết quả tự lưu trong `ket-qua/`.
 3. Kể lại trong 5 dòng: bao nhiêu mã vào, bao nhiêu ra, mã nào 4/4, mã nào có cảnh báo và **vì sao cảnh báo đó quan trọng**. Bộ lọc ngược số đông: nói VN-Index đang cách đỉnh bao nhiêu và bộ lọc có đang mở không (ngưỡng 15%).
 4. Hỏi người dùng muốn xem kỹ những mã nào (gợi ý lấy 5–6 mã đầu bảng, không quá 2 mã một ngành). **Riêng bộ lọc cố định: chỉ trình bày theo điểm số, không khuyên chọn mã nào.**

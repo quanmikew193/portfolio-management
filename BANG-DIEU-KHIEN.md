@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 20:59 thứ Hai 28/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 21:04 thứ Hai 28/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -27,9 +27,9 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: SSI ngày 28/12.
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
 |---|---|---|---|---|---|
 | Cố định | 28/12 | giữ tới 28/1 | 200 | 207,3 | FPT, MWG, SAB, VJC, VNM |
-| Nhịp 1: Sóng Tết | 31/12 | 15/1 | 100 | 0,0 | – |
-| Nhịp 2: Ngược số đông | 6/1 | 28/1 | 100 | 0,0 | – |
-| Nhịp 3: Ngược số đông | 13/1 | 28/1 | 100 | 0,0 | – |
+| Nhịp 1: Theo xu hướng | 31/12 | 15/1 | 100 | 0,0 | – |
+| Nhịp 2: Theo xu hướng | 6/1 | 28/1 | 100 | 0,0 | – |
+| Nhịp 3: Theo xu hướng | 13/1 | 28/1 | 100 | 0,0 | – |
 
 ## ⏰ Quá hạn, chưa thấy file
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
@@ -53,7 +53,7 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: SSI ngày 28/12.
 | ✅ | 09:15 thứ Hai 28/12 | Quân | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
 | ⬜ | 15:30 thứ Hai 28/12 | Hưng | Chốt ngày đầu tiên, chụp danh mục | `data/gia-tri.csv` | `/chot-ngay` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
-| ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 từ bộ lọc Tết (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |
+| ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |
 | ▫️ | 21:00 thứ Hai 28/12 | Quân | Soát 8 mục từng hồ sơ, bài thiếu trả lại (sửa trước 12:00 thứ Ba) | – | `/pm` |
 
 ## Sắp tới

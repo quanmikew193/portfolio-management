@@ -38,7 +38,7 @@ Muốn vào thẳng một việc:
 
 | Gõ | Khi | Ra cái gì |
 |---|---|---|
-| `/loc nguoc-dong` | Tìm mã | Bảng lọc trong `ket-qua/` |
+| `/loc` | Tìm mã | Cùng bạn đi từng điều kiện trong khung chọn mã |
 | `/ho-so FPT 2` | Viết hồ sơ nhịp 2 | `ho-so/nhip-2/FPT.md`, có sẵn số liệu |
 | `/dinh-gia FPT 2` | Định giá | File Excel trong `ho-so/dinh-gia/` |
 | `/phan-bien FPT 2` | Phản biện | Mục B của hồ sơ |

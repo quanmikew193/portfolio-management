@@ -16,7 +16,7 @@ File riêng để ở `model/hung/` và `model/phuong/`: máy không bao giờ g
 |---|---|---|
 | 1. Chép lại | Tự tính lãi lỗ quỹ, khớp `python -m quy rui-ro` | Tự tính beta và VaR 5 mã, khớp `python -m quy ro` |
 | 2. Hiểu | Tách lãi lỗ: do thị trường, do ngành, do chọn mã | Ngày xấu nhất từng xảy ra thì quỹ mất bao nhiêu, vì mã nào |
-| 3. Thêm một ý | Chấm điểm mã theo chiến lược, thử bằng backtest | Cắt −7% có tốt hơn −10% không, kẹt sàn hai phiên thì sao |
+| 3. Thêm một ý | Lọc mã theo khung ở `docs/3` mục 3.4, thử bằng backtest | Mỗi nhịp 1 hay 2 mã; bán khi đóng cửa dưới MA20; kẹt sàn hai phiên thì sao |
 | 4. Tự chạy | Nối vào `/loc` để Linh và Huy dùng | Nối vào `/rui-ro` lúc 14:15 |
 
 Chưa khớp bậc 1 thì chưa lên bậc 2.
@@ -70,7 +70,10 @@ Bốn luật tự đặt: tối đa 4 ngưỡng · ít nhất 5 đợt, vì các
 
 Nói thật cho người dùng biết: **bản cơ bản chưa đạt.** Cả hai bộ lọc đều không thắng sau khi trừ phí, cắt −7% và tính ngày kẹt sàn (xem `ket-qua/backtest-gan-nhat.md`). Riêng tín hiệu ngược số đông, nếu giữ 20 phiên và không cắt, hơn VN-Index khoảng 2 điểm % trước phí; cắt lỗ ăn mất phần lớn, đổi lại quỹ không lỗ quá sâu. Vì vậy bộ lọc chỉ dùng để **thu hẹp danh sách**, và đây là việc hay nhất để Hưng và Phương cải thiện.
 
-Ba câu đáng thử trước: thêm điều kiện "lãi vẫn tăng" có giúp không · chờ một phiên ngừng rơi rồi mua có giúp không · cắt lỗ theo độ rung của từng mã thay vì −7% cho mọi mã.
+Từ 28/12, phần active chọn mã theo khung ở `docs/3-loc-co-phieu.md` mục 3.4, nên ba câu đáng thử trước đổi thành:
+- **Hưng:** nhiều mã cùng đạt khung thì ưu tiên mã nào, so với chọn bừa trong các mã đạt?
+- **Phương:** mỗi nhịp mua 1 hay 2 mã thì cả quỹ dễ chạm mốc lỗ 30 triệu tới đâu? Tính cả 5 mã đang giữ.
+- **Phương:** bán luôn khi giá đóng cửa dưới MA20 có hơn chỉ cắt ở −7% không?
 
 ## 7. API và tự động hóa
 

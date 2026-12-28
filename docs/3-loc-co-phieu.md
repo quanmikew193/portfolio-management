@@ -5,8 +5,8 @@ Máy đi từ 400 mã xuống còn khoảng 10. Người đi từ 10 xuống cò
 | Bộ lọc | Dùng cho | Ai chạy | Gõ | Khi nào |
 |---|---|---|---|---|
 | Rổ cố định | 5 mã mua 28/12 | Linh | `/loc co-dinh` | Tối 25/12 |
-| Sóng Tết | Nhịp 1 | Huy | `/loc tet` | Chiều thứ Hai 28/12 |
-| Ngược số đông | Nhịp 2, nhịp 3 | Linh | `/loc nguoc-dong` | Chiều thứ Hai 4/1 và 11/1 |
+| **Khung chọn mã active** ([mục 3.4](#34-khung-chọn-mã-active-dùng-cho-cả-ba-nhịp)) | Cả ba nhịp | Linh, Huy | Nhìn biểu đồ ngày | Danh sách chờ trước tối 30/12, xem biểu đồ tối 30/12, 5/1, 12/1 |
+| Sóng Tết, ngược số đông | Chỉ để tham khảo từ 28/12 | | `/loc tet`, `/loc nguoc-dong` | |
 
 Kết quả tự lưu vào `ket-qua/`, có ngày trong tên file, và là phụ lục có sẵn cho báo cáo. Chạy sau 15:30 để dùng giá đóng cửa.
 
@@ -71,7 +71,39 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 
 **Nói thẳng với cả nhóm:** riêng điều kiện "khỏe hơn VN-Index" gần như không cho lợi thế. Trên 16.500 lần từ 2018, sau 10 phiên có 26% chạm +7% trước, 23% chạm −7% trước, lãi trung bình 0,3%, thấp hơn phí 0,7%. Vì vậy hồ sơ nhịp 1 **bắt buộc** có một chuyện riêng của công ty trong 31/12–15/1: đơn hàng, sản lượng bay, chốt cổ tức, kết quả tháng 12. Chỉ viết "Tết đến" thì Quân trả lại.
 
-## 3.4 Bộ lọc 3: ngược số đông
+## 3.4 Khung chọn mã active, dùng cho cả ba nhịp
+
+**Quân quyết tối 28/12/2026:** ba nhịp active chỉ mua khi thấy mã đang có xu hướng tăng về kỹ thuật. **Tuyệt đối không bắt đáy**, đã có FPT là mã bắt đáy rồi.
+
+**Bước 1. Danh sách chờ 6 mã, Linh và Huy cùng lập**
+
+| Điều kiện | Cụ thể |
+|---|---|
+| Được phép mua | Thuộc VN-Index, khớp từ 20 tỷ mỗi phiên. Không ngân hàng, bất động sản. VIC chỉ theo dõi |
+| Ngành còn chỗ | Thực phẩm và đồ uống đã đủ 2 mã (VNM, SAB), không chọn thêm. Bán lẻ, du lịch, công nghệ: tối đa 1 mã mỗi ngành. Ngành khác: tối đa 2 mã |
+| Có lý do | Lãi quý 3 không giảm so với cùng kỳ. Không chạy theo tin tức mới. Không chọn mã để chờ báo cáo quý 4 |
+| Không có tin xấu | Không sắp phát hành thêm cổ phiếu, không kế hoạch lỗ, không kiện tụng |
+| Đủ liều | Ưu tiên beta cao, vì 5 mã đang giữ rất êm (beta 60 phiên gần nhất khoảng 0,4) |
+
+**Bước 2. Tối trước ngày mua (30/12, 5/1, 12/1), mở biểu đồ ngày**
+
+1. **Mã đang tăng:** giá đóng cửa trên MA20 (giá trung bình 20 phiên) và MA20 dốc lên, hoặc phải chỉ ra được xu hướng tăng. Tuyệt đối không bắt đáy.
+2. **Không mua đuổi:** giá cách MA20 không quá 7%. Xa hơn thì giá chỉ cần lùi về MA20 là chạm điểm cắt −7%.
+3. **VN-Index:** trên MA20 thì mua tối đa 2 mã, dưới MA20 thì tối đa 1 mã.
+4. **Nhiều mã cùng đạt:** ưu tiên mã vừa vượt đỉnh 20 phiên với khối lượng từ 1,5 lần trung bình. Hai mã phải khác ngành.
+
+Không mã nào đạt thì giữ tiền. Mã chưa đạt ở lại làm dự phòng cho nhịp sau.
+
+Ví dụ giá 28/12 (VNDirect): VJC 142.200, MA20 khoảng 135.400 và dốc lên, cách 5%: đạt. HPG 17.800, MA20 khoảng 19.600 và dốc xuống: chưa đạt.
+
+**Nói thẳng với cả nhóm:** khung giúp tránh mã đang rơi, chưa tự tạo ra lãi. Claude thử nhanh ngày 28/12 trên giá VNDirect 2018–2026 (mua thứ Tư, giữ 11 phiên, cắt −7%, sau phí):
+- Lãi trung bình khoảng −0,5% mỗi lệnh, ngang mua bừa. Lãi phải đến từ lý do chọn mã.
+- Điều 1: lúc thị trường yếu, mã trông như đang lên mà còn dưới MA20 bị cắt 35% số lệnh, trên MA20 khoảng 20%.
+- Điều 4: mã vừa vượt đỉnh kém chọn bừa trong các mã đạt một chút ở 8/9 năm.
+
+Hưng kiểm lại bằng `/model loc`.
+
+<details><summary>Bộ lọc cũ, ngược số đông: từ 28/12 chỉ để tham khảo, không dùng để chọn mã</summary>
 
 **Điều kiện mở cửa:** VN-Index phải thấp hơn đỉnh một năm từ 15%. Hôm nay là 18,4%. Nếu chỉ số hồi lên và khoảng cách còn dưới 15% thì bộ lọc này **đóng**, vì lúc bình thường mua mã rơi mạnh chỉ thắng 45% số lần.
 
@@ -95,6 +127,8 @@ Sau đó chấm 4 tiêu chí: rẻ hơn chính nó; lãi 9 tháng không giảm;
 Danh sách này sẽ đổi. Ngày 4/1 và 11/1 phải chạy lại, **không dùng lại danh sách cũ**. Bản mới nhất: [28/12](../ket-qua/2026-12-28-loc-nguoc-dong.md), 16 mã.
 
 **Cột "5 phiên gần nhất" và "Khối ngoại" không tính điểm.** Mình đã thử: đòi giá hồi 5 phiên hoặc vượt lại đường trung bình 50 phiên rồi mới mua thì chỉ thắng 42% số lần. Nhìn để hiểu ai đang bán, không dùng để loại.
+
+</details>
 
 ## 3.5 Sáu câu máy không biết
 

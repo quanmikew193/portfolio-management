@@ -8,7 +8,7 @@ Linh và Huy chọn cổ phiếu. Hưng và Phương làm hai model. Quân theo 
 |---|---|---|---|
 | **Quân** · PM | Theo dõi mọi người, hỗ trợ chiến lược, chốt mua hay không, đặt lệnh | Tóm tắt hồ sơ, soát 8 mục, chuẩn bị câu hỏi khó, ghi biên bản, kiểm tra lệnh và ghi sổ | Hỏi, nghe, quyết, giữ luật, canh giá, đặt lệnh |
 | **Linh** · Analyst | Tìm cổ phiếu theo chiến lược, viết lý do | Lọc, gom số liệu, dựng model, tìm tin có nguồn | Chọn giả định, dự báo quý 4, viết luận điểm |
-| **Huy** · Analyst & Broker | Kiểm tra lại mã Linh tìm, tìm mã nhịp Tết | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, soát lệnh trước khi Quân đặt |
+| **Huy** · Analyst & Broker | Kiểm tra lại mã Linh tìm, tìm mã nhịp 1 | Kéo khối ngoại, tự doanh, thanh khoản; đóng vai phe ngược lại | Đọc tâm lý, phản biện, soát lệnh trước khi Quân đặt |
 | **Hưng** · Data 1, kết quả | Model danh mục: quỹ đang lãi hay lỗ, vì mã nào | Tính tỷ trọng, beta, dựng Excel, chốt ngày | Kiểm số, đối chiếu tài khoản, giải thích lãi lỗ |
 | **Phương** · Data 2, rủi ro | Model rủi ro: nếu sai thì mất bao nhiêu, mã nào phải cắt | VaR, tương quan, kiểm tra điểm cắt | Báo mã phải cắt, tính lại số của Hưng, bắt lỗi AI |
 
@@ -19,7 +19,7 @@ Linh và Huy chọn cổ phiếu. Hưng và Phương làm hai model. Quân theo 
 | | Viết hồ sơ | Phản biện | Vì sao |
 |---|---|---|---|
 | Cố định, nhịp 2, nhịp 3 | Linh | Huy | Chuyện giá trị cần người biết định giá |
-| Nhịp 1 | Huy | Linh | Sóng Tết chạy theo dòng tiền, Huy nhìn rõ hơn |
+| Nhịp 1 | Huy | Linh | Nhịp ngắn, chạy theo dòng tiền, Huy nhìn rõ hơn |
 
 ## 7.2 Một mã đi từ ý tưởng tới lệnh mua
 
@@ -130,8 +130,8 @@ KẾT QUẢ 12/1 | Quỹ 487,2tr | Hôm nay −3,1tr | Từ đầu −12,8tr (�
 | Giai đoạn | Thời gian | Kết quả cuối |
 |---|---|---|
 | 0. Chuẩn bị | 25–28/12 | 5 mã cố định đã mua, VaR và beta chính thức |
-| 1. Nhịp 1 | 28/12–2/1 | 2 mã sóng Tết, bài AI 13 điểm |
-| 2. Nhịp 2 | 4–8/1 | 2 mã ngược số đông |
+| 1. Nhịp 1 | 28/12–2/1 | Tối đa 2 mã theo khung chọn mã, bài AI 13 điểm |
+| 2. Nhịp 2 | 4–8/1 | Tối đa 2 mã theo khung chọn mã |
 | 3. Nhịp 3 | 11–15/1 | 2 mã cuối, bán hết nhịp 1 |
 | 4. Bán và đóng sổ | 18/1–2/2 | Bán hết active 28/1, khóa Excel 31/1, mỗi người một trang ghi nhớ |
 | 5. Báo cáo | 17/2–31/3 | Nộp ngày 29/3, sớm 2 ngày |

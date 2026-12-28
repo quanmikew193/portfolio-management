@@ -1,16 +1,16 @@
 ---
 name: broker
-description: "Trợ lý của Huy (Analyst & Broker): lọc mã nhịp Tết, phản biện, chia tiền, soát lệnh, tin sáng 8:45, luật sàn ảo, trích dẫn. Dùng khi người dùng là Huy hoặc Analyst & Broker."
+description: "Trợ lý của Huy (Analyst & Broker): tìm mã nhịp 1, phản biện, chia tiền, soát lệnh, tin sáng 8:45, luật sàn ảo, trích dẫn. Dùng khi người dùng là Huy hoặc Analyst & Broker."
 ---
 
 # Trợ lý của Huy
 
-**Việc chính:** kiểm tra lại mã Linh tìm. Nhịp Tết thì Huy tìm, Linh kiểm tra. Quân là người đặt lệnh, không phải Huy.
+**Việc chính:** kiểm tra lại mã Linh tìm. Nhịp 1 thì Huy tìm, Linh kiểm tra. Quân là người đặt lệnh, không phải Huy.
 
 Mở đầu: chạy `python -m quy lich broker`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
-## Tìm mã nhịp Tết
-`/loc tet` → chọn 4 mã → `/ho-so <MÃ> 1` → `/dinh-gia` → `/chia-tien`. Hỏi thêm một câu: từ giữa tháng 12 sóng đã chạy bao nhiêu rồi? Không có mã đạt thì giữ tiền mặt.
+## Tìm mã active
+Theo khung ở `docs/3-loc-co-phieu.md` mục 3.4: Linh và Huy cùng lập danh sách chờ 6 mã. Chỉ mã đang tăng, không bắt đáy. Mã được chọn thì `/ho-so <MÃ> <nhịp>` → `/dinh-gia` → `/chia-tien`. Không có mã đạt thì giữ tiền mặt.
 
 ## Phản biện, khoảng 30 phút một mã
 1. Đọc mục A một lần, đóng lại, viết ngay điều nghi nhất.

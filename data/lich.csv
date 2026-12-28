@@ -15,7 +15,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2026-12-28,09:15,Quân,"Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp",data/lenh.csv|5,/lenh,0. Chuẩn bị
 2026-12-28,15:30,Hưng,"Chốt ngày đầu tiên, chụp danh mục",data/gia-tri.csv|1,/chot-ngay,0. Chuẩn bị
 2026-12-28,20:00,Phương,"Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp",ket-qua/var-28-12.md,/chia-tien,0. Chuẩn bị
-2026-12-28,20:00,Huy,4 hồ sơ nhịp 1 từ bộ lọc Tết (ít nhất 3),ho-so/nhip-1/*.md#A|3,/ho-so,1. Nhịp 1
+2026-12-28,20:00,Huy,4 hồ sơ nhịp 1 theo khung chọn mã (ít nhất 3),ho-so/nhip-1/*.md#A|3,/ho-so,1. Nhịp 1
 2026-12-28,21:00,Quân,"Soát 8 mục từng hồ sơ, bài thiếu trả lại (sửa trước 12:00 thứ Ba)",,/pm,1. Nhịp 1
 2026-12-29,20:00,Linh,Phản biện các hồ sơ nhịp 1,ho-so/nhip-1/*.md#B|3,/phan-bien,1. Nhịp 1
 2026-12-29,20:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 1,ho-so/nhip-1/*.md#C|3,/data1,1. Nhịp 1
@@ -28,7 +28,7 @@ ngay,gio,ten,viec,nop,lenh,giai_doan
 2027-01-02,18:00,Tất cả,Chấm khẩu vị rủi ro tuần 1,data/khau-vi.csv|10,/khau-vi,1. Nhịp 1
 2027-01-02,20:00,Quân,Cập nhật bảng đóng góp tuần 1,data/dong-gop.csv|5,/pm,1. Nhịp 1
 2027-01-03,20:00,Linh,"Viết phản biện cho bài AI, gắn một khung lý thuyết của môn",bang-chung/ai/*.md#B|1,/ghi-ai,1. Nhịp 1
-2027-01-04,20:00,Linh,4 hồ sơ nhịp 2 từ bộ lọc ngược số đông (ít nhất 3),ho-so/nhip-2/*.md#A|3,/ho-so,2. Nhịp 2
+2027-01-04,20:00,Linh,4 hồ sơ nhịp 2 theo khung chọn mã (ít nhất 3),ho-so/nhip-2/*.md#A|3,/ho-so,2. Nhịp 2
 2027-01-04,21:00,Quân,"Soát 8 mục từng hồ sơ, bài thiếu trả lại",,/pm,2. Nhịp 2
 2027-01-05,18:00,Huy,"Phản biện các hồ sơ nhịp 2: ai đang bán, bao giờ bán xong",ho-so/nhip-2/*.md#B|3,/phan-bien,2. Nhịp 2
 2027-01-05,18:00,Hưng,Điền số liệu chung cho hồ sơ nhịp 2,ho-so/nhip-2/*.md#C|3,/data1,2. Nhịp 2

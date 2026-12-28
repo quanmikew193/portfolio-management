@@ -11,6 +11,8 @@ Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp v
 
 ## 10.2 Ngược số đông
 
+**Từ 28/12 không dùng để chọn mã nữa.** Ba nhịp active đi theo xu hướng tăng ([trang 3](3-loc-co-phieu.md), mục 3.4). Giữ lại làm bằng chứng cho báo cáo.
+
 > **Thử lại chặt hơn, 25/12/2026.** Mua giá mở cửa hôm sau, chờ hai phiên mới bán, tính ngày kẹt sàn, cắt −7%, trừ phí: bộ lọc **chưa thắng**, cả ở 2018–2023 lẫn 2024 tới nay. Bảng đầy đủ: [backtest gần nhất](../ket-qua/backtest-gan-nhat.md). Các số dưới đây đo tín hiệu, trước phí và chưa cắt lỗ, nên đẹp hơn thực tế. Bộ lọc chỉ để thu hẹp danh sách; lợi thế phải tới từ hồ sơ từng mã.
 
 | Phép thử | Kết quả | Dùng để |
