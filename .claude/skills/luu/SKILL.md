@@ -6,7 +6,7 @@ description: "Lưu việc vừa làm lên GitHub để cả nhóm thấy. Dùng 
 # Lưu cho cả nhóm
 
 1. Xem đã đổi những file nào (`git status --short`). Nói lại bằng lời thường, ví dụ "hồ sơ FPT mục A và file định giá". Có file ngoài phần việc của vai này thì hỏi trước khi lưu.
-2. Kiểm tra không có mật khẩu, tên thật, email, số điện thoại, mã số sinh viên trong phần thay đổi.
+2. Kiểm tra không có mật khẩu, tên thật, email, số điện thoại, mã số sinh viên trong phần thay đổi. File lưu bằng Excel hay ghi tên tài khoản Office vào thuộc tính file: xóa tên đó trước khi lưu.
 3. Đụng tới `luat.toml`, `quy/` hoặc `data/lenh.csv`: chạy `python -m unittest -q` và `python -m quy kiem-tra` trước.
 4. Lưu với một câu tiếng Việt nói rõ việc: `git add <các file>` rồi `git commit -m "<tên>: <việc>"`.
 5. Đẩy lên:

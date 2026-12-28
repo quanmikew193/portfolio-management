@@ -110,11 +110,8 @@ def _nen_active():
 
 
 # ---------------------------------------------------------------- nhịp 2 và 3
-def loc_nguoc_dong():
-    d, vni, ngay = _nen_active()
-    lon = {m: x for m, x in d.items() if x["gtgd"] >= L["thanh_khoan"]}
-    cam = [m for m in lon if x_cam(lon[m]) and lon[m]["p60"] <= L["giam_60_phien"]]
-    ds = [m for m in lon if not x_cam(lon[m]) and lon[m]["p60"] <= L["giam_60_phien"]]
+def cham(ds, d):
+    """Điền định giá, lãi, nợ, khối ngoại và 4 tiêu chí của máy vào d[mã], cho từng mã trong ds."""
     nganh = {m: d[m]["nganh"][0] for m in ds}
     pe = ng_.nhieu(lambda m: ng_.dinh_gia_lich_su(m, "PRICE_TO_BOOK" if nganh[m] == CK else "PRICE_TO_EARNINGS"), ds)
     cs, lai, nn = ng_.nhieu(ng_.chi_so, ds), ng_.lai_cac_quy(ds) if ds else {}, ng_.nhieu(ng_.khoi_ngoai, ds)
@@ -122,7 +119,7 @@ def loc_nguoc_dong():
     for m in ds:
         x, v = d[m], [g for _, g in (pe.get(m) or [])]
         x["dg"], x["dg_giua"] = (v[-1], st.median(v)) if len(v) > 200 else (None, None)
-        q = lai.get(m, {})
+        x["lai"] = q = lai.get(m, {})
         x["g9"], x["q4"] = ng_.tang_truong_9t(q), q.get("2025-12-31", (None, None))[1]
         x["tien_rong"] = ((cs.get(m) or {}).get("NET_CASH_TO_EQUITY_AQ") or (None,))[0]
         x["nn20"] = sum(v for _, v in (nn.get(m) or [])[-20:]) / 1e9
@@ -131,6 +128,21 @@ def loc_nguoc_dong():
                     nganh[m] == CK or x["tien_rong"] is None or x["tien_rong"] > -L["no_rong_toi_da"], x["hang"] <= L["hang_toi_da"]]
         # quý 4 năm ngoái ra trước ngày bán muộn nhất thì năm nay nhiều khả năng cũng kịp
         x["kip"] = bool(x["q4"]) and x["q4"][5:] < f"{L['han_bao_cao_q4']:%m-%d}"
+
+
+def nguoc_dong():
+    """(cả sàn, VN-Index, ngày giá, mã đủ thanh khoản, mã giảm từ 20% bị cấm, mã giảm từ 20% đã chấm điểm)"""
+    d, vni, ngay = _nen_active()
+    lon = {m: x for m, x in d.items() if x["gtgd"] >= L["thanh_khoan"]}
+    giam = [m for m in lon if lon[m]["p60"] <= L["giam_60_phien"] and m not in L["theo_doi"]]
+    ds = [m for m in giam if not x_cam(lon[m])]
+    cham(ds, d)
+    return d, vni, ngay, lon, [m for m in giam if m not in ds], ds
+
+
+def loc_nguoc_dong():
+    d, vni, ngay, lon, cam, ds = nguoc_dong()
+    nganh = {m: d[m]["nganh"][0] for m in ds}
     xep = sorted(ds, key=lambda m: (-sum(d[m]["dat"]), d[m]["hang"]))
     dau = lambda ok: "✅" if ok else "❌"
     dong = []
@@ -148,7 +160,7 @@ def loc_nguoc_dong():
 
 VN-Index {so(vni['diem'], 2)}, thấp hơn đỉnh một năm {pt(-vni['duoi_dinh'], 1, False)}. {'Thị trường đang đủ yếu để dùng bộ lọc này (ngưỡng 15%).' if yeu else '**Thị trường chưa giảm đủ 15% so với đỉnh: lợi thế của bộ lọc này biến mất, nên giữ tiền mặt.**'}
 
-Từ {len(d)} mã HOSE, còn {len(lon)} mã khớp từ {L['thanh_khoan']} tỷ mỗi phiên, trong đó {len(ds)} mã giảm từ {pt(-L['giam_60_phien'], 0, False)} trở lên sau 60 phiên. Đã bỏ vì thuộc ngân hàng hoặc bất động sản: {', '.join(sorted(cam)) or 'không có'}.
+Từ {len(d)} mã HOSE, còn {len(lon)} mã khớp từ {L['thanh_khoan']} tỷ mỗi phiên, trong đó {len(ds)} mã giảm từ {pt(-L['giam_60_phien'], 0, False)} trở lên sau 60 phiên. Đã bỏ vì thuộc ngân hàng hoặc bất động sản: {', '.join(sorted(cam)) or 'không có'}. Nhóm xếp riêng, chỉ theo dõi: {', '.join(f"{m} (60 phiên {pt(d[m]['p60'], 0)})" for m in L['theo_doi'] if m in d) or 'không có'}.
 
 {bang(['Mã', 'Ngành', 'Đạt', 'Giảm 60 phiên', 'Rẻ hơn chính nó 3 năm', 'Lãi 9 tháng 2026', 'Nợ ròng', 'Thanh khoản (30 mã đầu)', 'Tỷ đồng/phiên', 'BCTC quý 4 năm ngoái ra ngày', '5 phiên gần nhất', 'Khối ngoại 20 phiên (tỷ)', 'Giá', 'Cần để ý'], dong)}
 

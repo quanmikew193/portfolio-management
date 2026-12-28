@@ -8,7 +8,7 @@ argument-hint: "MÃ MÃ MÃ MÃ MÃ [co-dinh]"
 
 Chỉ chia cho mã **người dùng đã chọn**. Chưa có mã thì quay lại `/loc`.
 
-## Phần cố định: 200 triệu, 5 mã, mỗi mã 25–50 triệu
+## Phần cố định: 200 triệu, 5 mã, mỗi mã 15–60 triệu
 1. Chạy `python -m quy chia-tien <5 mã> --co-dinh`. Máy so ba cách: chia đều, mã rung mạnh cầm ít, cả rổ rung ít nhất. Số đo lấy trên những phiên mà cách chia chưa nhìn thấy.
 2. Cách phức tạp chỉ được chọn khi giảm rung trên 5%. Không thì chia đều.
 3. Chạy tiếp `python -m quy ro MÃ=<số cp> …` với số cổ phiếu vừa ra. Đọc theo thứ tự: luật nào ❌, hai mã nào đi cùng nhau nhất, tháng tệ nhất, VaR bằng tiền, CAPM.

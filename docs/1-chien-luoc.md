@@ -33,6 +33,7 @@ Lãi vẫn quan trọng, vì có lãi và biết vì sao lãi thì phần nhìn 
 | Đi ngược số đông | Khi VN-Index thấp hơn đỉnh từ 15% (nay là 18,4%), mã lớn đã giảm mạnh sau đó hơn chỉ số 59% số lần. Đó là trước phí và chưa cắt lỗ; tính đủ thì chưa thắng ([10.2](10-bang-chung.md)). Lúc bình thường chỉ 45% | **Nhịp 2 và 3**: chỉ mã lớn, chỉ khi thị trường yếu, và phải có lý do riêng để hồi |
 | Bất động sản đóng băng thì nợ xấu ngân hàng tăng; chủ đầu tư ngừng vay; tài sản bảo đảm cũng là nhà đất, phải hạ giá sâu mới bán được | Nợ xấu 29 ngân hàng [tăng 26,8% trong 9 tháng](https://vietstock.vn/2026/11/no-xau-ngan-hang-quy-3-tang-ap-luc-chat-luong-tai-san-don-ve-cuoi-nam-757-1514049.htm). Từ 20/11 tới 24/12: VCB −12,3%, BID −9,5%, CTG −7,6%, VN-Index −7,0% | **Không ngân hàng, không bất động sản** |
 | CTG thì sao | Trong 10 năm, khoảng 14–28/1 CTG hơn VN-Index 8 lần, tốt nhất nhóm ngân hàng; nhưng lần tệ nhất mất 11% | Ngoại lệ duy nhất, **chỉ ở nhịp 3**, khi đủ hai điều kiện ở mục 1.6 |
+| VIC không phải bất động sản, cũng không giống ngành nào: quyết định lớn của Nhà nước tác động thẳng vào nó, "BUY VIC = BUY NATION". Nhưng đang ở đỉnh nên không đu | 250 phiên tới 25/12: tương quan của VIC với từng mã trong 15 mã bất động sản khác trung bình 0,16, còn các mã đó với nhau 0,47. VIC cũng gần như không đi cùng phần còn lại của VN-Index (0,13) | **Xếp riêng, chỉ theo dõi, chưa mua**: mục 1.6 |
 | Lỗ tối đa 10% | 6 mã active cùng bị cắt mất khoảng 27 triệu | **Trần lỗ 50 triệu**, mốc dừng ở −30 triệu, cắt mỗi mã ở −7% |
 | Phải áp dụng kỹ thuật thực chiến, danh mục phải chất lượng và phải có lãi | Chạy lịch này với mã bốc thăm qua 9 mùa: trung bình −1,0% sau phí | Kế hoạch không tự sinh lãi. Lãi đến từ **chọn mã và bán đúng lúc**, nên mỗi mã phải qua đủ hồ sơ, phản biện, số liệu |
 | Dùng AI để lọc cổ phiếu và hỗ trợ đầu tư | AI đọc nhanh và nhớ nhiều, nhưng có thể sai số liệu và rất dễ đồng ý với mình | Máy lọc, Claude phản biện, **người quyết** |
@@ -110,6 +111,13 @@ Hai nhóm này chiếm khoảng 63% vốn hóa HOSE ngày 24/12/2026: bất đ�
 4. **Thu nợ cũng khó.** Tài sản thế chấp cũng là nhà đất. Bán gấp để thu nợ thì giá nhà giảm thêm, nợ xấu lại tăng.
 
 VCB và BID đang rẻ nhất 3 năm tính theo P/B mà giá vẫn giảm, vì chưa ai biết nợ xấu còn tăng tới đâu. Rẻ mà không biết còn mất bao nhiêu thì chưa mua. Đổi lại, tuần nào VIC hoặc ngân hàng tăng mạnh thì nhóm sẽ thua VN-Index.
+
+**VIC xếp riêng, không tính là bất động sản** (Quân quyết 28/12/2026). Nhóm coi VIC gần như một doanh nghiệp đại diện quốc gia: quyết định lớn của Nhà nước tác động thẳng vào nó, nên không phân tích được như một công ty bất động sản hay sản xuất.
+
+- **Số liệu ủng hộ việc tách riêng.** Trong 250 phiên tới 25/12/2026, VIC gần như không đi cùng 15 mã bất động sản khác (VNDirect, nhóm tự tính, số ở mục 1.2 và [bằng chứng](10-bang-chung.md) mục 10.7). Nó chỉ đi cùng VHM và VRE, hai công ty cùng nhà.
+- **Chưa mua, chỉ theo dõi.** Giá sát đỉnh, cách định giá của nhóm không dùng được cho VIC, và một năm qua có 10 phiên giảm sát sàn. Muốn mua thì phải đưa ra họp trước.
+- **VHM, VRE vẫn là bất động sản.**
+- **Đưa ý này vào báo cáo thì phải có nguồn.** Nhóm chưa tìm được bài phân tích nào nói thẳng như vậy. [Một bài ngày 14/12/2026](https://24hmoney.vn/news/cap-nhat-co-phieu-vic-c30a2870093.html) vẫn xem VIC qua hai mảng xe điện và bất động sản, và nhắc rằng lãi phụ thuộc lúc bàn giao nhà.
 
 **Vì sao giữ lại CTG**
 

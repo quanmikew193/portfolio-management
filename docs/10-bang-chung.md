@@ -39,6 +39,7 @@ Trang này để trả lời câu "số này ở đâu ra?" trong cuộc họp v
 |---|---|
 | 33.467 lần mua ở điều kiện của nhóm, cắt khi đóng cửa dưới −7% | 38% bị chạm trong 21 phiên; giá bán trung bình −9,0%; 5% tệ nhất −12,5% |
 | 5% kịch bản xấu nhất của một mã bị bán quá tay | Không cắt: −19,5%. Có cắt: −11,2% |
+| Đúng loại mã nhịp 2: giảm từ 20% khi thị trường yếu, mua thứ Tư, giữ tối đa 15 phiên. 1.237 lệnh trong 97 tuần, 9/2018 tới 3/2026 | 509 lần bị cắt. **Lỗ thật khi cắt trung bình −11,8%**, mức giữa −10,5%; 20% số lần lỗ hơn 15%. Cao hơn mức 9% trong kế hoạch, vì loại mã này hay giảm sàn trước khi kịp bán. |
 | Cả kế hoạch, mã bốc thăm, từ 2018, trừ phí của game: có lúc lỗ quá 50 triệu | Thị trường yếu, không cắt lỗ: 9,9% số lần. Có cắt và có mốc dừng: 1,5% tới 3%, tùy cách thử. Tính cả lúc bình thường: 4,3%, tệ nhất −86 triệu |
 | 34 mã lớn, 2017 tới 12/2026: mua giá mở cửa, tới cuối phiên đầu tiên được bán (T+2) đã lỗ từ 7% | Mua thứ Ba 2,8% số lần, thứ Tư 3,1%, thứ Năm 5,8%. Lúc thị trường yếu: 4,0%, 4,3% và 8,6%. Phần lớn các tuần thứ Năm vẫn bình thường; khác biệt nằm ở những thứ Hai giảm mạnh |
 | Cũng 34 mã đó, giữ tối đa 15 phiên, cắt −7%, trừ phí | Trung bình mua thứ Tư +0,2%, thứ Năm −0,2%. Lúc thị trường yếu: +1,0% và −0,2% |
@@ -59,6 +60,19 @@ HOSE, mã khớp từ 20 tỷ mỗi phiên, từ 2018, trước phí 0,7%. Bản
 
 **Kết luận dùng trong họp:** luật của nhịp 1 tự nó không có lợi thế sau phí. Luật của nhịp 2 và 3 có một chút trước phí, và mất khi tính đủ ngày kẹt sàn và giá mở cửa (mục 10.2). Phần còn lại phải đến từ hồ sơ.
 
+**Báo cáo quý ra đúng lúc đang giữ.** Thử 60 mã thanh khoản lớn nhất, không ngân hàng và bất động sản, 26 quý từ 7/2020. Mua sáng thứ Tư, giữ tối đa 15 phiên, bán ở +10% hoặc cắt ở −7%. So với các mã khác mua cùng tuần:
+
+| Báo cáo quý ra đúng lúc đang giữ | Số lệnh | Chạm giá bán trước | Chạm điểm cắt trước |
+|---|---|---|---|
+| Lãi tăng từ 20% so với cùng kỳ | 1.255 | +2,3 điểm %, đúng ở 19 trên 26 quý | −3,1 điểm % |
+| Lãi giảm hơn 20% | 695 | Không rõ | +4,0 điểm %, chưa thật chắc |
+| Lãi giảm hơn 20%, mã đã giảm từ 15% | 142 | Không rõ | **+12,8 điểm %** |
+| Khối ngoại mua ròng, vượt đường trung bình, khối lượng tăng | | Không thấy giúp gì | |
+
+Tin tốt giúp ít, tin xấu hại nhiều. Dòng 142 lệnh là ít dữ liệu, nên coi như lời cảnh báo hơn là con số chính xác.
+
+**Hai mã đi cùng nhau.** 30.160 cặp mã đã giảm từ 10% khi thị trường yếu, từ 2018. Cặp ít liên quan (tương quan dưới 0,20): 23% số lần cùng bị cắt. Cặp đi sát nhau (từ 0,65): 29%. Chọn hai mã khác nhau có đỡ, nhưng chỉ đỡ một chút.
+
 ## 10.6 Cả lịch giao dịch, mã bốc thăm
 
 Chạy đúng lịch của nhóm qua 9 mùa Tết, mã chọn ngẫu nhiên trong từng nhóm hợp lệ, trừ phí của game: **trung bình −1,0%**, lãi 4 trên 9 mùa. Nếu dồn cả active vào nhóm Tết: −1,6%.
@@ -75,6 +89,8 @@ Bản trước ghi −0,6% và −1,2% vì tính phí thấp hơn phí của gam
 | Mua 10 mã các quỹ gom nhiều nhất tháng trước | Thua VN-Index 1,1 điểm % sau 20 phiên (20 tháng) |
 | Mua ba ngành mạnh nhất tháng trước | Khoảng +1 điểm % tháng sau; khi thị trường giảm sâu thì hết lợi thế |
 | Beta cao so với beta thấp khi thị trường yếu | Khi hồi: +10,6 so với +3,6. Khi rơi tiếp: −9,5 so với −4,8 |
+| VIC có đi như một mã bất động sản không, 250 phiên tới 25/12/2026 | Tương quan với từng mã trong 15 mã bất động sản khác: trung bình 0,16. Các mã đó với nhau: 0,47. VIC với VHM 0,71 và VRE 0,55, vì cùng nhà. Với phần còn lại của VN-Index: 0,13 |
+| Báo cáo quý 4 năm ngoái của 54 mã khớp từ 20 tỷ mỗi phiên | Chỉ 17 mã ra từ 5/1 tới 28/1, trong đó 12 mã trước 27/1. Phần lớn ra khi nhóm đã phải bán (VNDirect, không tính ngân hàng, bất động sản, VIC) |
 | Tỷ trọng vốn hóa HOSE, 412 mã, 24/12/2026 | Bất động sản 33,8% (VIC 24,0%, VHM 5,4%), ngân hàng 28,9% |
 | Đáy tháng 12 so với đáy tháng 7/2026, giá đóng cửa | CTG −3,3%, BID −16,5%, VCB −18,6%, VN-Index −5,8% |
 | Khối ngoại mua ròng, 60 phiên tới 25/12/2026 | CTG +496 tỷ, BID −895 tỷ, VCB −1.917 tỷ. Cả HOSE từ 5/1: −136.500 tỷ |

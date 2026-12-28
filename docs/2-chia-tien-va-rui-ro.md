@@ -6,7 +6,7 @@ Mọi con số ở đây nằm trong [luat.toml](../luat.toml). Code, Excel và 
 
 | Phần | Số tiền | Số mã | Mỗi mã | Tỷ trọng |
 |---|---|---|---|---|
-| Cố định | 200 triệu, gồm phí | 5 | 25 tới 50 triệu | 40% |
+| Cố định | 200 triệu, gồm phí | 5 | 15 tới 60 triệu | 40% |
 | Active nhịp 1 | 100 triệu | 2 | 50 triệu | 20% |
 | Active nhịp 2 | 100 triệu | 2 | 50 triệu | 20% |
 | Active nhịp 3 | 100 triệu | 2 | 50 triệu | 20% |
@@ -14,9 +14,11 @@ Mọi con số ở đây nằm trong [luat.toml](../luat.toml). Code, Excel và 
 **Vì sao 200/300 mà không phải 300/200?**
 1. Phần cố định không cắt lỗ được. Bỏ nhiều tiền vào đó thì trần lỗ 50 triệu chỉ còn trên giấy.
 2. Mục tiêu lãi nằm ở phần active, và khẩu vị rủi ro cao của nhóm phải thể hiện ở đó.
-3. Nhưng không thể nhỏ hơn nữa: phần lớn 40 điểm lý thuyết của đề (chọn mã, kỳ vọng CAPM, beta, VaR) xoay quanh phần cố định. Năm mã, mỗi mã khoảng 40 triệu là đủ để nói chuyện tỷ trọng.
+3. Nhưng không thể nhỏ hơn nữa: phần lớn 40 điểm lý thuyết của đề (chọn mã, kỳ vọng CAPM, beta, VaR) xoay quanh phần cố định. Năm mã, trung bình khoảng 40 triệu một mã, là đủ để nói chuyện tỷ trọng.
 
-**Vì sao mỗi mã cố định từ 25 tới 50 triệu?** Dưới 25 triệu thì mã đó không ảnh hưởng gì tới kết quả, chỉ tốn chỗ trong báo cáo. Trên 50 triệu (25% rổ) thì một công ty quyết định cả rổ. Trong khoảng đó, **mã biến động mạnh hơn thì cầm ít hơn**.
+**Vì sao mỗi mã cố định từ 15 tới 60 triệu?** Kế hoạch đầu là 25 tới 50 triệu: ít hơn thì mã đó gần như không ảnh hưởng tới kết quả, nhiều hơn (25% rổ) thì một công ty quyết định cả rổ. Họp tối 27/12 nhóm chốt VNM 30%, SAB 30%, VJC 20%, FPT 10%, MWG 10%, nên Quân nới khung cho khớp. 30% của 200 triệu là 60 triệu; 10% là 20 triệu, mua theo lô 100 cổ phiếu thì còn khoảng 19 triệu.
+- **Chỗ có số liệu ủng hộ:** **mã biến động mạnh hơn thì cầm ít hơn**. Từ đầu 2024, VNM và SAB dao động khoảng 1,5% mỗi ngày, FPT 1,9%, MWG 2,0% (độ lệch chuẩn, VNDirect tới 25/12/2026). VJC cũng 2,0% mà cầm gấp đôi FPT và MWG. Lý do của Quân: rổ cần một mã đang khỏe để cân với bốn mã kia. Số liệu ủng hộ: trong 250 phiên tới 28/12/2026 có 20 phiên bốn mã kia cùng rổ giảm từ 1,5%, trung bình −2,5%, còn VJC trung bình −0,5% (VNDirect). VJC vẫn giảm trong đa số các phiên đó, nên gọi là đa dạng hóa, không phải hedging.
+- **Cái giá:** VNM và SAB cùng ngành thực phẩm và đồ uống, cộng lại khoảng 58% rổ. FPT hay MWG tăng 10% thì cả quỹ chỉ thêm khoảng 0,4%.
 
 **Vì sao ba nhịp?** Vì không ai biết đáy. Thử trên 12 lần VN-Index ở đáy một năm và thấp hơn đỉnh từ 15%: chia nhịp cho lãi trung bình tương đương mua một lần, nhưng lần tệ nhất chỉ −6,0% so với −10,2%.
 

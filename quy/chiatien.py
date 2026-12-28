@@ -1,6 +1,6 @@
 """Chia tiền cho các mã ĐÃ được chọn. Công cụ này không chọn mã.
 
-  python -m quy chia-tien MÃ MÃ MÃ MÃ MÃ --co-dinh    200 triệu, mỗi mã 25–50 triệu
+  python -m quy chia-tien MÃ MÃ MÃ MÃ MÃ --co-dinh    200 triệu, mỗi mã 15–60 triệu
   python -m quy chia-tien MÃ MÃ                       active, luật là mỗi mã 50 triệu
 
 So ba cách chia trên quá khứ theo kiểu cuốn chiếu: chỉ dùng 250 phiên trước để chia, rồi đo 21 phiên sau.

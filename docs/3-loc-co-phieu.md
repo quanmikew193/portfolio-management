@@ -92,7 +92,7 @@ Sau đó chấm 4 tiêu chí: rẻ hơn chính nó; lãi 9 tháng không giảm;
 | 3/4 | PVT, PLX, BVH, GVR, DPM, DCM, DGW | Trượt vì không thuộc 30 mã thanh khoản lớn nhất |
 | 1–2/4 | VSC, VTP, GEL | Loại |
 
-Danh sách này sẽ đổi. Ngày 4/1 và 11/1 phải chạy lại, **không dùng lại danh sách cũ**.
+Danh sách này sẽ đổi. Ngày 4/1 và 11/1 phải chạy lại, **không dùng lại danh sách cũ**. Bản mới nhất: [28/12](../ket-qua/2026-12-28-loc-nguoc-dong.md), 16 mã.
 
 **Cột "5 phiên gần nhất" và "Khối ngoại" không tính điểm.** Mình đã thử: đòi giá hồi 5 phiên hoặc vượt lại đường trung bình 50 phiên rồi mới mua thì chỉ thắng 42% số lần. Nhìn để hiểu ai đang bán, không dùng để loại.
 

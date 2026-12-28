@@ -28,7 +28,9 @@ def bang_ma(ma):
     kv = lambda n: pt(vm[-1] / vm[-1 - n] - 1)
     ra = [f"# {ma}: số liệu tới phiên {ng(g[-1]['ngay'])}/{g[-1]['ngay'][:4]}", f"Ngành: {nganh[1]}. Giá đóng cửa **{so(g[-1]['dong_cua'])} đồng**."]
     canh = []
-    if nganh[0] in LUAT["loc"]["nganh_cam"]:
+    if ma in LUAT["loc"]["theo_doi"]:
+        canh.append(f"nhóm xếp riêng, không coi là {nganh[1].lower()}, và chỉ theo dõi, chưa mua (docs/1 mục 1.6)")
+    elif nganh[0] in LUAT["loc"]["nganh_cam"]:
         canh.append("thuộc ngành nhóm không mua (ngân hàng, bất động sản)" + (", chỉ xét ở nhịp 3 theo hai điều kiện ở docs/1 mục 1.6" if ma in LUAT["loc"]["ngoai_le"] else ""))
     gt = st.fmean(x["gtgd"] for x in g[-20:]) / 1e9
     if gt < LUAT["loc"]["thanh_khoan"]:

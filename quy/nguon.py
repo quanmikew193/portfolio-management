@@ -191,12 +191,15 @@ def ca_san(so_ngay=130):
 
 # ---------- Danh sách và ngành ----------
 def vn30():
-    """30 mã VN30 hiện tại; mất mạng thì đọc data/vn30.csv"""
+    """30 mã VN30 hiện tại; mất mạng hoặc nguồn trả danh sách trống (hay gặp ban đêm) thì đọc data/vn30.csv"""
     try:
-        return sorted(x["stockSymbol"] for x in tai(SSI + "group/VN30", 3600)["data"] if x["stockType"] == "s")
+        ds = sorted(x["stockSymbol"] for x in tai(SSI + "group/VN30", 3600)["data"] or [] if x["stockType"] == "s")
     except (KhongCoMang, KeyError):
-        with open(DATA / "vn30.csv", encoding="utf-8") as f:
-            return [x["ma"] for x in csv.DictReader(f)]
+        ds = []
+    if ds:
+        return ds
+    with open(DATA / "vn30.csv", encoding="utf-8") as f:
+        return [x["ma"] for x in csv.DictReader(f)]
 
 
 def nganh():

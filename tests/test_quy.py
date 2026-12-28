@@ -70,6 +70,12 @@ class SoLenh(unittest.TestCase):
         self.assertEqual(vt[("active", 2, "FPT")]["sl"], 0)
 
 
+class DanhSachVN30(unittest.TestCase):
+    def test_nguon_tra_ve_trong_thi_doc_file(self):
+        with mock.patch.object(nguon, "tai", lambda *a, **k: {"data": []}):
+            self.assertEqual(len(nguon.vn30()), 30)
+
+
 class RuiRo(unittest.TestCase):
     ACT = [lenh(D(2027, 1, 6), "active", 2, "PVT", "MUA", 2400, 20000)]
 

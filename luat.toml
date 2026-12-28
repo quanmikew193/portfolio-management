@@ -16,8 +16,8 @@ co_dinh            = 200_000_000   # danh mục cố định, tính cả phí
 active             = 300_000_000   # phần được mua bán
 moi_nhip           = 100_000_000   # mỗi nhịp active
 moi_ma_active      = 50_000_000    # mỗi mã active
-co_dinh_ma_it_nhat = 25_000_000    # mỗi mã cố định
-co_dinh_ma_nhieu_nhat = 50_000_000
+co_dinh_ma_it_nhat = 15_000_000    # mỗi mã cố định, nới từ 25–50 triệu theo tỷ lệ họp chốt 27/12
+co_dinh_ma_nhieu_nhat = 60_000_000
 co_dinh_so_ma      = 5             # đề bắt buộc ít nhất 5 mã VN30
 
 [rui_ro]
@@ -65,6 +65,7 @@ bo_loc             = "nguoc-dong"
 gia_tu             = 2024-01-02    # phiên đầu tiên của năm 2024, đề yêu cầu
 nganh_cam          = ["8300", "8600"]  # ngân hàng, bất động sản
 ngoai_le           = ["CTG"]       # chỉ ở nhịp 3 và chỉ khi đủ hai điều kiện ở docs/1-chien-luoc.md mục 1.6
+theo_doi           = ["VIC"]       # Quân quyết 28/12: xếp riêng, không coi là bất động sản. Chỉ theo dõi, chưa mua
 thanh_khoan        = 20            # tỷ đồng khớp lệnh mỗi phiên, trung bình 20 phiên
 giam_60_phien      = -0.20         # bộ lọc ngược số đông
 thi_truong_yeu     = -0.15         # chỉ mua nhịp 2, 3 khi VN-Index thấp hơn đỉnh một năm từ chừng này

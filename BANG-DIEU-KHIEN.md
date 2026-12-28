@@ -1,20 +1,32 @@
 # Bảng điều khiển
 
-Cập nhật 13:37 thứ Hai 28/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 20:59 thứ Hai 28/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
-| **500,0 triệu** | 0,0 triệu (0,0%) | – | 500,0 triệu | 0% | 30,0 triệu |
+| **497,5 triệu** | −2,5 triệu (−0,5%) | – | 292,7 triệu | 5% | 27,5 triệu |
 
 ![Quỹ và VN-Index](assets/quy.svg)
 
+## ❌ Sổ lệnh đang có chỗ sai luật
+- Danh mục cố định 207,3 triệu, quá 200 triệu
+- VNM cố định 64,2 triệu, ngoài khoảng 15 tới 60 triệu
+
 ## Đang giữ gì
-Chưa có mã nào. Danh mục cố định mua ngày 28/12.
+| Mã | Phần | Số lượng | Giá mua | Giá nay | Lãi lỗ | Điểm cắt | Bán muộn nhất |
+|---|---|---|---|---|---|---|---|
+| **FPT** | cố định | 500 | 47.000 | 44.800 | −4,7% | – | – |
+| **MWG** | cố định | 300 | 65.600 | 64.000 | −2,4% | – | – |
+| **SAB** | cố định | 1.400 | 41.100 | 40.350 | −1,8% | – | – |
+| **VJC** | cố định | 300 | 140.000 | 142.200 | +1,6% | – | – |
+| **VNM** | cố định | 1.200 | 53.300 | 53.400 | +0,2% | – | – |
+
+Giá lấy từ FPT, MWG, SAB, VJC, VNM: SSI ngày 28/12.
 
 ## Tiền đi theo nhịp nào
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
 |---|---|---|---|---|---|
-| Cố định | 28/12 | giữ tới 28/1 | 200 | 0,0 | – |
+| Cố định | 28/12 | giữ tới 28/1 | 200 | 207,3 | FPT, MWG, SAB, VJC, VNM |
 | Nhịp 1: Sóng Tết | 31/12 | 15/1 | 100 | 0,0 | – |
 | Nhịp 2: Ngược số đông | 6/1 | 28/1 | 100 | 0,0 | – |
 | Nhịp 3: Ngược số đông | 13/1 | 28/1 | 100 | 0,0 | – |
@@ -24,7 +36,7 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 |---|---|---|---|---|---|
 | ⬜ | 20:00 thứ Sáu 25/12 | Tất cả | Họp khởi động, chốt 8 điều | `hop/2026-12-25-bien-ban.md` | `/hop` |
 | ⬜ | 23:00 thứ Sáu 25/12 | Tất cả | Vào repo, mở Claude, gõ /bat-dau, chấm điểm khẩu vị rủi ro lần đầu | `data/khau-vi.csv` | `/bat-dau` |
-| ⬜ | 23:00 thứ Sáu 25/12 | Quân | Gửi bốn câu hỏi cho thầy | `data/hoi-thay.md` | `/pm` |
+| ⬜ | 23:00 thứ Sáu 25/12 | Quân | Gửi sáu câu hỏi cho thầy | `data/hoi-thay.md` | `/pm` |
 | ⬜ | 23:00 thứ Sáu 25/12 | Huy | Vào phòng game Vietstock, chụp số dư 500 triệu | `bang-chung/san-ao/*` | `/broker` |
 | ⬜ | 12:00 thứ Bảy 26/12 | Huy | Phiếu luật sàn ảo: trả lời đủ 9 câu | `data/luat-san-ao.md` | `/broker` |
 | ⬜ | 12:00 thứ Bảy 26/12 | Hưng | So giá 12 mã trong repo với bảng giá, ghi chỗ lệch | `ket-qua/kiem-tra-gia.md` | `/data1` |
@@ -38,7 +50,7 @@ Chưa có mã nào. Danh mục cố định mua ngày 28/12.
 ## Việc hôm nay
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
-| ⬜ | 09:15 thứ Hai 28/12 | Quân | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
+| ✅ | 09:15 thứ Hai 28/12 | Quân | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
 | ⬜ | 15:30 thứ Hai 28/12 | Hưng | Chốt ngày đầu tiên, chụp danh mục | `data/gia-tri.csv` | `/chot-ngay` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
 | ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 từ bộ lọc Tết (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |

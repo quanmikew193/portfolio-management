@@ -156,7 +156,9 @@ def kiem_tra(lenh=None):
                 loi.append(t + "không thuộc VN30")
         nganh = _nganh(x["ma"])
         if x["chieu"] == "MUA":
-            if nganh[0] in LUAT["loc"]["nganh_cam"] and not (x["ma"] in LUAT["loc"]["ngoai_le"] and x["nhip"] == 3):
+            if x["ma"] in LUAT["loc"]["theo_doi"]:
+                loi.append(t + "nhóm đang chỉ theo dõi mã này, muốn mua phải đưa ra họp trước")
+            elif nganh[0] in LUAT["loc"]["nganh_cam"] and not (x["ma"] in LUAT["loc"]["ngoai_le"] and x["nhip"] == 3):
                 loi.append(t + f"ngành {nganh[1].lower()} bị cấm")
             if x["phan"] == "active":
                 n = LUAT["nhip"].get(str(x["nhip"]))

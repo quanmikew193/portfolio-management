@@ -1,7 +1,7 @@
 ngay,gio,ten,viec,nop,lenh,giai_doan
 2026-12-25,20:00,Tất cả,"Họp khởi động, chốt 8 điều",hop/2026-12-25-bien-ban.md,/hop,0. Chuẩn bị
 2026-12-25,23:00,Tất cả,"Vào repo, mở Claude, gõ /bat-dau, chấm điểm khẩu vị rủi ro lần đầu",data/khau-vi.csv|5,/bat-dau,0. Chuẩn bị
-2026-12-25,23:00,Quân,Gửi bốn câu hỏi cho thầy,data/hoi-thay.md,/pm,0. Chuẩn bị
+2026-12-25,23:00,Quân,Gửi sáu câu hỏi cho thầy,data/hoi-thay.md,/pm,0. Chuẩn bị
 2026-12-25,23:00,Huy,"Vào phòng game Vietstock, chụp số dư 500 triệu",bang-chung/san-ao/*,/broker,0. Chuẩn bị
 2026-12-26,12:00,Huy,Phiếu luật sàn ảo: trả lời đủ 9 câu,data/luat-san-ao.md,/broker,0. Chuẩn bị
 2026-12-26,12:00,Hưng,"So giá 12 mã trong repo với bảng giá, ghi chỗ lệch",ket-qua/kiem-tra-gia.md,/data1,0. Chuẩn bị
