@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 21:04 thứ Hai 28/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 00:18 thứ Ba 29/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Cập nhật 21:04 thứ Hai 28/12/2026. File này do máy viết, đừng sửa
 | **VJC** | cố định | 300 | 140.000 | 142.200 | +1,6% | – | – |
 | **VNM** | cố định | 1.200 | 53.300 | 53.400 | +0,2% | – | – |
 
-Giá lấy từ FPT, MWG, SAB, VJC, VNM: SSI ngày 28/12.
+Giá lấy từ FPT, MWG, SAB, VJC, VNM: DNSE lúc 14:45 ngày 28/12.
 
 ## Tiền đi theo nhịp nào
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
@@ -46,22 +46,20 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: SSI ngày 28/12.
 | ⬜ | 16:00 Chủ nhật 27/12 | Hưng | Điền số liệu chung cho 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/data1` |
 | ⬜ | 16:00 Chủ nhật 27/12 | Phương | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/chia-tien` |
 | ⬜ | 20:30 Chủ nhật 27/12 | Tất cả | Họp chốt 5 mã cố định và khối lượng từng mã | `hop/2026-12-27-bien-ban.md` | `/hop` |
-
-## Việc hôm nay
-|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
-|---|---|---|---|---|---|
-| ✅ | 09:15 thứ Hai 28/12 | Quân | Mua 5 mã cố định trước 14:30, chụp từng lệnh khớp | `data/lenh.csv` | `/lenh` |
 | ⬜ | 15:30 thứ Hai 28/12 | Hưng | Chốt ngày đầu tiên, chụp danh mục | `data/gia-tri.csv` | `/chot-ngay` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
 | ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |
-| ▫️ | 21:00 thứ Hai 28/12 | Quân | Soát 8 mục từng hồ sơ, bài thiếu trả lại (sửa trước 12:00 thứ Ba) | – | `/pm` |
 
-## Sắp tới
+## Việc hôm nay
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
 | ⬜ | 20:00 thứ Ba 29/12 | Linh | Phản biện các hồ sơ nhịp 1 | `ho-so/nhip-1/*.md` | `/phan-bien` |
 | ⬜ | 20:00 thứ Ba 29/12 | Hưng | Điền số liệu chung cho hồ sơ nhịp 1 | `ho-so/nhip-1/*.md` | `/data1` |
 | ⬜ | 20:00 thứ Ba 29/12 | Phương | Bài AI 13 điểm: hỏi AI một khía cạnh của mã đứng đầu, kiểm chứng ít nhất 2 con số | `bang-chung/ai/*.md` | `/ghi-ai` |
+
+## Sắp tới
+|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
+|---|---|---|---|---|---|
 | ▫️ | 20:00 thứ Tư 30/12 | Hưng | Khóa lãi suất phi rủi ro và phần bù rủi ro trong luat.toml (Quân duyệt) | – | `/data1` |
 | ⬜ | 20:30 thứ Tư 30/12 | Tất cả | Họp chốt 2 mã nhịp 1 (45 phút) | `hop/2026-12-30-bien-ban.md` | `/hop` |
 | ⬜ | 09:15 thứ Năm 31/12 | Quân | Mua 2 mã nhịp 1, mỗi mã 50 triệu | `data/lenh.csv` | `/lenh` |
