@@ -1,10 +1,10 @@
 # Bảng điều khiển
 
-Cập nhật 14:09 thứ Ba 29/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 22:29 thứ Ba 29/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
-| **499,9 triệu** | −0,1 triệu (0,0%) | – | 292,7 triệu | 0% | 29,9 triệu |
+| **500,6 triệu** | +0,6 triệu (+0,1%) | +0,2% | 292,7 triệu | 0% | 30,0 triệu |
 
 ![Quỹ và VN-Index](assets/quy.svg)
 
@@ -15,13 +15,13 @@ Cập nhật 14:09 thứ Ba 29/12/2026. File này do máy viết, đừng sửa 
 ## Đang giữ gì
 | Mã | Phần | Số lượng | Giá mua | Giá nay | Lãi lỗ | Điểm cắt | Bán muộn nhất |
 |---|---|---|---|---|---|---|---|
-| **FPT** | cố định | 500 | 47.000 | 45.200 | −3,8% | – | – |
-| **MWG** | cố định | 300 | 65.600 | 64.400 | −1,8% | – | – |
-| **SAB** | cố định | 1.400 | 41.100 | 40.400 | −1,7% | – | – |
-| **VJC** | cố định | 300 | 140.000 | 143.600 | +2,6% | – | – |
-| **VNM** | cố định | 1.200 | 53.300 | 54.700 | +2,6% | – | – |
+| **FPT** | cố định | 500 | 47.000 | 45.400 | −3,4% | – | – |
+| **MWG** | cố định | 300 | 65.600 | 65.000 | −0,9% | – | – |
+| **SAB** | cố định | 1.400 | 41.100 | 40.500 | −1,5% | – | – |
+| **VJC** | cố định | 300 | 140.000 | 143.900 | +2,8% | – | – |
+| **VNM** | cố định | 1.200 | 53.300 | 54.900 | +3,0% | – | – |
 
-Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:09 ngày 29/12.
+Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 29/12.
 
 ## Tiền đi theo nhịp nào
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
@@ -46,7 +46,6 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:09 ngày 29/12.
 | ⬜ | 16:00 Chủ nhật 27/12 | Hưng | Điền số liệu chung cho 7 hồ sơ cố định | `ho-so/co-dinh/*.md` | `/data1` |
 | ⬜ | 16:00 Chủ nhật 27/12 | Phương | Beta, VaR, tương quan và tháng tệ nhất của rổ đề xuất | `ket-qua/ro-de-xuat.md` | `/chia-tien` |
 | ⬜ | 20:30 Chủ nhật 27/12 | Tất cả | Họp chốt 5 mã cố định và khối lượng từng mã | `hop/2026-12-27-bien-ban.md` | `/hop` |
-| ⬜ | 15:30 thứ Hai 28/12 | Hưng | Chốt ngày đầu tiên, chụp danh mục | `data/gia-tri.csv` | `/chot-ngay` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
 | ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |
 
