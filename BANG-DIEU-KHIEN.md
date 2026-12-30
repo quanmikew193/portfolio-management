@@ -1,10 +1,10 @@
 # Bảng điều khiển
 
-Cập nhật 23:49 thứ Ba 29/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 13:30 thứ Tư 30/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
-| **500,6 triệu** | +0,6 triệu (+0,1%) | +0,2% | 292,7 triệu | 0% | 30,0 triệu |
+| **502,6 triệu** | +2,6 triệu (+0,5%) | +0,2% | 292,7 triệu | 0% | 30,0 triệu |
 
 ![Quỹ và VN-Index](assets/quy.svg)
 
@@ -15,13 +15,13 @@ Cập nhật 23:49 thứ Ba 29/12/2026. File này do máy viết, đừng sửa 
 ## Đang giữ gì
 | Mã | Phần | Số lượng | Giá mua | Giá nay | Lãi lỗ | Điểm cắt | Bán muộn nhất |
 |---|---|---|---|---|---|---|---|
-| **FPT** | cố định | 500 | 47.000 | 45.400 | −3,4% | – | – |
+| **FPT** | cố định | 500 | 47.000 | 45.050 | −4,1% | – | – |
 | **MWG** | cố định | 300 | 65.600 | 65.000 | −0,9% | – | – |
-| **SAB** | cố định | 1.400 | 41.100 | 40.500 | −1,5% | – | – |
-| **VJC** | cố định | 300 | 140.000 | 143.900 | +2,8% | – | – |
-| **VNM** | cố định | 1.200 | 53.300 | 54.900 | +3,0% | – | – |
+| **SAB** | cố định | 1.400 | 41.100 | 41.300 | +0,5% | – | – |
+| **VJC** | cố định | 300 | 140.000 | 145.100 | +3,6% | – | – |
+| **VNM** | cố định | 1.200 | 53.300 | 55.400 | +3,9% | – | – |
 
-Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 29/12.
+Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 13:30 ngày 30/12.
 
 ## Tiền đi theo nhịp nào
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
@@ -48,20 +48,23 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 29/12.
 | ⬜ | 20:30 Chủ nhật 27/12 | Tất cả | Họp chốt 5 mã cố định và khối lượng từng mã | `hop/2026-12-27-bien-ban.md` | `/hop` |
 | ⬜ | 20:00 thứ Hai 28/12 | Phương | Tính lại beta và VaR trên giá khớp thật, khóa làm bản nộp | `ket-qua/var-28-12.md` | `/chia-tien` |
 | ⬜ | 20:00 thứ Hai 28/12 | Huy | 4 hồ sơ nhịp 1 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-1/*.md` | `/ho-so` |
-
-## Việc hôm nay
-|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
-|---|---|---|---|---|---|
 | ⬜ | 20:00 thứ Ba 29/12 | Linh | Phản biện các hồ sơ nhịp 1 | `ho-so/nhip-1/*.md` | `/phan-bien` |
 | ⬜ | 20:00 thứ Ba 29/12 | Hưng | Điền số liệu chung cho hồ sơ nhịp 1 | `ho-so/nhip-1/*.md` | `/data1` |
 | ⬜ | 20:00 thứ Ba 29/12 | Phương | Bài AI 13 điểm: hỏi AI một khía cạnh của mã đứng đầu, kiểm chứng ít nhất 2 con số | `bang-chung/ai/*.md` | `/ghi-ai` |
 
-## Sắp tới
+## Việc hôm nay
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
 | ▫️ | 20:00 thứ Tư 30/12 | Hưng | Khóa lãi suất phi rủi ro và phần bù rủi ro trong luat.toml (Quân duyệt) | – | `/data1` |
 | ⬜ | 20:30 thứ Tư 30/12 | Tất cả | Họp chốt 2 mã nhịp 1 (45 phút) | `hop/2026-12-30-bien-ban.md` | `/hop` |
+
+## Sắp tới
+|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
+|---|---|---|---|---|---|
 | ⬜ | 09:15 thứ Năm 31/12 | Quân | Mua 2 mã nhịp 1, mỗi mã 50 triệu | `data/lenh.csv` | `/lenh` |
 | ▫️ | 15:30 thứ Năm 31/12 | Phương | Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi | – | `/rui-ro` |
+| ⬜ | 17:00 thứ Bảy 2/1 | Hưng | Đối chiếu sổ lệnh và tiền mặt với tài khoản game | `ket-qua/doi-chieu-tuan-1.md` | `/data1` |
+| ⬜ | 18:00 thứ Bảy 2/1 | Tất cả | Chấm khẩu vị rủi ro tuần 1 | `data/khau-vi.csv` | `/khau-vi` |
+| ⬜ | 20:00 thứ Bảy 2/1 | Quân | Cập nhật bảng đóng góp tuần 1 | `data/dong-gop.csv` | `/pm` |
 
 Việc mỗi phiên: 08:45 Huy `/broker`; 14:15 Phương `/rui-ro`; 15:00 Huy `/broker`; 15:30 Hưng `/chot-ngay`.
