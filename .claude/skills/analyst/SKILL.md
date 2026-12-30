@@ -10,7 +10,7 @@ description: "Trợ lý của Linh (Analyst): lọc cổ phiếu, viết hồ s�
 Mở đầu: chạy `python -m quy lich analyst`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
 ## Từ 400 mã xuống lệnh mua
-1. **Chọn mã active:** theo khung ở `docs/3-loc-co-phieu.md` mục 3.4. Linh và Huy cùng lập danh sách chờ 6 mã. Chỉ mã đang tăng, không bắt đáy.
+1. **Chọn mã active:** theo khung ở `docs/3-loc-co-phieu.md` mục 3.4. Linh và Huy cùng lập danh sách chờ 6 mã. Chỉ mã đang tăng, giá phải đóng cửa trên MA20, không bắt đáy.
 2. **Hồ sơ, khoảng 90 phút một mã:** `/ho-so <MÃ> <nhịp>`. Viết mục A7 (tôi sai khi nào) trước A1.
 3. **Định giá:** `/dinh-gia <MÃ> <nhịp>`. Linh tự sửa mọi ô vàng và viết lý do.
 4. **Chia tiền:** `/chia-tien`.

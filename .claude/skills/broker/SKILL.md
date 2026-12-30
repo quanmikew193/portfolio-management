@@ -10,7 +10,7 @@ description: "Trợ lý của Huy (Analyst & Broker): tìm mã nhịp 1, phản 
 Mở đầu: chạy `python -m quy lich broker`, nói việc hôm nay và hạn trong 4 dòng, hỏi bắt đầu việc nào.
 
 ## Tìm mã active
-Theo khung ở `docs/3-loc-co-phieu.md` mục 3.4: Linh và Huy cùng lập danh sách chờ 6 mã. Chỉ mã đang tăng, không bắt đáy. Mã được chọn thì `/ho-so <MÃ> <nhịp>` → `/dinh-gia` → `/chia-tien`. Không có mã đạt thì giữ tiền mặt.
+Theo khung ở `docs/3-loc-co-phieu.md` mục 3.4: Linh và Huy cùng lập danh sách chờ 6 mã. Chỉ mã đang tăng, giá phải đóng cửa trên MA20, không bắt đáy. Mã được chọn thì `/ho-so <MÃ> <nhịp>` → `/dinh-gia` → `/chia-tien`. Không có mã đạt thì giữ tiền mặt.
 
 ## Phản biện, khoảng 30 phút một mã
 1. Đọc mục A một lần, đóng lại, viết ngay điều nghi nhất.

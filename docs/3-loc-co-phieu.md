@@ -75,11 +75,13 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 
 **Quân quyết tối 28/12/2026:** ba nhịp active chỉ mua khi thấy mã đang có xu hướng tăng về kỹ thuật. **Tuyệt đối không bắt đáy**, đã có FPT là mã bắt đáy rồi.
 
+**Cập nhật 30/12/2026, ba chỗ khác bản trước:** giá **phải** đóng cửa trên MA20; thêm bước 3; ngân hàng và VIC đưa vào model để theo dõi cho nhịp 2, 3.
+
 **Bước 1. Danh sách chờ 6 mã, Linh và Huy cùng lập**
 
 | Điều kiện | Cụ thể |
 |---|---|
-| Được phép mua | Thuộc VN-Index, khớp từ 20 tỷ mỗi phiên. Không ngân hàng, bất động sản. VIC chỉ theo dõi |
+| Được phép mua | Thuộc VN-Index, khớp từ 20 tỷ mỗi phiên. Hạn chế ngân hàng, bất động sản (xem bước 3) |
 | Ngành còn chỗ | Thực phẩm và đồ uống đã đủ 2 mã (VNM, SAB), không chọn thêm. Bán lẻ, du lịch, công nghệ: tối đa 1 mã mỗi ngành. Ngành khác: tối đa 2 mã |
 | Có lý do | Lãi quý 3 không giảm so với cùng kỳ. Không chạy theo tin tức mới. Không chọn mã để chờ báo cáo quý 4 |
 | Không có tin xấu | Không sắp phát hành thêm cổ phiếu, không kế hoạch lỗ, không kiện tụng |
@@ -87,21 +89,27 @@ Kết quả 25/12: 9 mã qua lọc, gồm PAN, NAF, VNM, VJC, SAB, SBT, BAF, HAG
 
 **Bước 2. Tối trước ngày mua (30/12, 5/1, 12/1), mở biểu đồ ngày**
 
-1. **Mã đang tăng:** giá đóng cửa trên MA20 (giá trung bình 20 phiên) và MA20 dốc lên, hoặc phải chỉ ra được xu hướng tăng. Tuyệt đối không bắt đáy.
+1. **Mã đang tăng, tuyệt đối không bắt đáy.** Phải đủ cả hai:
+   - Giá đóng cửa trên MA20 (giá trung bình 20 phiên).
+   - Chỉ ra được xu hướng tăng: MA20 dốc lên, hoặc đỉnh sau và đáy sau đều cao hơn lần trước.
 2. **Không mua đuổi:** giá cách MA20 không quá 7%. Xa hơn thì giá chỉ cần lùi về MA20 là chạm điểm cắt −7%.
 3. **VN-Index:** trên MA20 thì mua tối đa 2 mã, dưới MA20 thì tối đa 1 mã.
 4. **Nhiều mã cùng đạt:** ưu tiên mã vừa vượt đỉnh 20 phiên với khối lượng từ 1,5 lần trung bình. Hai mã phải khác ngành.
 
-Không mã nào đạt thì giữ tiền. Mã chưa đạt ở lại làm dự phòng cho nhịp sau.
-
 Ví dụ giá 28/12 (VNDirect): VJC 142.200, MA20 khoảng 135.400 và dốc lên, cách 5%: đạt. HPG 17.800, MA20 khoảng 19.600 và dốc xuống: chưa đạt.
+
+**Bước 3. Chốt ở cuộc họp**
+
+- Chỉ chốt mã đạt hết bước 1 và bước 2: tối đa 2 mã, VN-Index dưới MA20 thì tối đa 1 mã. **Không mã nào đạt thì giữ tiền.**
+- Mã chưa đạt ở lại làm dự phòng cho nhịp sau, đưa vào model để theo dõi tiếp.
+- Ngân hàng và VIC không đánh ở nhịp 1, chỉ đưa vào model để theo dõi cho nhịp 2, 3. Luật trong `luat.toml` vẫn cấm mua ngân hàng (trừ CTG ở nhịp 3) và bất động sản. Họp tối 30/12 chốt giữ cấm hay đổi thành hạn chế.
 
 **Nói thẳng với cả nhóm:** khung giúp tránh mã đang rơi, chưa tự tạo ra lãi. Claude thử nhanh ngày 28/12 trên giá VNDirect 2018–2026 (mua thứ Tư, giữ 11 phiên, cắt −7%, sau phí):
 - Lãi trung bình khoảng −0,5% mỗi lệnh, ngang mua bừa. Lãi phải đến từ lý do chọn mã.
-- Điều 1: lúc thị trường yếu, mã trông như đang lên mà còn dưới MA20 bị cắt 35% số lệnh, trên MA20 khoảng 20%.
+- Điều 1: lúc thị trường yếu, mã trông như đang lên mà còn dưới MA20 bị cắt 35% số lệnh, trên MA20 khoảng 20%. Vì vậy giá phải đóng cửa trên MA20 mới được mua.
 - Điều 4: mã vừa vượt đỉnh kém chọn bừa trong các mã đạt một chút ở 8/9 năm.
 
-Hưng kiểm lại bằng `/model loc`.
+Hưng thử lại ngày 29/12 trên giá từ 2024, ra cùng kết luận: mua mã dưới MA20 kém cả mua bừa. Ưu tiên beta cao hay mã vừa vượt đỉnh đều kém chọn đại một chút, nhưng chưa đủ chắc.
 
 <details><summary>Bộ lọc cũ, ngược số đông: từ 28/12 chỉ để tham khảo, không dùng để chọn mã</summary>
 
