@@ -1,4 +1,4 @@
-# Rủi ro lúc 21:59 ngày 30/12
+# Rủi ro lúc 22:11 ngày 30/12
 
 **Cả quỹ 503,4 triệu (+3,4 triệu, +0,7%).** Cố định 210,7, active 0,0, tiền mặt 292,7 triệu.
 
@@ -15,7 +15,7 @@ Ngân sách lỗ 50 triệu: `░░░░░░░░░░░░░░░░�
 Tin dán vào nhóm:
 
 ```
-RỦI RO 21:59 30/12 | Quỹ 503,4tr (+3,4tr) | Còn 30,0tr tới mốc dừng | Việc cần làm: không phải làm gì
+RỦI RO 22:11 30/12 | Quỹ 503,4tr (+3,4tr) | Còn 30,0tr tới mốc dừng | Việc cần làm: không phải làm gì
 ```
 
 Giá: FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 30/12.
