@@ -23,9 +23,9 @@ text{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:13px
 <line class="luoi" x1="245.6" x2="245.6" y1="56" y2="336"/><text class="phu" x="245.6" y="356" text-anchor="middle">6/1</text><text class="phu" x="245.6" y="372" text-anchor="middle">Nhịp 2</text>
 <line class="luoi" x1="407.0" x2="407.0" y1="56" y2="336"/><text class="phu" x="407.0" y="356" text-anchor="middle">13/1</text><text class="phu" x="407.0" y="372" text-anchor="middle">Nhịp 3</text>
 <line class="luoi" x1="762.0" x2="762.0" y1="56" y2="336"/><text class="phu" x="762.0" y="356" text-anchor="middle">28/1</text><text class="phu" x="762.0" y="372" text-anchor="middle">Bán hết</text>
-<polyline class="b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="84.3,107.9"/>
-<circle class="fb" cx="84.3" cy="107.9" r="4"/>
-<polyline class="a" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="84.3,103.4"/>
-<circle class="fa" cx="84.3" cy="103.4" r="4"/>
-<text class="chu" x="92.3" y="107.4">Quỹ +0,1%</text>
+<polyline class="b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="84.3,107.9 116.5,104.3"/>
+<circle class="fb" cx="116.5" cy="104.3" r="4"/>
+<polyline class="a" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="84.3,103.4 116.5,92.2"/>
+<circle class="fa" cx="116.5" cy="92.2" r="4"/>
+<text class="chu" x="124.5" y="96.2">Quỹ +0,7%</text>
 </svg>
