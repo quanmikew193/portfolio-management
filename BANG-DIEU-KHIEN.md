@@ -1,10 +1,10 @@
 # Bảng điều khiển
 
-Cập nhật 01:38 thứ Năm 31/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 13:24 thứ Năm 31/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
-| **503,4 triệu** | +3,4 triệu (+0,7%) | +0,6% | 292,7 triệu | 0% | 30,0 triệu |
+| **504,3 triệu** | +4,3 triệu (+0,9%) | +0,6% | 292,7 triệu | 0% | 30,0 triệu |
 
 ![Quỹ và VN-Index](assets/quy.svg)
 
@@ -15,13 +15,13 @@ Cập nhật 01:38 thứ Năm 31/12/2026. File này do máy viết, đừng sử
 ## Đang giữ gì
 | Mã | Phần | Số lượng | Giá mua | Giá nay | Lãi lỗ | Điểm cắt | Bán muộn nhất |
 |---|---|---|---|---|---|---|---|
-| **FPT** | cố định | 500 | 47.000 | 44.600 | −5,1% | – | – |
-| **MWG** | cố định | 300 | 65.600 | 65.300 | −0,5% | – | – |
-| **SAB** | cố định | 1.400 | 41.100 | 41.750 | +1,6% | – | – |
-| **VJC** | cố định | 300 | 140.000 | 148.000 | +5,7% | – | – |
-| **VNM** | cố định | 1.200 | 53.300 | 55.000 | +3,2% | – | – |
+| **FPT** | cố định | 500 | 47.000 | 44.500 | −5,3% | – | – |
+| **MWG** | cố định | 300 | 65.600 | 65.400 | −0,3% | – | – |
+| **SAB** | cố định | 1.400 | 41.100 | 41.800 | +1,7% | – | – |
+| **VJC** | cố định | 300 | 140.000 | 151.200 | +8,0% | – | – |
+| **VNM** | cố định | 1.200 | 53.300 | 54.900 | +3,0% | – | – |
 
-Giá lấy từ FPT, MWG, SAB, VJC, VNM: DNSE lúc 14:45 ngày 30/12.
+Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 13:23 ngày 31/12.
 
 ## Tiền đi theo nhịp nào
 |  | Mua | Bán muộn nhất | Được dùng (triệu) | Đã mua (triệu) | Mã |
