@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 23:49 thứ Năm 31/12/2026. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 13:57 thứ Sáu 1/1/2027. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -52,12 +52,7 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 31/12.
 | ⬜ | 20:00 thứ Ba 29/12 | Hưng | Điền số liệu chung cho hồ sơ nhịp 1 | `ho-so/nhip-1/*.md` | `/data1` |
 | ⬜ | 20:00 thứ Ba 29/12 | Phương | Bài AI 13 điểm: hỏi AI một khía cạnh của mã đứng đầu, kiểm chứng ít nhất 2 con số | `bang-chung/ai/*.md` | `/ghi-ai` |
 | ⬜ | 20:30 thứ Tư 30/12 | Tất cả | Họp chốt 2 mã nhịp 1 (45 phút) | `hop/2026-12-30-bien-ban.md` | `/hop` |
-
-## Việc hôm nay
-|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
-|---|---|---|---|---|---|
 | ⬜ | 09:15 thứ Năm 31/12 | Quân | Mua 2 mã nhịp 1, mỗi mã 50 triệu | `data/lenh.csv` | `/lenh` |
-| ▫️ | 15:30 thứ Năm 31/12 | Phương | Kiểm tra điểm cắt của 2 mã mới đã vào bảng theo dõi | – | `/rui-ro` |
 
 ## Sắp tới
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
@@ -66,5 +61,5 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 31/12.
 | ⬜ | 18:00 thứ Bảy 2/1 | Tất cả | Chấm khẩu vị rủi ro tuần 1 | `data/khau-vi.csv` | `/khau-vi` |
 | ⬜ | 20:00 thứ Bảy 2/1 | Quân | Cập nhật bảng đóng góp tuần 1 | `data/dong-gop.csv` | `/pm` |
 | ⬜ | 20:00 Chủ nhật 3/1 | Linh | Viết phản biện cho bài AI, gắn một khung lý thuyết của môn | `bang-chung/ai/*.md` | `/ghi-ai` |
-
-Việc mỗi phiên: 08:45 Huy `/broker`; 14:15 Phương `/rui-ro`; 15:00 Huy `/broker`; 15:30 Hưng `/chot-ngay`.
+| ⬜ | 20:00 thứ Hai 4/1 | Linh | 4 hồ sơ nhịp 2 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-2/*.md` | `/ho-so` |
+| ▫️ | 21:00 thứ Hai 4/1 | Quân | Soát 8 mục từng hồ sơ, bài thiếu trả lại | – | `/pm` |
