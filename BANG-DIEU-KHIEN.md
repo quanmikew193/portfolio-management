@@ -1,6 +1,6 @@
 # Bảng điều khiển
 
-Cập nhật 23:57 thứ Sáu 1/1/2027. File này do máy viết, đừng sửa tay: `python -m quy bang`.
+Cập nhật 13:19 thứ Bảy 2/1/2027. File này do máy viết, đừng sửa tay: `python -m quy bang`.
 
 | Quỹ | Lãi lỗ | So với VN-Index | Tiền mặt | Đã dùng ngân sách lỗ | Còn tới mốc dừng |
 |---|---|---|---|---|---|
@@ -54,12 +54,19 @@ Giá lấy từ FPT, MWG, SAB, VJC, VNM: VNDirect lúc 14:45 ngày 31/12.
 | ⬜ | 20:30 thứ Tư 30/12 | Tất cả | Họp chốt 2 mã nhịp 1 (45 phút) | `hop/2026-12-30-bien-ban.md` | `/hop` |
 | ⬜ | 09:15 thứ Năm 31/12 | Quân | Mua 2 mã nhịp 1, mỗi mã 50 triệu | `data/lenh.csv` | `/lenh` |
 
-## Sắp tới
+## Việc hôm nay
 |  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
 |---|---|---|---|---|---|
 | ⬜ | 17:00 thứ Bảy 2/1 | Hưng | Đối chiếu sổ lệnh và tiền mặt với tài khoản game | `ket-qua/doi-chieu-tuan-1.md` | `/data1` |
 | ⬜ | 18:00 thứ Bảy 2/1 | Tất cả | Chấm khẩu vị rủi ro tuần 1 | `data/khau-vi.csv` | `/khau-vi` |
 | ⬜ | 20:00 thứ Bảy 2/1 | Quân | Cập nhật bảng đóng góp tuần 1 | `data/dong-gop.csv` | `/pm` |
+
+## Sắp tới
+|  | Hạn | Ai | Việc | Nộp ở đâu | Lệnh |
+|---|---|---|---|---|---|
 | ⬜ | 20:00 Chủ nhật 3/1 | Linh | Viết phản biện cho bài AI, gắn một khung lý thuyết của môn | `bang-chung/ai/*.md` | `/ghi-ai` |
 | ⬜ | 20:00 thứ Hai 4/1 | Linh | 4 hồ sơ nhịp 2 theo khung chọn mã (ít nhất 3) | `ho-so/nhip-2/*.md` | `/ho-so` |
 | ▫️ | 21:00 thứ Hai 4/1 | Quân | Soát 8 mục từng hồ sơ, bài thiếu trả lại | – | `/pm` |
+| ⬜ | 18:00 thứ Ba 5/1 | Huy | Phản biện các hồ sơ nhịp 2: ai đang bán, bao giờ bán xong | `ho-so/nhip-2/*.md` | `/phan-bien` |
+| ⬜ | 18:00 thứ Ba 5/1 | Hưng | Điền số liệu chung cho hồ sơ nhịp 2 | `ho-so/nhip-2/*.md` | `/data1` |
+| ⬜ | 20:30 thứ Ba 5/1 | Tất cả | Họp chốt 2 mã nhịp 2 | `hop/2027-01-05-bien-ban.md` | `/hop` |
